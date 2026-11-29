@@ -263,8 +263,11 @@ def produce(row, upload=True, check_duration=True):
     if os.environ.get("YT_REFRESH_TOKEN"):
         from langcheck import english_windows
         from langcheck import english_strict
-        bad = (english_windows(out / video.name, skip_start=10, skip_end=25)
-               + english_strict(out / video.name, skip_start=3, skip_end=25))
+        # 29 Nov: listen to the full voice track (same timeline as the video). Music and sound effects are our
+        # own files with no speech; checking without them avoids false alarms from soft background music.
+        heard = narration if narration.exists() else out / video.name
+        bad = (english_windows(heard, skip_start=10, skip_end=25)
+               + english_strict(heard, skip_start=3, skip_end=25))
         if bad:
             where = ", ".join(f"{s // 60}:{s % 60:02d}" for s, _ in bad[:8])
             update_row(row["id"], fail_reason=f"recheck_voice - Whisper heard English in the finished video at {where}")

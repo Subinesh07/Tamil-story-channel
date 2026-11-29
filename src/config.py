@@ -124,7 +124,7 @@ CHANNEL_NAME_TA = "நிலா கதைகள்"
 CHANNEL_NAME_EN = "Nila Kathaigal"
 TTS_RATE = "+8%"            # natural conversational pace (slow speech sounded robotic)
 MUSIC_FILE = ROOT / "assets" / "music.mp3"   # optional soft background music (royalty-free)
-MUSIC_VOLUME = 0.07
+MUSIC_VOLUME = 0.10
 THUMB_FONT = "/usr/share/fonts/truetype/noto/NotoSansTamil-Bold.ttf"
 
 # Intro / outro lines rotate by story id so videos don't all sound the same.
