@@ -492,12 +492,27 @@
    "voice": {
     "state": "done",
     "note": "Leda voice ready, listening check and click check passed",
-    "at": "2026-11-29T14:47:45+00:00"
+    "at": "2026-11-29T21:53:44+00:00"
    },
    "pictures": {
-    "state": "waiting",
-    "note": "all free picture allowances are used up for today",
-    "at": "2026-11-29T14:48:08+00:00"
+    "state": "done",
+    "note": "27 pictures, all real and different",
+    "at": "2026-11-29T21:56:56+00:00"
+   },
+   "video": {
+    "state": "done",
+    "note": "9.9 min, quality check passed",
+    "at": "2026-11-29T22:02:29+00:00"
+   },
+   "short": {
+    "state": "done",
+    "note": "Short ErITkK8gkGk scheduled 30 min after the video",
+    "at": "2026-11-29T22:51:10+00:00"
+   },
+   "upload": {
+    "state": "done",
+    "note": "https://youtu.be/dc-R-0C4otg scheduled 2026-12-02T17:00",
+    "at": "2026-11-29T22:57:52+00:00"
    }
   },
   "26": {
@@ -530,6 +545,18 @@
   }
  },
  "events": [
+  {
+   "at": "2026-11-29T22:57:52+00:00",
+   "row": "25",
+   "level": "info",
+   "msg": "Video scheduled on YouTube (dc-R-0C4otg)"
+  },
+  {
+   "at": "2026-11-29T22:57:46+00:00",
+   "row": "",
+   "level": "info",
+   "msg": "Row 25: 1 extra Shorts scheduled (next afternoons, 1 PM)"
+  },
   {
    "at": "2026-11-29T16:32:44+00:00",
    "row": "",
@@ -997,26 +1024,14 @@
    "row": "",
    "level": "info",
    "msg": "Row 9: 1 extra Shorts scheduled (next afternoons, 1 PM)"
-  },
-  {
-   "at": "2026-11-22T18:18:28+00:00",
-   "row": "14",
-   "level": "info",
-   "msg": "Story written: சொத்துக்காக போலி ஆவணம்? இனியா கண்டுபிடித்த அதிர்ச்சி உண்மை… என்ன… | நிழல் நிஜமான"
-  },
-  {
-   "at": "2026-11-22T18:15:13+00:00",
-   "row": "13",
-   "level": "info",
-   "msg": "Story written: மண்ணில் செய்த பறவை உடைந்தது… ஊரே தேடும் அந்த பழைய அச்சு எங்கே… | மழைச்சாரல் தாத்"
   }
  ],
  "limits": {
   "cloudflare": {
    "blocked_at": "2026-11-29T14:48:07+00:00",
-   "worked_at": "2026-11-28T19:00:53+00:00",
+   "worked_at": "2026-11-29T21:54:49+00:00",
    "note": "Cloudflare daily free allowance used up (HTTP 429: {\"errors\":[{\"message\":\"AiError: AiError: you have used up your daily free allocation of 10,000 neur",
-   "last_reset_seen": "2026-11-28T15:55:28+00:00"
+   "last_reset_seen": "2026-11-29T21:54:49+00:00"
   },
   "pollinations": {
    "blocked_at": "2026-11-29T14:48:08+00:00",
@@ -1194,6 +1209,17 @@
     "அடுத்த பார்ட்டுக்கு வெயிட்டிங்"
    ],
    "at": "2026-11-29T05:53:06+00:00"
+  },
+  "25": {
+   "post": "🏠 நிழல் நிஜமானால் - பகுதி 5\n\nஇன்யாவுக்கு கிடைச்ச அந்த புது சாட்சி யாருன்னு தெரியுமா?\nகதிர்வேல் மிரட்டலுக்கு அப்புறம் இன்யாவுக்கு ஒரு புது வழி கிடைக்குமா? இந்த ட்விஸ்ட் கதிர்வேலோட பிளானை உடைக்குமா?\n\n▶️ https://youtu.be/dc-R-0C4otg\n⏰ சாயங்காலம் 5 மணிக்கு – நிலா கதைகள்\n#நிலாகதைகள் #TamilStory",
+   "poll": "🗳️ அடுத்து என்ன நடக்கும்னு நினைக்கிறீங்க?",
+   "options": [
+    "சாட்சி உண்மையை சொல்லும்",
+    "கதிர்வேல் சாட்சியை தடுப்பான்",
+    "இன்யாவுக்கு இன்னும் ஆபத்து",
+    "பெரிய ட்விஸ்ட் காத்திருக்கு"
+   ],
+   "at": "2026-11-29T22:57:50+00:00"
   }
  }
 }
