@@ -542,9 +542,35 @@
     "note": "written; style [8, 9, 9], 4 logic problems fixed, foreign letters checked",
     "at": "2026-11-28T15:09:43+00:00"
    }
+  },
+  "30": {
+   "script": {
+    "state": "done",
+    "note": "written; style [9, 8, 10], 1 logic problems fixed, foreign letters checked",
+    "at": "2026-11-29T23:36:01+00:00"
+   }
+  },
+  "31": {
+   "script": {
+    "state": "done",
+    "note": "written; style [10, 9, 10], 4 logic problems fixed, foreign letters checked",
+    "at": "2026-11-29T23:40:17+00:00"
+   }
   }
  },
  "events": [
+  {
+   "at": "2026-11-29T23:40:17+00:00",
+   "row": "31",
+   "level": "info",
+   "msg": "Story written: இரும்புப் பெட்டிக்குள் இருந்த ரகசியம்! அம்மாவை தப்பா நினைச்ச மகன்கள்...… | வேரின"
+  },
+  {
+   "at": "2026-11-29T23:36:01+00:00",
+   "row": "30",
+   "level": "info",
+   "msg": "Story written: சொத்து கேட்டு வந்த மகன்கள்… திறந்த இரும்புப் பெட்டி! அதிர்ச்சி! | வேரின் ஈரம் - "
+  },
   {
    "at": "2026-11-29T22:57:52+00:00",
    "row": "25",
@@ -1012,18 +1038,6 @@
    "row": "9",
    "level": "warn",
    "msg": "Paused: all free picture allowances are used up for today"
-  },
-  {
-   "at": "2026-11-23T08:14:34+00:00",
-   "row": "9",
-   "level": "info",
-   "msg": "Video scheduled on YouTube (FD2-7XzLeD4)"
-  },
-  {
-   "at": "2026-11-23T08:13:53+00:00",
-   "row": "",
-   "level": "info",
-   "msg": "Row 9: 1 extra Shorts scheduled (next afternoons, 1 PM)"
   }
  ],
  "limits": {

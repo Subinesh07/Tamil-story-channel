@@ -443,6 +443,64 @@
         "மாமியார் மருமகள்",
         "அம்மா கதை"
       ]
+    },
+    {
+      "id": "family-8",
+      "genre": "family serial",
+      "status": "active",
+      "parts_total": 3,
+      "parts_done": 2,
+      "so_far": [
+        "Brothers Viswanathan and Aravind return to their temple-town family home for their father's 16th-day memorial, harboring deep resentment toward their tight-fisted mother Maragatham. Convinced that their parents hoarded gold and money while neglecting their careers, Aravind demands to sell the property and breaks open their father's locked iron trunk despite Kokila Patti's warnings. Finding decades of pawn receipts and medical files instead of riches, the confrontation turns frantic as Maragatham collapses trying to protect the trunk's deepest secret.",
+        "Spurred by a bank eviction notice, Aravind and Viswanathan force open their father's locked iron trunk expecting to find hidden gold. Instead, Kokila Patti reveals a hoard of pawn slips and hospital bills, proving the parents spent everything on the sons' education and health. The sons are stunned as their mother's 'stinginess' is revealed to be desperate poverty. The episode ends with Aravind finding a final, heartbreaking item at the bottom of the trunk."
+      ],
+      "title_ta": "வேரின் ஈரம்",
+      "title_en": "The Root's Silent Tear",
+      "premise_en": "Following the sudden demise of their father in a temple town near Madurai, two estranged brothers convene to divide the ancestral home while blaming their austere, tight-fisted mother for ruining their lives. As a locked iron trunk is forced open ahead of the final rites, a devastating decades-old sacrifice comes to light, overturning every bitter memory with profound grief and redemptive love.",
+      "characters": [
+        {
+          "name": "Maragatham",
+          "role": "The misunderstood grieving mother",
+          "age": 68,
+          "gender": "female",
+          "appearance_en": "Round weathered face, soft silver-grey hair tied in a low loose knot, thin maroon bindi, tiny gold nose stud on left nostril, faded dark-green Chettinad cotton sari with mustard borders, no gold ornaments."
+        },
+        {
+          "name": "Kokila Patti",
+          "role": "Paternal aunt and family elder who holds the past",
+          "age": 76,
+          "gender": "female",
+          "appearance_en": "Deeply wrinkled face with sunken cheeks, cropped sparse white hair, black-framed glasses resting on a string around her neck, wearing a coarse white handloom sari with pale orange border, barefoot."
+        },
+        {
+          "name": "Viswanathan",
+          "role": "Elder dutiful son carrying financial burdens",
+          "age": 45,
+          "gender": "male",
+          "appearance_en": "Tired oval face with prominent worry lines, thinning black hair brushed back, thick grey-flecked moustache only (clean-shaven cheeks/chin), wire-rimmed glasses, pale blue untucked cotton shirt, dark grey trousers."
+        },
+        {
+          "name": "Thamizhselvi",
+          "role": "Viswanathan's long-suffering, observant wife",
+          "age": 41,
+          "gender": "female",
+          "appearance_en": "Fair gentle face, long oiled black hair neatly tied in a single plait adorned with withered white flowers, red kumkum dot, maroon-and-gold synthetic sari, simple black thread mangalsutra."
+        },
+        {
+          "name": "Aravind",
+          "role": "Younger rebellious son hardened by childhood grievances",
+          "age": 36,
+          "gender": "male",
+          "appearance_en": "Sharp angular face, closely cropped modern black hair, entirely clean-shaven, intense dark eyes, charcoal-grey polo shirt, dark jeans, silver metallic wrist watch."
+        }
+      ],
+      "arc": [
+        "Part 1: The Gathering Storm - The brothers return to their childhood home for their father's 16th-day memorial, where long-simmering resentment erupts into a shouting match over dividing the property and mother Maragatham's alleged secret hoarding of family wealth.",
+        "Part 2: The Locked Trunk - Spurred by an impending legal eviction notice and Aravind's threat to cut ties forever, Kokila Patti intervenes and forces Maragatham to unlock her rusted steel trunk, revealing not hidden gold or deeds, but decades of pawn slips, hospital IOUs, and legal discharge receipts.",
+        "Part 3: The Unspoken Debt - The brothers break down as Kokila Patti reveals that Maragatham secretly sold her own sacred jewels and starved in silence to quietly settle Aravind's forgotten court debt and Viswanathan's failed business loan, culminating in a tear-filled reunion by the village temple river."
+      ],
+      "person": null,
+      "key_facts_en": null
     }
   ]
 }
