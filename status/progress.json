@@ -426,9 +426,29 @@
     "at": "2026-11-26T05:32:29+00:00"
    },
    "voice": {
-    "state": "waiting",
-    "note": "voice check could not run (gemini-3.5-flash HTTP 503); will retry next run",
-    "at": "2026-11-28T17:08:14+00:00"
+    "state": "done",
+    "note": "Leda voice ready, listening check and click check passed",
+    "at": "2026-11-28T23:44:59+00:00"
+   },
+   "pictures": {
+    "state": "done",
+    "note": "27 pictures, all real and different",
+    "at": "2026-11-28T23:52:40+00:00"
+   },
+   "video": {
+    "state": "done",
+    "note": "10.8 min, quality check passed",
+    "at": "2026-11-28T23:58:40+00:00"
+   },
+   "short": {
+    "state": "done",
+    "note": "Short kU7zgsiMzfc scheduled 30 min after the video",
+    "at": "2026-11-29T00:55:22+00:00"
+   },
+   "upload": {
+    "state": "done",
+    "note": "https://youtu.be/e5vyQkVhD2s scheduled 2026-11-30T17:00",
+    "at": "2026-11-29T00:57:51+00:00"
    }
   },
   "24": {
@@ -475,6 +495,18 @@
   }
  },
  "events": [
+  {
+   "at": "2026-11-29T00:57:51+00:00",
+   "row": "23",
+   "level": "info",
+   "msg": "Video scheduled on YouTube (e5vyQkVhD2s)"
+  },
+  {
+   "at": "2026-11-29T00:56:51+00:00",
+   "row": "",
+   "level": "info",
+   "msg": "Row 23: 1 extra Shorts scheduled (next afternoons, 1 PM)"
+  },
   {
    "at": "2026-11-28T20:02:36+00:00",
    "row": "22",
@@ -942,23 +974,11 @@
    "row": "8",
    "level": "info",
    "msg": "Story written: காட்டுக்குள் மாட்டிய 4 பேரின் தவிப்பு! 400 வருஷ இரகசியம்...… | கடலும் காடும் கோய"
-  },
-  {
-   "at": "2026-11-22T09:59:45+00:00",
-   "row": "8",
-   "level": "warn",
-   "msg": "Paused: all free picture allowances are used up for today"
-  },
-  {
-   "at": "2026-11-22T01:28:30+00:00",
-   "row": "8",
-   "level": "warn",
-   "msg": "Paused: all free picture allowances are used up for today"
   }
  ],
  "limits": {
   "cloudflare": {
-   "blocked_at": "2026-11-27T23:53:37+00:00",
+   "blocked_at": "2026-11-28T23:50:50+00:00",
    "worked_at": "2026-11-28T19:00:53+00:00",
    "note": "Cloudflare daily free allowance used up (HTTP 429: {\"errors\":[{\"message\":\"AiError: AiError: you have used up your daily free allocation of 10,000 neur",
    "last_reset_seen": "2026-11-28T15:55:28+00:00"
@@ -968,10 +988,10 @@
    "note": "Pollinations free allowance used up"
   },
   "leda": {
-   "worked_at": "2026-11-28T18:57:37+00:00"
+   "worked_at": "2026-11-28T23:44:38+00:00"
   },
   "cloudflare_2": {
-   "worked_at": "2026-11-27T23:53:41+00:00",
+   "worked_at": "2026-11-28T23:50:54+00:00",
    "blocked_at": "2026-11-27T05:17:28+00:00",
    "note": "Cloudflare daily free allowance used up (HTTP 429: {\"errors\":[{\"message\":\"AiError: AiError: you have used up your daily free allocation of 10,000 neur",
    "last_reset_seen": "2026-11-27T15:12:38+00:00"
@@ -1117,6 +1137,17 @@
     "Police-ku call pannuven"
    ],
    "at": "2026-11-28T20:02:34+00:00"
+  },
+  "23": {
+   "post": "🏠 அம்மாவின் வீடு - பகுதி 5\n\nVeettai vittu pona Amma epdi mass-ah thirumbi vanthanga?\nMarumagalin sathi ellam ipo velichathukku vanthachu!\nIdhu varai yarum ethirparkatha andha aachiriyam enna?\n\n▶️ https://youtu.be/e5vyQkVhD2s\n⏰ சாயங்காலம் 5 மணிக்கு – நிலா கதைகள்\n#நிலாகதைகள் #TamilStory",
+   "poll": "🗳️ Amma veetta thirumbi vaanga yaarukku periya pangu irukkum?",
+   "options": [
+    "Maganin ragasiya uthavi",
+    "Sondhangalin thunai",
+    "Ammavin samarthiyam",
+    "Ethirpaarkatha pudhu nabar"
+   ],
+   "at": "2026-11-29T00:57:50+00:00"
   }
  }
 }
