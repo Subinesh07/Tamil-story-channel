@@ -567,6 +567,12 @@
  },
  "events": [
   {
+   "at": "2026-11-30T13:39:09+00:00",
+   "row": "",
+   "level": "info",
+   "msg": "Full-story compilation of Amma's House uploaded: _cbJjecYb0c (public 01 Dec 03:00 PM)"
+  },
+  {
    "at": "2026-11-30T04:59:09+00:00",
    "row": "32",
    "level": "info",
@@ -1039,12 +1045,6 @@
    "row": "9",
    "level": "warn",
    "msg": "Paused: picture checker unavailable (HTTP 503); waiting instead of using unchecked pictures"
-  },
-  {
-   "at": "2026-11-23T20:26:23+00:00",
-   "row": "9",
-   "level": "warn",
-   "msg": "Paused: all free picture allowances are used up for today"
   }
  ],
  "limits": {
