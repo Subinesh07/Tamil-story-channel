@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29",
+ "updated": "2026-11-30",
  "daily": [
   {
    "date": "2026-11-18",
@@ -63,77 +63,180 @@
    "watch_min": 191,
    "avg_sec": 43,
    "subs": 3
+  },
+  {
+   "date": "2026-11-27",
+   "views": 1130,
+   "watch_min": 533,
+   "avg_sec": 51,
+   "subs": 2
   }
  ],
  "videos": [
+  {
+   "id": "GVK5nfdhBBU",
+   "title": "மண்ணில் செய்த பறவை உடைந்தது… ஊரே தேடும்… | மழைச்சாரல் தாத்தா கதைகள் - பகுதி 1 | Tamil Family Story",
+   "published": "2026-11-29",
+   "length_sec": 658,
+   "views": 1,
+   "avg_sec": 130,
+   "pct": 19.9,
+   "subs": 0,
+   "likes": 0,
+   "comments": 0
+  },
+  {
+   "id": "D0MD3x-fqis",
+   "title": "சொத்துக்காக போலி ஆவணம்? இனியா கண்டுபிடித்த அதிர்ச்சி உண்மை… என்ன… – கடைசில… | Tamil Family Story",
+   "published": "2026-11-29",
+   "length_sec": 54,
+   "views": 0,
+   "avg_sec": 0,
+   "pct": 0.0,
+   "subs": 0,
+   "likes": 0,
+   "comments": 0
+  },
+  {
+   "id": "e3axM8gmHiU",
+   "title": "மகனும் மருமகளும் போட்ட பிளான்.. காமாட்சி பாட்டியின் மர்மமான… – கடைசில என்ன… | Tamil Family Story",
+   "published": "2026-11-28",
+   "length_sec": 53,
+   "views": 4,
+   "avg_sec": 17,
+   "pct": 33.6,
+   "subs": 0,
+   "likes": 1,
+   "comments": 2
+  },
+  {
+   "id": "SrpwF8m5eqo",
+   "title": "அம்மாவின் சொத்தை விற்க திட்டம் போட்ட மருமகள்!… | அம்மாவின் வீடு - பகுதி 3 | Tamil Family Story",
+   "published": "2026-11-28",
+   "length_sec": 584,
+   "views": 3,
+   "avg_sec": 318,
+   "pct": 54.5,
+   "subs": 0,
+   "likes": 2,
+   "comments": 3
+  },
+  {
+   "id": "4POhBmuELSI",
+   "title": "சொத்துக்காக போலி ஆவணம்? இனியா கண்டுபிடித்த… | நிழல் நிஜமானால் - பகுதி 3 | Tamil Family Story",
+   "published": "2026-11-28",
+   "length_sec": 605,
+   "views": 1,
+   "avg_sec": 455,
+   "pct": 75.2,
+   "subs": 0,
+   "likes": 0,
+   "comments": 0
+  },
+  {
+   "id": "bsMPzAf9FEI",
+   "title": "அம்மாவின் சொத்தை விற்க திட்டம் போட்ட மருமகள்! அதிர்ச்சி கொடுத்த… #shorts | Tamil Family Story",
+   "published": "2026-11-28",
+   "length_sec": 55,
+   "views": 0,
+   "avg_sec": 0,
+   "pct": 0.0,
+   "subs": 0,
+   "likes": 0,
+   "comments": 0
+  },
   {
    "id": "JPADb-FfRSo",
    "title": "20 வயதில் ராஜாவான அலெக்சாண்டர்: 48,000 வீரர்களுடன்… – கடைசில என்ன ஆச்சு? 🔥… | Tamil Real Story",
    "published": "2026-11-27",
    "length_sec": 54,
-   "views": 5,
-   "avg_sec": 33,
-   "pct": 61.4,
+   "views": 454,
+   "avg_sec": 46,
+   "pct": 86.1,
+   "subs": 1,
+   "likes": 12,
+   "comments": 2
+  },
+  {
+   "id": "RA1t0_fYHe8",
+   "title": "மகனும் மருமகளும் போட்ட பிளான்.. காமாட்சி பாட்டியின் மர்மமான முடிவு என்ன?… | Tamil Family Story",
+   "published": "2026-11-27",
+   "length_sec": 56,
+   "views": 368,
+   "avg_sec": 36,
+   "pct": 65.0,
    "subs": 0,
-   "likes": 1,
-   "comments": 1
+   "likes": 3,
+   "comments": 0
   },
   {
    "id": "Y3O6WRCYmzs",
    "title": "63 வயசு அம்மாவை ஏமாற்றிய மகன்.. அந்த வீட்டின் ரகசியம் என்ன?… – கடைசில என்ன… | Tamil Family Story",
    "published": "2026-11-27",
    "length_sec": 54,
-   "views": 4,
-   "avg_sec": 24,
-   "pct": 45.9,
+   "views": 56,
+   "avg_sec": 63,
+   "pct": 116.8,
    "subs": 0,
-   "likes": 2,
+   "likes": 3,
    "comments": 1
+  },
+  {
+   "id": "VbIdo7nTar0",
+   "title": "மகனும் மருமகளும் போட்ட பிளான்.. காமாட்சி… | அம்மாவின் வீடு - பகுதி 2 | Tamil Family Story",
+   "published": "2026-11-27",
+   "length_sec": 596,
+   "views": 51,
+   "avg_sec": 95,
+   "pct": 16.0,
+   "subs": 0,
+   "likes": 1,
+   "comments": 4
   },
   {
    "id": "iEI1kldeP38",
    "title": "63 வயசு அம்மாவை ஏமாற்றிய மகன்.. அந்த வீட்டின் ரகசியம் என்ன? கடைசியில்… #shorts | Tamil Family Story",
    "published": "2026-11-26",
    "length_sec": 56,
-   "views": 219,
-   "avg_sec": 17,
-   "pct": 30.5,
+   "views": 259,
+   "avg_sec": 18,
+   "pct": 33.0,
    "subs": 1,
-   "likes": 3,
+   "likes": 4,
    "comments": 2
-  },
-  {
-   "id": "pC8fEcLBCls",
-   "title": "20 வயதில் ராஜாவான அலெக்சாண்டர்: 48,000 வீரர்களுடன்… #shorts | Tamil Real Story",
-   "published": "2026-11-26",
-   "length_sec": 56,
-   "views": 44,
-   "avg_sec": 16,
-   "pct": 29.2,
-   "subs": 0,
-   "likes": 1,
-   "comments": 1
   },
   {
    "id": "umpFh1o1xKY",
    "title": "20 வயதில் ராஜாவான அலெக்சாண்டர்: 48,000… | அலெட்சாண்டர்: ஒரு மாமனிதன் - பகுதி 1 | Tamil Real Story",
    "published": "2026-11-26",
    "length_sec": 584,
-   "views": 30,
-   "avg_sec": 81,
-   "pct": 13.9,
+   "views": 101,
+   "avg_sec": 105,
+   "pct": 18.1,
    "subs": 0,
    "likes": 2,
    "comments": 3
+  },
+  {
+   "id": "pC8fEcLBCls",
+   "title": "20 வயதில் ராஜாவான அலெக்சாண்டர்: 48,000 வீரர்களுடன்… #shorts | Tamil Real Story",
+   "published": "2026-11-26",
+   "length_sec": 56,
+   "views": 90,
+   "avg_sec": 19,
+   "pct": 35.4,
+   "subs": 0,
+   "likes": 2,
+   "comments": 1
   },
   {
    "id": "Zl3uoVDovj4",
    "title": "63 வயசு அம்மாவை ஏமாற்றிய மகன்.. அந்த வீட்டின்… | அம்மாவின் வீடு - பகுதி 1 | Tamil Family Story",
    "published": "2026-11-26",
    "length_sec": 606,
-   "views": 26,
-   "avg_sec": 65,
-   "pct": 10.8,
+   "views": 32,
+   "avg_sec": 79,
+   "pct": 13.2,
    "subs": 1,
    "likes": 3,
    "comments": 4
@@ -143,9 +246,9 @@
    "title": "அப்பாவோட சொத்துக்காக சொந்த சித்தப்பா செஞ்ச சதி… 26 வயசு… – கடைசில என்ன ஆச்சு?… | Tamil Family Story",
    "published": "2026-11-26",
    "length_sec": 54,
-   "views": 22,
-   "avg_sec": 18,
-   "pct": 33.9,
+   "views": 27,
+   "avg_sec": 17,
+   "pct": 31.8,
    "subs": 0,
    "likes": 1,
    "comments": 1
@@ -155,7 +258,7 @@
    "title": "காட்டுக்குள் மாட்டிய 4 பேரின் தவிப்பு! 400 வருஷ இரகசியம்...… – கடைசில என்ன ஆச்சு? 🔥 #shorts",
    "published": "2026-11-25",
    "length_sec": 55,
-   "views": 1006,
+   "views": 1007,
    "avg_sec": 20,
    "pct": 37.6,
    "subs": 1,
@@ -167,11 +270,23 @@
    "title": "அப்பாவோட சொத்துக்காக சொந்த சித்தப்பா செஞ்ச சதி… 26 வயசு பொண்ணுக்கு… #shorts",
    "published": "2026-11-25",
    "length_sec": 55,
-   "views": 36,
-   "avg_sec": 9,
-   "pct": 17.4,
+   "views": 46,
+   "avg_sec": 11,
+   "pct": 20.5,
    "subs": 0,
    "likes": 1,
+   "comments": 1
+  },
+  {
+   "id": "H0oFO6ZW3vM",
+   "title": "அப்பாவோட சொத்துக்காக சொந்த சித்தப்பா செஞ்ச சதி… 26 வயசு பொண்ணுக்கு… | நிழல் நிஜமானால் - பகுதி 2",
+   "published": "2026-11-25",
+   "length_sec": 605,
+   "views": 10,
+   "avg_sec": 80,
+   "pct": 13.4,
+   "subs": 0,
+   "likes": 2,
    "comments": 1
   },
   {
@@ -187,25 +302,13 @@
    "comments": 1
   },
   {
-   "id": "H0oFO6ZW3vM",
-   "title": "அப்பாவோட சொத்துக்காக சொந்த சித்தப்பா செஞ்ச சதி… 26 வயசு பொண்ணுக்கு… | நிழல் நிஜமானால் - பகுதி 2",
-   "published": "2026-11-25",
-   "length_sec": 605,
-   "views": 9,
-   "avg_sec": 87,
-   "pct": 14.4,
-   "subs": 0,
-   "likes": 2,
-   "comments": 1
-  },
-  {
    "id": "aT5rP36PJNc",
    "title": "சென்னிமலை கிராமத்து மணி சத்தம்... நள்ளிரவு 12 மணிக்கு நிழலாக வந்த… | நிழல் மணியின் ஓசை - பகுதி 1",
    "published": "2026-11-24",
    "length_sec": 591,
-   "views": 28,
+   "views": 29,
    "avg_sec": 25,
-   "pct": 4.3,
+   "pct": 4.2,
    "subs": 0,
    "likes": 2,
    "comments": 3
@@ -239,9 +342,9 @@
    "title": "காட்டுக்குள் மாட்டிய 4 பேரின் தவிப்பு! 400 வருஷ இரகசியம்...… | கடலும் காடும் கோயிலும் - பகுதி 2",
    "published": "2026-11-23",
    "length_sec": 673,
-   "views": 18,
-   "avg_sec": 103,
-   "pct": 15.3,
+   "views": 19,
+   "avg_sec": 105,
+   "pct": 15.7,
    "subs": 0,
    "likes": 4,
    "comments": 0
@@ -263,7 +366,7 @@
    "title": "டூம்ஸ்டே 😱 மலையிலிருந்து தப்பித்த மீரா! 6 நாளில் அழியும்… #shorts",
    "published": "2026-11-22",
    "length_sec": 54,
-   "views": 300,
+   "views": 301,
    "avg_sec": 12,
    "pct": 22.4,
    "subs": 0,
@@ -287,7 +390,7 @@
    "title": "டூம்ஸ்டே 😱 மலையிலிருந்து தப்பித்த மீரா! 6 நாளில் அழியும்… | டூம்ஸ்டே பகுதி 2",
    "published": "2026-11-22",
    "length_sec": 578,
-   "views": 59,
+   "views": 62,
    "avg_sec": 65,
    "pct": 11.3,
    "subs": 0,
@@ -311,9 +414,9 @@
    "title": "அப்பா மறைச்சு வச்ச அந்த உயில்… இனியா கண்டுபிடிச்சது என்ன? | நிழல் நிஜமானால் - பகுதி 1",
    "published": "2026-11-21",
    "length_sec": 1138,
-   "views": 213,
+   "views": 214,
    "avg_sec": 133,
-   "pct": 11.8,
+   "pct": 11.7,
    "subs": 1,
    "likes": 3,
    "comments": 1
@@ -323,7 +426,7 @@
    "title": "அப்பா மறைச்சு வச்ச அந்த உயில்… இனியா கண்டுபிடிச்சது என்ன? #shorts",
    "published": "2026-11-21",
    "length_sec": 55,
-   "views": 124,
+   "views": 125,
    "avg_sec": 38,
    "pct": 69.9,
    "subs": 0,
@@ -335,9 +438,9 @@
    "title": "டூம்ஸ்டே 😱 7 நாள்ல உலகமே இருட்டாகும்! மீரா கண்டுபிடிச்ச ரகசியம் | டூம்ஸ்டே பகுதி 1",
    "published": "2026-11-21",
    "length_sec": 586,
-   "views": 73,
-   "avg_sec": 72,
-   "pct": 12.4,
+   "views": 74,
+   "avg_sec": 71,
+   "pct": 12.2,
    "subs": 0,
    "likes": 3,
    "comments": 3
@@ -359,9 +462,9 @@
    "title": "அப்பா எழுதிய அந்த ஒரு வார்த்தை",
    "published": "2026-11-20",
    "length_sec": 895,
-   "views": 709,
-   "avg_sec": 176,
-   "pct": 19.8,
+   "views": 711,
+   "avg_sec": 175,
+   "pct": 19.6,
    "subs": 1,
    "likes": 2,
    "comments": 0
@@ -371,9 +474,9 @@
    "title": "அம்மாவுக்குத் தெரியாத அந்த ரகசியம்",
    "published": "2026-11-19",
    "length_sec": 1254,
-   "views": 158,
-   "avg_sec": 157,
-   "pct": 12.6,
+   "views": 161,
+   "avg_sec": 156,
+   "pct": 12.5,
    "subs": 0,
    "likes": 3,
    "comments": 0
@@ -394,127 +497,132 @@
  "traffic": [
   {
    "source": "SHORTS",
-   "views": 1785,
-   "avg_sec": 20
+   "views": 2672,
+   "avg_sec": 26
   },
   {
    "source": "SUBSCRIBER",
-   "views": 979,
-   "avg_sec": 184
+   "views": 1063,
+   "avg_sec": 187
   },
   {
    "source": "RELATED_VIDEO",
-   "views": 439,
-   "avg_sec": 104
+   "views": 488,
+   "avg_sec": 103
   },
   {
    "source": "YT_CHANNEL",
-   "views": 142,
-   "avg_sec": 64
-  },
-  {
-   "source": "EXT_URL",
-   "views": 38,
-   "avg_sec": 51
+   "views": 171,
+   "avg_sec": 77
   },
   {
    "source": "YT_SEARCH",
-   "views": 37,
-   "avg_sec": 5
+   "views": 102,
+   "avg_sec": 14
+  },
+  {
+   "source": "EXT_URL",
+   "views": 41,
+   "avg_sec": 68
   },
   {
    "source": "YT_OTHER_PAGE",
-   "views": 21,
-   "avg_sec": 154
-  },
-  {
-   "source": "NO_LINK_OTHER",
-   "views": 5,
-   "avg_sec": 170
+   "views": 24,
+   "avg_sec": 146
   },
   {
    "source": "NOTIFICATION",
-   "views": 5,
-   "avg_sec": 16
+   "views": 11,
+   "avg_sec": 26
+  },
+  {
+   "source": "NO_LINK_OTHER",
+   "views": 4,
+   "avg_sec": 32
   },
   {
    "source": "SHORTS_CONTENT_LINKS",
-   "views": 3,
-   "avg_sec": 75
+   "views": 4,
+   "avg_sec": 57
   },
   {
    "source": "PLAYLIST",
-   "views": 1,
-   "avg_sec": 7
+   "views": 2,
+   "avg_sec": 6
   },
   {
    "source": "END_SCREEN",
+   "views": 2,
+   "avg_sec": 58
+  },
+  {
+   "source": "SOUND_PAGE",
    "views": 1,
-   "avg_sec": 59
+   "avg_sec": 7
   }
  ],
  "audience": [
   {
    "age": "age18-24",
    "gender": "male",
-   "pct": 3.0
+   "pct": 3.9
   },
   {
    "age": "age25-34",
    "gender": "female",
-   "pct": 3.1
+   "pct": 2.7
   },
   {
    "age": "age25-34",
    "gender": "male",
-   "pct": 6.7
+   "pct": 7.4
   },
   {
    "age": "age35-44",
    "gender": "female",
-   "pct": 5.0
+   "pct": 5.2
   },
   {
    "age": "age35-44",
    "gender": "male",
-   "pct": 7.0
+   "pct": 8.4
   },
   {
    "age": "age45-54",
    "gender": "female",
-   "pct": 7.6
+   "pct": 7.4
   },
   {
    "age": "age45-54",
    "gender": "male",
-   "pct": 7.1
+   "pct": 8.7
   },
   {
    "age": "age55-64",
    "gender": "female",
-   "pct": 9.4
+   "pct": 9.1
   },
   {
    "age": "age55-64",
    "gender": "male",
-   "pct": 13.6
+   "pct": 14.0
   },
   {
    "age": "age65-",
    "gender": "female",
-   "pct": 16.6
+   "pct": 13.8
   },
   {
    "age": "age65-",
    "gender": "male",
-   "pct": 20.9
+   "pct": 19.4
   }
  ],
  "retention": {
-  "date": "2026-11-29",
-  "at_10": 0.7193,
-  "at_25": 0.29696666666666666,
-  "at_50": 0.1805,
-  "at_75": 0.13093333333333332
+  "date": "2026-11-30",
+  "at_10": 0.8702333333333332,
+  "at_25": 0.516,
+  "at_50": 0.41706666666666664,
+  "at_75": 0.3561
  }
 }
