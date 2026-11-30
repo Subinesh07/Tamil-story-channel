@@ -4,6 +4,12 @@ Uses the finished part videos kept in the GitHub release "videos" - no voice or 
 
 python src/compile_series.py            # compile every finished series not yet compiled
 python src/compile_series.py --dry-run  # only list what would be compiled
+python src/compile_series.py --series family-7   # (re)make one series now, even if compiled before
+python src/compile_series.py voices     # one-time: Leda voices for the full-story intro / part break / outro
+
+30 Nov 2026 (owner's request): each part's own intro and outro are cut out; the full story gets ONE new
+intro, a short "Subscribe + bell" break after every part, ONE new outro, its own thumbnail and description,
+and goes into the "முழு கதைகள்" playlist as well as the series playlist.
 """
 import csv
 import json
@@ -39,13 +45,16 @@ def stamp(sec):
     return f"{h}:{m:02d}:{s:02d}" if h else f"{m:02d}:{s:02d}"
 
 
-def ready_series():
+def ready_series(only=None):
     data = json.loads((ROOT / "series.json").read_text(encoding="utf-8"))
     rows = list(csv.DictReader(open(ROOT / "stories.csv", encoding="utf-8")))
     now = datetime.now(timezone.utc)
     out = []
     for s in data["series"]:
-        if s["genre"] == "family emotional" or s.get("compilation_id") or s["parts_total"] < 2:
+        if only:
+            if s["id"] != only:
+                continue
+        elif s["genre"] == "family emotional" or s.get("compilation_id") or s["parts_total"] < 2:
             continue
         parts = {}
         for r in rows:
@@ -61,6 +70,130 @@ def ready_series():
     return data, out
 
 
+BRAND = ROOT / "assets" / "brand"
+FULL_PLAYLIST = "முழு கதைகள் – Tamil Full Stories"
+VOICES = {   # what Leda says - made ONCE (python src/compile_series.py voices), reused by every full story
+    "full_intro": ["வணக்கம்! நிலா கதைகளுக்கு வரவேற்கிறோம்.",
+                   "இதோ முழு கதை, ஆரம்பம் முதல் முடிவு வரை, ஒரே வீடியோவில்.",
+                   "இது ஒரு கற்பனை கதை. வாங்க, கதைக்குள்ள போகலாம்."],
+    "full_break": ["கதை பிடிச்சிருந்தா, சேனலை சப்ஸ்கிரைப் பண்ணி, பெல் பட்டனை அழுத்துங்க.",
+                   "இப்போ அடுத்த பகுதி."],
+    "full_outro": ["முழு கதையையும் பார்த்ததுக்கு ரொம்ப நன்றி!",
+                   "உங்களுக்கு பிடிச்ச பகுதி எது? கமெண்ட்ல சொல்லுங்க.",
+                   "சேனலை சப்ஸ்கிரைப் பண்ணி, பெல் பட்டனை அழுத்துங்க. தினமும் ஒரு புது கதை வரும்."],
+}
+W, H, FPS = 1920, 1080, 30
+ENC = ["-c:v", "libx264", "-preset", "veryfast", "-crf", "21", "-pix_fmt", "yuv420p", "-r", str(FPS),
+       "-c:a", "aac", "-b:a", "160k", "-ar", "48000", "-ac", "2"]
+
+
+def make_voices():
+    import shutil
+    from gemini_voice import synthesize
+    BRAND.mkdir(parents=True, exist_ok=True)
+    for name, lines in VOICES.items():
+        out = BRAND / f"{name}.wav"
+        if out.exists():
+            log.info("%s already made", out.name)
+            continue
+        wavs = [str(p[0]) for p in synthesize(lines, name)]
+        if len(wavs) == 1:
+            shutil.copy(wavs[0], out)
+        else:
+            lst = out.with_suffix(".txt")
+            lst.write_text("".join(f"file '{w}'\n" for w in wavs))
+            subprocess.run(["ffmpeg", "-y", "-f", "concat", "-safe", "0", "-i", str(lst), str(out)], check=True)
+            lst.unlink()
+        log.info("Made %s (%.1f s)", out.name, ffprobe_dur(out))
+
+
+_WHISPER = None
+
+
+def story_span(path):
+    """(start, end) of the story itself inside a part video: after the old spoken title card +
+    'இது ஒரு கற்பனை கதை' at the start (older parts only), and before the closing
+    'இது ஒரு கற்பனை கதை' + engagement lines + outro. Found by listening (Whisper word times)."""
+    global _WHISPER
+    from faster_whisper import WhisperModel
+    _WHISPER = _WHISPER or WhisperModel("small", device="cpu", compute_type="int8", cpu_threads=4)
+    total = ffprobe_dur(path)
+
+    def words(a, b):
+        wav = WORK / "span.wav"
+        subprocess.run(["ffmpeg", "-y", "-v", "error", "-ss", f"{a:.2f}", "-t", f"{b - a:.2f}", "-i", str(path),
+                        "-ac", "1", "-ar", "16000", str(wav)], check=True)
+        segs, _ = _WHISPER.transcribe(str(wav), language="ta", word_timestamps=True, beam_size=1,
+                                      condition_on_previous_text=False, vad_filter=False)
+        return [(a + w.start, a + w.end, w.word.strip()) for sg in segs for w in (sg.words or [])]
+
+    def marks(ws):
+        return [i for i, w in enumerate(ws) if "கற்பனை" in w[2] or "கற்பன" in w[2]]
+
+    start = 0.0
+    head = words(0, min(50, total))
+    m = [i for i in marks(head) if head[i][0] < 45]
+    if m:   # old intro: cut right after "... கற்பனை கதை"
+        i = m[0]
+        start = head[min(i + 1, len(head) - 1)][1] + 0.25
+    tail_from = max(0, total - 160)
+    tail = words(tail_from, total)
+    m = marks(tail)
+    if not m:
+        raise RuntimeError(f"closing fiction line not heard in {path.name} - not cutting blindly")
+    i = m[-1] if len(m) == 1 else m[0]
+    j = max(0, i - 2)   # "இது ஒரு கற்பனை" - cut before "இது"
+    end = tail[j][0] - 0.30
+    if end - start < 120:
+        raise RuntimeError(f"{path.name}: story span too short ({start:.1f}-{end:.1f})")
+    log.info("%s: story %.1f s -> %.1f s (of %.1f s)", path.name, start, end, total)
+    return start, end
+
+
+def _card(bg_frame, lines, out_png):
+    """1920x1080 card: blurred story picture + big Tamil lines."""
+    import re
+    from PIL import Image, ImageDraw, ImageFilter
+    from thumb_v2 import WHITE, YELLOW, _font, heavy
+    base = Image.open(bg_frame).convert("RGB").resize((W, H)).filter(ImageFilter.GaussianBlur(26))
+    img = Image.blend(base, Image.new("RGB", (W, H), (0, 0, 0)), 0.55)
+    d = ImageDraw.Draw(img)
+    sizes = [(t, c, sz) for t, c, sz in lines]
+    total_h = sum(int(sz * 1.5) for _, _, sz in sizes)
+    y = (H - total_h) // 2
+    for text, col, size in sizes:
+        text = re.sub(r"[^஀-௿\w\s!?.,:–-]", "", text).strip()
+        while size > 40 and d.textlength(text, font=_font(size)) > W - 200:
+            size -= 4
+        f = _font(size)
+        x = (W - int(d.textlength(text, font=f))) // 2
+        heavy(d, (x, y), text, f, YELLOW if col == "y" else WHITE, outline=8, shadow=5)
+        y += int(size * 1.5)
+    img.save(out_png)
+    return out_png
+
+
+def _card_clip(png, voice, out, min_secs=4.0):
+    if voice.exists():
+        secs = max(min_secs, ffprobe_dur(voice) + 0.8)
+        audio = ["-i", str(voice)]
+        af = f"[1:a]aresample=48000,adelay=300|300,apad,atrim=0:{secs:.2f}[a]"
+    else:
+        secs = min_secs
+        audio = ["-f", "lavfi", "-i", "anullsrc=r=48000:cl=stereo"]
+        af = f"[1:a]atrim=0:{secs:.2f}[a]"
+    subprocess.run(["ffmpeg", "-y", "-v", "error", "-loop", "1", "-t", f"{secs:.2f}", "-i", str(png), *audio,
+                    "-filter_complex", f"[0:v]scale={W}:{H},fps={FPS},format=yuv420p,fade=t=in:d=0.4[v];{af}",
+                    "-map", "[v]", "-map", "[a]", "-t", f"{secs:.2f}", *ENC, str(out)], check=True)
+    return out
+
+
+def _frame(path, at, out):
+    subprocess.run(["ffmpeg", "-y", "-v", "error", "-ss", f"{at:.2f}", "-i", str(path), "-frames:v", "1",
+                    str(out)], check=True)
+    return out
+
+
 def build(s, parts):
     WORK.mkdir(parents=True, exist_ok=True)
     files = []
@@ -72,45 +205,153 @@ def build(s, parts):
             if res.returncode or not dest.exists():
                 raise FileNotFoundError(f"{name} is not kept in the '{RELEASE}' release")
         files.append(dest)
-    lst = WORK / f"{s['id']}.txt"
-    lst.write_text("".join(f"file '{f}'\n" for f in files), encoding="utf-8")
-    out = WORK / f"{s['id']}_full.mp4"
-    r = subprocess.run(["ffmpeg", "-y", "-f", "concat", "-safe", "0", "-i", str(lst), "-c", "copy",
-                        "-movflags", "+faststart", str(out)], capture_output=True, text=True)
-    total = sum(ffprobe_dur(f) for f in files)
-    if r.returncode or abs(ffprobe_dur(out) - total) > 5:
-        log.info("Fast join failed; re-encoding")
-        ins, graph = [], ""
-        for i, f in enumerate(files):
-            ins += ["-i", str(f)]
-            graph += f"[{i}:v]scale=1920:1080:force_original_aspect_ratio=decrease,pad=1920:1080:(ow-iw)/2:(oh-ih)/2,setsar=1,fps=30[v{i}];[{i}:a]aresample=48000[a{i}];"
-        graph += "".join(f"[v{i}][a{i}]" for i in range(len(files))) + f"concat=n={len(files)}:v=1:a=1[v][a]"
-        subprocess.run(["ffmpeg", "-y", *ins, "-filter_complex", graph, "-map", "[v]", "-map", "[a]",
-                        "-c:v", "libx264", "-preset", "veryfast", "-crf", "22", "-c:a", "aac", "-b:a", "160k",
-                        "-movflags", "+faststart", str(out)], check=True)
-    chapters, t = [], 0.0
-    for k, (f, r) in enumerate(zip(files, parts), 1):
+    spans = [story_span(f) for f in files]
+    n, name = len(files), s["title_ta"]
+    segs = []
+    # one new intro
+    bg = _frame(files[0], spans[0][0] + 30, WORK / "bg_intro.jpg")
+    png = _card(bg, [("நிலா கதைகள்", "w", 70), (name, "y", 150), ("முழு கதை", "w", 120),
+                     (f"எல்லா {n} பகுதிகளும் ஒரே வீடியோவில்", "w", 70)], WORK / "intro.png")
+    segs.append(_card_clip(png, BRAND / "full_intro.wav", WORK / "seg_intro.mp4", 5.0))
+    chapters, t = [f"00:00 தொடக்கம்"], ffprobe_dur(segs[0])
+    for k, (f, (a, b), r) in enumerate(zip(files, spans, parts), 1):
+        out = WORK / f"seg_part{k}.mp4"
+        subprocess.run(["ffmpeg", "-y", "-v", "error", "-ss", f"{a:.2f}", "-to", f"{b:.2f}", "-i", str(f),
+                        "-vf", f"scale={W}:{H}:force_original_aspect_ratio=decrease,pad={W}:{H}:(ow-iw)/2:(oh-ih)/2,"
+                               f"setsar=1,fps={FPS},format=yuv420p,fade=t=in:d=0.5,fade=t=out:st={b - a - 0.6:.2f}:d=0.6",
+                        "-af", f"aresample=48000,afade=t=in:d=0.3,afade=t=out:st={b - a - 0.6:.2f}:d=0.6",
+                        *ENC, str(out)], check=True)
         head = r["title_ta"].split(" | ")[0].replace("டூம்ஸ்டே 😱", "").strip()
         chapters.append(f"{stamp(t)} பகுதி {k} – {head[:60]}")
-        t += ffprobe_dur(f)
-    return out, "\n".join(chapters), t
+        segs.append(out)
+        t += ffprobe_dur(out)
+        if k < n:   # Subscribe + bell break after every part
+            bgk = _frame(f, b - 3, WORK / f"bg_break{k}.jpg")
+            pngk = _card(bgk, [(f"பகுதி {k} முடிந்தது", "w", 90), ("சேனலை Subscribe பண்ணுங்க", "y", 120),
+                               ("பெல் பட்டனை அழுத்துங்க", "y", 110), (f"அடுத்து: பகுதி {k + 1}", "w", 90)],
+                         WORK / f"break{k}.png")
+            segs.append(_card_clip(pngk, BRAND / "full_break.wav", WORK / f"seg_break{k}.mp4", 4.5))
+            t += ffprobe_dur(segs[-1])
+    # one new outro
+    bgo = _frame(files[-1], spans[-1][1] - 3, WORK / "bg_outro.jpg")
+    pngo = _card(bgo, [("முழு கதையும் பார்த்ததுக்கு நன்றி!", "w", 100), ("சேனலை Subscribe பண்ணுங்க", "y", 120),
+                       ("பெல் பட்டனை அழுத்துங்க", "y", 110), ("உங்களுக்கு பிடிச்ச பகுதி எது? கமெண்ட்ல சொல்லுங்க", "w", 70)],
+                 WORK / "outro.png")
+    segs.append(_card_clip(pngo, BRAND / "full_outro.wav", WORK / "seg_outro.mp4", 8.0))
+    chapters.append(f"{stamp(t)} நன்றி")
+    lst = WORK / f"{s['id']}.txt"
+    lst.write_text("".join(f"file '{x}'\n" for x in segs), encoding="utf-8")
+    out = WORK / f"{s['id']}_full.mp4"
+    subprocess.run(["ffmpeg", "-y", "-v", "error", "-f", "concat", "-safe", "0", "-i", str(lst), "-c", "copy",
+                    "-movflags", "+faststart", str(out)], check=True)
+    total = ffprobe_dur(out)
+    log.info("Full story: %d parts, intro + %d breaks + outro, %.1f min", n, n - 1, total / 60)
+    return out, "\n".join(chapters), total
 
 
-def thumbnail(s, parts):
-    covers = {"doomsday-1": "doomsday.jpg", "family-1": "nizhal_nijamanal.jpg"}
-    p = ROOT / "previews" / "covers" / covers.get(s["id"], f"{s['id']}.jpg")
-    if p.exists():
-        return p
-    name = f"story_{parts[0]['id']}_thumbnail.jpg"
-    if gh("release", "download", RELEASE, "-p", name, "-D", str(WORK), "--clobber", check=False).returncode == 0:
-        return WORK / name
-    return None
+def thumbnail(s, parts, total):
+    """Own design: two story pictures (start and end of the story), series name, a huge 'முழு கதை',
+    'all N parts in one video' and the length."""
+    from PIL import Image, ImageDraw, ImageFilter
+    from thumb_v2 import BLACK, RED, WHITE, YELLOW, _font, heavy
+    TW, TH = 1280, 720
+    pics = []
+    for r, k in ((parts[0], 2), (parts[-1], 4)):
+        nm = f"row{r['id']}_pic{k}.png"
+        if gh("release", "download", RELEASE, "-p", nm, "-D", str(WORK), "--clobber", check=False).returncode == 0:
+            pics.append(WORK / nm)
+    if len(pics) < 2:   # fall back to frames from the parts
+        pics = [_frame(WORK / f"story_{parts[0]['id']}.mp4", 60, WORK / "t1.jpg"),
+                _frame(WORK / f"story_{parts[-1]['id']}.mp4", 300, WORK / "t2.jpg")]
+    img = Image.new("RGB", (TW, TH), BLACK)
+    for i, p in enumerate(pics[:2]):
+        im = Image.open(p).convert("RGB")
+        r = max(TW / 2 / im.width, TH / im.height)
+        im = im.resize((int(im.width * r) + 1, int(im.height * r) + 1))
+        x0 = (im.width - TW // 2) // 2
+        img.paste(im.crop((x0, 0, x0 + TW // 2, TH)), (i * TW // 2, 0))
+    d = ImageDraw.Draw(img, "RGBA")
+    d.rectangle([TW // 2 - 4, 0, TW // 2 + 4, TH], fill=WHITE)
+    for y in range(TH // 2, TH):   # dark bottom so the text stands out
+        d.line([(0, y), (TW, y)], fill=(0, 0, 0, int(215 * (y - TH // 2) / (TH // 2))))
+    name = s["title_ta"]
+    f = _font(64)
+    w = int(d.textlength(name, font=f))
+    d.rectangle([30, 26, 30 + w + 50, 26 + 100], fill=RED, outline=BLACK, width=5)
+    heavy(d, (55, 30), name, f, WHITE, outline=6, shadow=0)
+    mins = int(round(total / 60))
+    f2 = _font(46)
+    badge = f"{mins} நிமிடம்"
+    bw = int(d.textlength(badge, font=f2))
+    d.rectangle([TW - bw - 80, 30, TW - 30, 112], fill=YELLOW, outline=BLACK, width=5)
+    d.text((TW - bw - 55, 36), badge, font=f2, fill=BLACK)
+    big = "முழு கதை"
+    size = 200
+    while d.textlength(big, font=_font(size)) > TW - 80:
+        size -= 6
+    fb = _font(size)
+    heavy(d, ((TW - int(d.textlength(big, font=fb))) // 2, TH - size - 150), big, fb, YELLOW, outline=14, shadow=9)
+    sub = f"எல்லா {len(parts)} பகுதிகளும் ஒரே வீடியோவில்"
+    ss = 58
+    while ss > 30 and d.textlength(sub, font=_font(ss)) > TW - 120:
+        ss -= 3
+    fs = _font(ss)
+    heavy(d, ((TW - int(d.textlength(sub, font=fs))) // 2, TH - 108), sub, fs, WHITE, outline=7, shadow=4)
+    out = WORK / f"{s['id']}_full_thumb.jpg"
+    img.save(out, quality=92)
+    return out
+
+
+def description(s, parts, total):
+    """Tamil description written from the parts' own descriptions (no spoilers of the ending)."""
+    import re
+    from engage import FICTION_DESC
+
+    def first(txt):
+        txt = re.split(r"\n", (txt or "").strip())[0]
+        return re.split(r"(?<=[.?!।])\s", txt)[0].strip()
+
+    name, n = s["title_ta"], len(parts)
+    hook = first(parts[0].get("description_ta")) or first(parts[0].get("title_ta"))
+    lines = [f"🎬 {name} – முழு கதை, ஆரம்பம் முதல் முடிவு வரை ({int(round(total / 60))} நிமிடங்கள்).",
+             f"எல்லா {n} பகுதிகளும் ஒரே வீடியோவில் – இடைவேளை இல்லாம நிம்மதியா பாருங்க!", "", hook, "",
+             "📌 பகுதிகள்:"]
+    for k, r in enumerate(parts, 1):
+        lines.append(f"பகுதி {k}: {first(r.get('description_ta')) or r['title_ta'].split(' | ')[0]}")
+    lines += ["", "🔔 இது போல குடும்பக் கதைகளுக்கு சேனலை Subscribe பண்ணி பெல் பட்டனை அழுத்துங்க.",
+              "📂 மற்ற முழு கதைகள்: \"முழு கதைகள்\" playlist-ல பாருங்க.", "", FICTION_DESC]
+    return "\n".join(lines)
+
+
+def add_to_full_playlist(vid):
+    try:
+        import time
+        from channel_tools import PLAYLIST_FILE, _find_or_create, _load, _yt
+        yt, known = _yt(), _load()
+        pid = _find_or_create(yt, FULL_PLAYLIST, known)
+        for attempt in range(4):
+            try:
+                yt.playlistItems().insert(part="snippet", body={"snippet": {
+                    "playlistId": pid, "resourceId": {"kind": "youtube#video", "videoId": vid}}}).execute()
+                break
+            except Exception:
+                if attempt == 3:
+                    raise
+                time.sleep(15)
+        PLAYLIST_FILE.write_text(json.dumps(known, ensure_ascii=False, indent=1), encoding="utf-8")
+        log.info("Added %s to playlist %s", vid, FULL_PLAYLIST)
+    except Exception as e:
+        log.warning("Full-stories playlist add failed: %s", str(e)[:200])
 
 
 def main():
     logging.basicConfig(level=logging.INFO, format="%(asctime)s %(levelname)s %(message)s")
+    if "voices" in sys.argv:
+        make_voices()
+        return
     dry = "--dry-run" in sys.argv
-    data, todo = ready_series()
+    only = sys.argv[sys.argv.index("--series") + 1] if "--series" in sys.argv else None
+    data, todo = ready_series(only)
     if not todo:
         log.info("No finished series waiting for a compilation")
         return
@@ -122,29 +363,35 @@ def main():
             video, chapters, total = build(s, parts)
         except Exception as e:
             log.warning("Compilation of %s skipped: %s", s["id"], str(e)[:200])
+            if only:
+                raise
             continue
         last = datetime.fromisoformat(parts[-1]["publish_at"]).astimezone(IST)
         when = (last + timedelta(days=1)).replace(hour=15, minute=0, second=0, microsecond=0)
         when = max(when, datetime.now(IST) + timedelta(hours=1))
-        mins = int(total // 60)
-        name = s["title_ta"]
-        title = f"{name} – முழு கதை | எல்லா {len(parts)} பகுதிகளும் ஒரே வீடியோவில் 🎬"
+        name, n = s["title_ta"], len(parts)
+        hook = parts[0]["title_ta"].split(" | ")[0].split(" – ")[0].strip(" .…")
+        title = f"{hook}… | {name} – முழு கதை (எல்லா {n} பகுதிகளும்)"
         if len(title) > 100:
-            title = f"{name[:60]} – முழு கதை (எல்லா பகுதிகளும்) 🎬"[:100]
-        desc = (f"🎬 {name} – முழு கதை, ஆரம்பம் முதல் முடிவு வரை ({mins} நிமிடங்கள்).\n"
-                f"எல்லா {len(parts)} பகுதிகளும் ஒரே வீடியோவில் – நிம்மதியா உட்கார்ந்து பாருங்க!\n\n"
-                f"{s.get('premise_ta') or ''}".strip())
-        row = {"title_ta": title, "description_ta": desc, "script_ta": "", "chapters": chapters,
-               "publish_at": when.isoformat(), "genre": s["genre"], "series_id": s["id"]}
+            room = 100 - len(f"… | {name} – முழு கதை (எல்லா {n} பகுதிகளும்)")
+            title = f"{hook[:max(15, room)].rsplit(' ', 1)[0]}… | {name} – முழு கதை (எல்லா {n} பகுதிகளும்)"[:100]
+        row = {"title_ta": title, "description_ta": description(s, parts, total), "script_ta": "",
+               "chapters": chapters, "publish_at": when.isoformat(), "genre": s["genre"], "series_id": "",
+               "publish_note": "full"}
         from youtube_upload import set_thumbnail, upload
         vid = upload(video, row)
-        th = thumbnail(s, parts)
-        if th:
-            set_thumbnail(vid, th)
+        try:
+            set_thumbnail(vid, thumbnail(s, parts, total))
+        except Exception as e:
+            log.warning("Full-story thumbnail failed: %s", str(e)[:150])
         from channel_tools import add_to_playlist, post_comment
-        add_to_playlist(row, vid)
-        post_comment({"series_id": ""}, vid, f"இந்த கதையில உங்களுக்கு பிடிச்ச பகுதி எது? ({len(parts)} பகுதிகள்)")
+        add_to_playlist(dict(row, series_id=s["id"]), vid)
+        add_to_full_playlist(vid)
+        post_comment({"series_id": ""}, vid, f"இந்த கதையில உங்களுக்கு பிடிச்ச பகுதி எது? ({n} பகுதிகள்)")
+        old = s.get("compilation_id")
         s["compilation_id"] = vid
+        if old and old != vid:
+            s.setdefault("old_compilations", []).append(old)
         import series as S
         S.save(data)
         try:
@@ -152,7 +399,8 @@ def main():
             ST.event(f"Full-story compilation of {s['title_en']} uploaded: {vid} (public {when:%d %b %I:%M %p})")
         except Exception:
             pass
-        log.info("Compilation uploaded: %s (public %s)", vid, when.isoformat())
+        log.info("Compilation uploaded: %s (public %s)%s", vid, when.isoformat(),
+                 f" - replaces {old} (delete that one in Studio)" if old and old != vid else "")
 
 
 if __name__ == "__main__":
