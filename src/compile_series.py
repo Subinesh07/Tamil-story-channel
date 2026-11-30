@@ -110,10 +110,40 @@ def make_voices():
 _WHISPER = None
 
 
-def story_span(path):
-    """(start, end) of the story itself inside a part video: after the old spoken title card +
-    'இது ஒரு கற்பனை கதை' at the start (older parts only), and before the closing
-    'இது ஒரு கற்பனை கதை' + engagement lines + outro. Found by listening (Whisper word times)."""
+def _norm(t):
+    import re
+    return re.sub(r"[^஀-௿]", "", t or "")
+
+
+def _script_sentences(row):
+    import re
+    txt = (row.get("script_ta") or "").replace(".।", "।")
+    out = [re.sub(r"^\s*\d+\.\s*", "", x).strip() for x in re.split(r"[।\n]", txt)]
+    return [x for x in out if len(_norm(x)) > 8]
+
+
+def _best(ws, sentence, from_end):
+    """Where Whisper's words best match a known script sentence -> (i, j, ratio)."""
+    from difflib import SequenceMatcher
+    target = _norm(sentence)
+    n = max(3, len(sentence.split()))
+    best = (None, None, 0.0)
+    for j in range(len(ws)):
+        for k in (n - 2, n - 1, n, n + 1, n + 2):
+            i = j - k + 1
+            if i < 0 or k < 2:
+                continue
+            cand = _norm("".join(w[2] for w in ws[i:j + 1]))
+            r = SequenceMatcher(None, cand, target).ratio()
+            if r > best[2] or (r == best[2] and from_end and best[1] is not None and j > best[1]):
+                best = (i, j, r)
+    return best
+
+
+def story_span(path, row):
+    """(start, end) of the story itself inside a part video, so each part's own intro (older parts:
+    spoken title + 'இது ஒரு கற்பனை கதை') and outro (fiction line, quiz/comment lines, subscribe ask) are cut.
+    Found by listening: Whisper word times matched against the part's own first and last script sentence."""
     global _WHISPER
     from faster_whisper import WhisperModel
     _WHISPER = _WHISPER or WhisperModel("small", device="cpu", compute_type="int8", cpu_threads=4)
@@ -127,26 +157,28 @@ def story_span(path):
                                       condition_on_previous_text=False, vad_filter=False)
         return [(a + w.start, a + w.end, w.word.strip()) for sg in segs for w in (sg.words or [])]
 
-    def marks(ws):
-        return [i for i, w in enumerate(ws) if "கற்பனை" in w[2] or "கற்பன" in w[2]]
-
-    start = 0.0
-    head = words(0, min(50, total))
-    m = [i for i in marks(head) if head[i][0] < 45]
-    if m:   # old intro: cut right after "... கற்பனை கதை"
-        i = m[0]
-        start = head[min(i + 1, len(head) - 1)][1] + 0.25
-    tail_from = max(0, total - 160)
+    sents = _script_sentences(row)
+    if len(sents) < 5:
+        raise RuntimeError(f"row {row.get('id')}: script not found")
+    head = words(0, min(45, total))
+    i, j, r = _best(head, sents[0], from_end=False)
+    start = max(0.0, head[i][0] - 0.2) if i is not None and r >= 0.45 else 0.0
+    if start < 1.5:
+        start = 0.0
+    log.info("%s: first sentence heard at %.1f s (match %.2f)", path.name, start, r)
+    tail_from = max(0, total - 130)
     tail = words(tail_from, total)
-    m = marks(tail)
-    if not m:
-        raise RuntimeError(f"closing fiction line not heard in {path.name} - not cutting blindly")
-    i = m[-1] if len(m) == 1 else m[0]
-    j = max(0, i - 2)   # "இது ஒரு கற்பனை" - cut before "இது"
-    end = tail[j][0] - 0.30
-    if end - start < 120:
-        raise RuntimeError(f"{path.name}: story span too short ({start:.1f}-{end:.1f})")
-    log.info("%s: story %.1f s -> %.1f s (of %.1f s)", path.name, start, end, total)
+    i, j, r = _best(tail, sents[-1], from_end=True)
+    if i is not None and r >= 0.45:
+        end = tail[j][1] + 0.35
+    else:   # fall back to the closing fiction line
+        m = [k for k, w in enumerate(tail) if "கற்பன" in w[2] or "கர்பன" in w[2]]
+        if not m:
+            raise RuntimeError(f"{path.name}: last story sentence not heard (best match {r:.2f}) - not cutting blindly")
+        end = tail[max(0, m[0] - 2)][0] - 0.3
+    if not (15 <= total - end <= 125) or end - start < 120:
+        raise RuntimeError(f"{path.name}: odd cut {start:.1f}-{end:.1f} of {total:.1f} - not cutting blindly")
+    log.info("%s: story %.1f s -> %.1f s (of %.1f s; last-sentence match %.2f)", path.name, start, end, total, r)
     return start, end
 
 
@@ -205,7 +237,7 @@ def build(s, parts):
             if res.returncode or not dest.exists():
                 raise FileNotFoundError(f"{name} is not kept in the '{RELEASE}' release")
         files.append(dest)
-    spans = [story_span(f) for f in files]
+    spans = [story_span(f, r) for f, r in zip(files, parts)]
     n, name = len(files), s["title_ta"]
     segs = []
     # one new intro
