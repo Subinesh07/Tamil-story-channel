@@ -9,13 +9,13 @@
   },
   "trending_themes": [
     "பயங்கரம்",
-    "லாரி",
-    "டிரைவர்களை",
-    "வேட்டையாடும்",
+    "இரவு",
     "ஆவியின்",
-    "உயிரை",
-    "நடுங்க",
-    "வைக்கும்"
+    "மணிக்கு",
+    "சிவகாசி",
+    "இரட்டை",
+    "ஆவிகளின்",
+    "திகில்"
   ],
   "engagement_push": false,
   "history": [
@@ -63,6 +63,12 @@
       "date": "2026-11-28",
       "changes": [
         "Story writer will lean towards these popular themes (ideas only): பயங்கரம், லாரி, டிரைவர்களை, வேட்டையாடும், ஆவியின், உயிரை, நடுங்க, வைக்கும்"
+      ]
+    },
+    {
+      "date": "2026-12-02",
+      "changes": [
+        "Story writer will lean towards these popular themes (ideas only): பயங்கரம், இரவு, ஆவியின், மணிக்கு, சிவகாசி, இரட்டை, ஆவிகளின், திகில்"
       ]
     }
   ]
