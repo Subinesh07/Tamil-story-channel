@@ -592,6 +592,12 @@
  },
  "events": [
   {
+   "at": "2026-12-01T10:44:21+00:00",
+   "row": "",
+   "level": "info",
+   "msg": "Full-story compilation of Amma's House uploaded: 5BHbC6T-V6c (public 01 Dec 05:13 PM)"
+  },
+  {
    "at": "2026-12-01T08:12:43+00:00",
    "row": "26",
    "level": "info",
@@ -1064,12 +1070,6 @@
    "row": "9",
    "level": "warn",
    "msg": "Paused: scene 1: every candidate was rejected by the checker (checker answer did not cover every picture); pausing - the next run tries again"
-  },
-  {
-   "at": "2026-11-23T21:41:00+00:00",
-   "row": "9",
-   "level": "warn",
-   "msg": "Paused: no Gemini key for the picture checker"
   }
  ],
  "limits": {
