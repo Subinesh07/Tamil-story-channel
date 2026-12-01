@@ -171,13 +171,26 @@ def story_span(path, row):
     i, j, r = _best(tail, sents[-1], from_end=True)
     i2, j2, r2 = _best(tail, sents[-2], from_end=True)
     in_order = i is not None and j2 is not None and r2 >= 0.40 and j2 < i + 2
-    if i is not None and (r >= 0.45 or (r >= 0.30 and in_order)):
-        end = tail[j][1] + 0.35
-    else:   # fall back to the closing fiction line
-        m = [k for k, w in enumerate(tail) if "கற்பன" in w[2] or "கர்பன" in w[2]]
-        if not m:
-            raise RuntimeError(f"{path.name}: last story sentence not heard (best match {r:.2f}) - not cutting blindly")
-        end = tail[max(0, m[0] - 2)][0] - 0.3
+    c_last = tail[j][1] + 0.35 if i is not None and (r >= 0.45 or (r >= 0.30 and in_order)) else None
+    # where the part's own outro begins: its closing lines are known text too
+    outro_starts = []
+    try:
+        ends = json.loads(row.get("end_lines") or "[]")
+    except Exception:
+        ends = []
+    if ends:
+        ei, ej, er = _best(tail, ends[0], from_end=False)
+        if ei is not None and er >= 0.45:
+            outro_starts.append(tail[ei][0] - 0.3)
+    fic = [k for k, w in enumerate(tail) if "கற்பன" in w[2] or "கர்பன" in w[2]]
+    if fic:
+        outro_starts.append(tail[max(0, fic[0] - 2)][0] - 0.3)
+    if outro_starts and (c_last is None or min(outro_starts) >= c_last - 1.0):
+        end = min(outro_starts)
+    elif c_last is not None:
+        end = c_last
+    else:
+        raise RuntimeError(f"{path.name}: end of story not heard (last-sentence match {r:.2f}) - not cutting blindly")
     if not (10 <= total - end <= 95) or end - start < 120:
         raise RuntimeError(f"{path.name}: odd cut {start:.1f}-{end:.1f} of {total:.1f} - not cutting blindly")
     log.info("%s: story %.1f s -> %.1f s (of %.1f s; last-sentence match %.2f)", path.name, start, end, total, r)
