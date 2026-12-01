@@ -522,9 +522,29 @@
     "at": "2026-11-28T00:53:41+00:00"
    },
    "voice": {
-    "state": "waiting",
-    "note": "voice check could not run (gemini-3.5-flash HTTP 503); will retry next run",
-    "at": "2026-11-30T16:04:39+00:00"
+    "state": "done",
+    "note": "Leda voice ready, listening check and click check passed",
+    "at": "2026-12-01T07:35:54+00:00"
+   },
+   "pictures": {
+    "state": "done",
+    "note": "27 pictures, all real and different",
+    "at": "2026-12-01T07:39:55+00:00"
+   },
+   "video": {
+    "state": "done",
+    "note": "9.9 min, quality check passed",
+    "at": "2026-12-01T07:43:41+00:00"
+   },
+   "short": {
+    "state": "done",
+    "note": "Short 9pJBEr_Fd78 scheduled 30 min after the video",
+    "at": "2026-12-01T08:11:31+00:00"
+   },
+   "upload": {
+    "state": "done",
+    "note": "https://youtu.be/H5TaSNvENuE scheduled 2026-12-03T17:00",
+    "at": "2026-12-01T08:12:43+00:00"
    }
   },
   "27": {
@@ -571,6 +591,18 @@
   }
  },
  "events": [
+  {
+   "at": "2026-12-01T08:12:43+00:00",
+   "row": "26",
+   "level": "info",
+   "msg": "Video scheduled on YouTube (H5TaSNvENuE)"
+  },
+  {
+   "at": "2026-12-01T08:12:36+00:00",
+   "row": "",
+   "level": "info",
+   "msg": "Row 26: 1 extra Shorts scheduled (next afternoons, 1 PM)"
+  },
   {
    "at": "2026-11-30T20:32:36+00:00",
    "row": "",
@@ -1038,24 +1070,12 @@
    "row": "9",
    "level": "warn",
    "msg": "Paused: no Gemini key for the picture checker"
-  },
-  {
-   "at": "2026-11-23T21:21:19+00:00",
-   "row": "9",
-   "level": "warn",
-   "msg": "Paused: scene 2: every attempt was rejected by the checker (Kavin (the man) is pointing his finger instead of Oviya (the woman), which contradicts the request"
-  },
-  {
-   "at": "2026-11-23T21:12:33+00:00",
-   "row": "9",
-   "level": "warn",
-   "msg": "Paused: scene 1: every attempt was rejected by the checker (Extra person inside the car, while the prompt describes only Kavin and Oviya.); pausing - the next"
   }
  ],
  "limits": {
   "cloudflare": {
    "blocked_at": "2026-11-29T14:48:07+00:00",
-   "worked_at": "2026-11-29T21:54:49+00:00",
+   "worked_at": "2026-12-01T07:38:22+00:00",
    "note": "Cloudflare daily free allowance used up (HTTP 429: {\"errors\":[{\"message\":\"AiError: AiError: you have used up your daily free allocation of 10,000 neur",
    "last_reset_seen": "2026-11-29T21:54:49+00:00"
   },
@@ -1064,7 +1084,7 @@
    "note": "Pollinations free allowance used up"
   },
   "leda": {
-   "worked_at": "2026-11-29T14:47:26+00:00"
+   "worked_at": "2026-12-01T07:35:43+00:00"
   },
   "cloudflare_2": {
    "worked_at": "2026-11-29T04:44:40+00:00",
@@ -1246,6 +1266,17 @@
     "பெரிய ட்விஸ்ட் காத்திருக்கு"
    ],
    "at": "2026-11-29T22:57:50+00:00"
+  },
+  "26": {
+   "post": "🏠 நிழல் நிஜமானால் - பகுதி 6\n\n20 வருஷமா மறைஞ்சிருந்த அந்த ரகசியம் இப்போ வெளிய வருமா?\nஇனியாவோட குடும்பத்தை அழிக்கப் பார்க்குறது சொந்தக்காரங்க தானா? அந்த பழைய கடன் பத்திரத்துல அப்படி என்ன தான் இருக்கு?\n\n▶️ https://youtu.be/H5TaSNvENuE\n⏰ சாயங்காலம் 5 மணிக்கு – நிலா கதைகள்\n#நிலாகதைகள் #TamilStory",
+   "poll": "🗳️ சித்தப்பா கதிரவன் மேல உங்களுக்கு சந்தேகம் இருக்கா இல்லையா?",
+   "options": [
+    "கண்டிப்பா அவர்தான் வில்லன்!",
+    "அவர் மேல சந்தேகமே இல்ல",
+    "இன்னும் நிறைய ரகசியம் இருக்கு",
+    "இனியா கவனமா இருக்கணும்"
+   ],
+   "at": "2026-12-01T08:12:42+00:00"
   }
  }
 }
