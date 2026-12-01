@@ -160,23 +160,25 @@ def story_span(path, row):
     sents = _script_sentences(row)
     if len(sents) < 5:
         raise RuntimeError(f"row {row.get('id')}: script not found")
-    head = words(0, min(45, total))
+    head = words(0, min(40, total))
     i, j, r = _best(head, sents[0], from_end=False)
     start = max(0.0, head[i][0] - 0.2) if i is not None and r >= 0.45 else 0.0
     if start < 1.5:
         start = 0.0
     log.info("%s: first sentence heard at %.1f s (match %.2f)", path.name, start, r)
-    tail_from = max(0, total - 130)
+    tail_from = max(0, total - 95)
     tail = words(tail_from, total)
     i, j, r = _best(tail, sents[-1], from_end=True)
-    if i is not None and r >= 0.45:
+    i2, j2, r2 = _best(tail, sents[-2], from_end=True)
+    in_order = i is not None and j2 is not None and r2 >= 0.40 and j2 < i + 2
+    if i is not None and (r >= 0.45 or (r >= 0.30 and in_order)):
         end = tail[j][1] + 0.35
     else:   # fall back to the closing fiction line
         m = [k for k, w in enumerate(tail) if "கற்பன" in w[2] or "கர்பன" in w[2]]
         if not m:
             raise RuntimeError(f"{path.name}: last story sentence not heard (best match {r:.2f}) - not cutting blindly")
         end = tail[max(0, m[0] - 2)][0] - 0.3
-    if not (15 <= total - end <= 125) or end - start < 120:
+    if not (10 <= total - end <= 95) or end - start < 120:
         raise RuntimeError(f"{path.name}: odd cut {start:.1f}-{end:.1f} of {total:.1f} - not cutting blindly")
     log.info("%s: story %.1f s -> %.1f s (of %.1f s; last-sentence match %.2f)", path.name, start, end, total, r)
     return start, end
