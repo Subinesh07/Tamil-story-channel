@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30",
+ "updated": "2026-12-01",
  "daily": [
   {
    "date": "2026-11-18",
@@ -59,7 +59,7 @@
   },
   {
    "date": "2026-11-26",
-   "views": 397,
+   "views": 396,
    "watch_min": 191,
    "avg_sec": 43,
    "subs": 3
@@ -70,9 +70,28 @@
    "watch_min": 533,
    "avg_sec": 51,
    "subs": 2
+  },
+  {
+   "date": "2026-11-28",
+   "views": 286,
+   "watch_min": 107,
+   "avg_sec": 40,
+   "subs": 2
   }
  ],
  "videos": [
+  {
+   "id": "xln37CPu7U4",
+   "title": "அம்மாவை வீட்டை விட்டு வெளியேற்றிய மகன்: 4வது… | அம்மாவின் வீடு - பகுதி 4 | Tamil Family Story",
+   "published": "2026-11-29",
+   "length_sec": 566,
+   "views": 2,
+   "avg_sec": 427,
+   "pct": 75.5,
+   "subs": 0,
+   "likes": 1,
+   "comments": 2
+  },
   {
    "id": "GVK5nfdhBBU",
    "title": "மண்ணில் செய்த பறவை உடைந்தது… ஊரே தேடும்… | மழைச்சாரல் தாத்தா கதைகள் - பகுதி 1 | Tamil Family Story",
@@ -98,15 +117,51 @@
    "comments": 0
   },
   {
+   "id": "7jSAE9ignNE",
+   "title": "சொத்துக்காக போலி ஆவணம்? இனியா கண்டுபிடித்த அதிர்ச்சி உண்மை… என்ன… #shorts | Tamil Family Story",
+   "published": "2026-11-28",
+   "length_sec": 52,
+   "views": 120,
+   "avg_sec": 15,
+   "pct": 29.5,
+   "subs": 0,
+   "likes": 2,
+   "comments": 2
+  },
+  {
    "id": "e3axM8gmHiU",
    "title": "மகனும் மருமகளும் போட்ட பிளான்.. காமாட்சி பாட்டியின் மர்மமான… – கடைசில என்ன… | Tamil Family Story",
    "published": "2026-11-28",
    "length_sec": 53,
-   "views": 4,
-   "avg_sec": 17,
-   "pct": 33.6,
+   "views": 31,
+   "avg_sec": 30,
+   "pct": 56.9,
    "subs": 0,
    "likes": 1,
+   "comments": 3
+  },
+  {
+   "id": "bsMPzAf9FEI",
+   "title": "அம்மாவின் சொத்தை விற்க திட்டம் போட்ட மருமகள்! அதிர்ச்சி கொடுத்த… #shorts | Tamil Family Story",
+   "published": "2026-11-28",
+   "length_sec": 55,
+   "views": 12,
+   "avg_sec": 16,
+   "pct": 29.4,
+   "subs": 0,
+   "likes": 1,
+   "comments": 1
+  },
+  {
+   "id": "4POhBmuELSI",
+   "title": "சொத்துக்காக போலி ஆவணம்? இனியா கண்டுபிடித்த… | நிழல் நிஜமானால் - பகுதி 3 | Tamil Family Story",
+   "published": "2026-11-28",
+   "length_sec": 605,
+   "views": 7,
+   "avg_sec": 232,
+   "pct": 38.4,
+   "subs": 0,
+   "likes": 3,
    "comments": 2
   },
   {
@@ -114,47 +169,23 @@
    "title": "அம்மாவின் சொத்தை விற்க திட்டம் போட்ட மருமகள்!… | அம்மாவின் வீடு - பகுதி 3 | Tamil Family Story",
    "published": "2026-11-28",
    "length_sec": 584,
-   "views": 3,
-   "avg_sec": 318,
-   "pct": 54.5,
+   "views": 7,
+   "avg_sec": 221,
+   "pct": 37.9,
    "subs": 0,
    "likes": 2,
    "comments": 3
-  },
-  {
-   "id": "4POhBmuELSI",
-   "title": "சொத்துக்காக போலி ஆவணம்? இனியா கண்டுபிடித்த… | நிழல் நிஜமானால் - பகுதி 3 | Tamil Family Story",
-   "published": "2026-11-28",
-   "length_sec": 605,
-   "views": 1,
-   "avg_sec": 455,
-   "pct": 75.2,
-   "subs": 0,
-   "likes": 0,
-   "comments": 0
-  },
-  {
-   "id": "bsMPzAf9FEI",
-   "title": "அம்மாவின் சொத்தை விற்க திட்டம் போட்ட மருமகள்! அதிர்ச்சி கொடுத்த… #shorts | Tamil Family Story",
-   "published": "2026-11-28",
-   "length_sec": 55,
-   "views": 0,
-   "avg_sec": 0,
-   "pct": 0.0,
-   "subs": 0,
-   "likes": 0,
-   "comments": 0
   },
   {
    "id": "JPADb-FfRSo",
    "title": "20 வயதில் ராஜாவான அலெக்சாண்டர்: 48,000 வீரர்களுடன்… – கடைசில என்ன ஆச்சு? 🔥… | Tamil Real Story",
    "published": "2026-11-27",
    "length_sec": 54,
-   "views": 454,
-   "avg_sec": 46,
-   "pct": 86.1,
-   "subs": 1,
-   "likes": 12,
+   "views": 502,
+   "avg_sec": 45,
+   "pct": 83.9,
+   "subs": 2,
+   "likes": 13,
    "comments": 2
   },
   {
@@ -162,11 +193,11 @@
    "title": "மகனும் மருமகளும் போட்ட பிளான்.. காமாட்சி பாட்டியின் மர்மமான முடிவு என்ன?… | Tamil Family Story",
    "published": "2026-11-27",
    "length_sec": 56,
-   "views": 368,
-   "avg_sec": 36,
-   "pct": 65.0,
+   "views": 402,
+   "avg_sec": 35,
+   "pct": 63.5,
    "subs": 0,
-   "likes": 3,
+   "likes": 5,
    "comments": 0
   },
   {
@@ -174,7 +205,7 @@
    "title": "63 வயசு அம்மாவை ஏமாற்றிய மகன்.. அந்த வீட்டின் ரகசியம் என்ன?… – கடைசில என்ன… | Tamil Family Story",
    "published": "2026-11-27",
    "length_sec": 54,
-   "views": 56,
+   "views": 60,
    "avg_sec": 63,
    "pct": 116.8,
    "subs": 0,
@@ -198,9 +229,9 @@
    "title": "63 வயசு அம்மாவை ஏமாற்றிய மகன்.. அந்த வீட்டின் ரகசியம் என்ன? கடைசியில்… #shorts | Tamil Family Story",
    "published": "2026-11-26",
    "length_sec": 56,
-   "views": 259,
+   "views": 268,
    "avg_sec": 18,
-   "pct": 33.0,
+   "pct": 33.4,
    "subs": 1,
    "likes": 4,
    "comments": 2
@@ -210,9 +241,9 @@
    "title": "20 வயதில் ராஜாவான அலெக்சாண்டர்: 48,000… | அலெட்சாண்டர்: ஒரு மாமனிதன் - பகுதி 1 | Tamil Real Story",
    "published": "2026-11-26",
    "length_sec": 584,
-   "views": 101,
-   "avg_sec": 105,
-   "pct": 18.1,
+   "views": 114,
+   "avg_sec": 100,
+   "pct": 17.2,
    "subs": 0,
    "likes": 2,
    "comments": 3
@@ -222,9 +253,9 @@
    "title": "20 வயதில் ராஜாவான அலெக்சாண்டர்: 48,000 வீரர்களுடன்… #shorts | Tamil Real Story",
    "published": "2026-11-26",
    "length_sec": 56,
-   "views": 90,
-   "avg_sec": 19,
-   "pct": 35.4,
+   "views": 93,
+   "avg_sec": 20,
+   "pct": 36.7,
    "subs": 0,
    "likes": 2,
    "comments": 1
@@ -246,7 +277,7 @@
    "title": "அப்பாவோட சொத்துக்காக சொந்த சித்தப்பா செஞ்ச சதி… 26 வயசு… – கடைசில என்ன ஆச்சு?… | Tamil Family Story",
    "published": "2026-11-26",
    "length_sec": 54,
-   "views": 27,
+   "views": 26,
    "avg_sec": 17,
    "pct": 31.8,
    "subs": 0,
@@ -282,7 +313,7 @@
    "title": "அப்பாவோட சொத்துக்காக சொந்த சித்தப்பா செஞ்ச சதி… 26 வயசு பொண்ணுக்கு… | நிழல் நிஜமானால் - பகுதி 2",
    "published": "2026-11-25",
    "length_sec": 605,
-   "views": 10,
+   "views": 11,
    "avg_sec": 80,
    "pct": 13.4,
    "subs": 0,
@@ -414,9 +445,9 @@
    "title": "அப்பா மறைச்சு வச்ச அந்த உயில்… இனியா கண்டுபிடிச்சது என்ன? | நிழல் நிஜமானால் - பகுதி 1",
    "published": "2026-11-21",
    "length_sec": 1138,
-   "views": 214,
-   "avg_sec": 133,
-   "pct": 11.7,
+   "views": 215,
+   "avg_sec": 132,
+   "pct": 11.6,
    "subs": 1,
    "likes": 3,
    "comments": 1
@@ -462,9 +493,9 @@
    "title": "அப்பா எழுதிய அந்த ஒரு வார்த்தை",
    "published": "2026-11-20",
    "length_sec": 895,
-   "views": 711,
-   "avg_sec": 175,
-   "pct": 19.6,
+   "views": 712,
+   "avg_sec": 174,
+   "pct": 19.5,
    "subs": 1,
    "likes": 2,
    "comments": 0
@@ -474,10 +505,10 @@
    "title": "அம்மாவுக்குத் தெரியாத அந்த ரகசியம்",
    "published": "2026-11-19",
    "length_sec": 1254,
-   "views": 161,
-   "avg_sec": 156,
-   "pct": 12.5,
-   "subs": 0,
+   "views": 162,
+   "avg_sec": 164,
+   "pct": 13.1,
+   "subs": 1,
    "likes": 3,
    "comments": 0
   },
@@ -497,28 +528,28 @@
  "traffic": [
   {
    "source": "SHORTS",
-   "views": 2672,
+   "views": 2885,
    "avg_sec": 26
   },
   {
    "source": "SUBSCRIBER",
-   "views": 1063,
-   "avg_sec": 187
+   "views": 1088,
+   "avg_sec": 189
   },
   {
    "source": "RELATED_VIDEO",
-   "views": 488,
-   "avg_sec": 103
+   "views": 492,
+   "avg_sec": 104
   },
   {
    "source": "YT_CHANNEL",
-   "views": 171,
-   "avg_sec": 77
+   "views": 174,
+   "avg_sec": 76
   },
   {
    "source": "YT_SEARCH",
-   "views": 102,
-   "avg_sec": 14
+   "views": 137,
+   "avg_sec": 13
   },
   {
    "source": "EXT_URL",
@@ -527,13 +558,13 @@
   },
   {
    "source": "YT_OTHER_PAGE",
-   "views": 24,
-   "avg_sec": 146
+   "views": 26,
+   "avg_sec": 173
   },
   {
    "source": "NOTIFICATION",
-   "views": 11,
-   "avg_sec": 26
+   "views": 14,
+   "avg_sec": 24
   },
   {
    "source": "NO_LINK_OTHER",
@@ -565,64 +596,64 @@
   {
    "age": "age18-24",
    "gender": "male",
-   "pct": 3.9
+   "pct": 3.8
   },
   {
    "age": "age25-34",
    "gender": "female",
-   "pct": 2.7
+   "pct": 2.6
   },
   {
    "age": "age25-34",
    "gender": "male",
-   "pct": 7.4
+   "pct": 7.2
   },
   {
    "age": "age35-44",
    "gender": "female",
-   "pct": 5.2
+   "pct": 5.0
   },
   {
    "age": "age35-44",
    "gender": "male",
-   "pct": 8.4
+   "pct": 8.1
   },
   {
    "age": "age45-54",
    "gender": "female",
-   "pct": 7.4
+   "pct": 7.2
   },
   {
    "age": "age45-54",
    "gender": "male",
-   "pct": 8.7
+   "pct": 8.5
   },
   {
    "age": "age55-64",
    "gender": "female",
-   "pct": 9.1
+   "pct": 9.5
   },
   {
    "age": "age55-64",
    "gender": "male",
-   "pct": 14.0
+   "pct": 14.2
   },
   {
    "age": "age65-",
    "gender": "female",
-   "pct": 13.8
+   "pct": 13.9
   },
   {
    "age": "age65-",
    "gender": "male",
-   "pct": 19.4
+   "pct": 20.0
   }
  ],
  "retention": {
-  "date": "2026-11-30",
-  "at_10": 0.8702333333333332,
-  "at_25": 0.516,
-  "at_50": 0.41706666666666664,
-  "at_75": 0.3561
+  "date": "2026-12-01",
+  "at_10": 0.8628666666666667,
+  "at_25": 0.5084333333333334,
+  "at_50": 0.4102666666666666,
+  "at_75": 0.34463333333333335
  }
 }
