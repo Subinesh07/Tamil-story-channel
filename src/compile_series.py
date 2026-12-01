@@ -140,6 +140,46 @@ def _best(ws, sentence, from_end):
     return best
 
 
+def exact_span(row):
+    """Exact story start/end from the timing file the producing run saved (kept 7 days as an artifact):
+    find the produce run whose log mentions this video id, read 'N story sentences (+I intro, +O outro)'
+    and story_<id>_timings.json -> start of sentence I, end of sentence I+N-1."""
+    import re
+    vid = row.get("video_id") or ""
+    if not vid:
+        return None
+    runs = gh("api", "repos/{owner}/{repo}/actions/workflows/produce.yml/runs?per_page=100&status=success",
+              "--jq", ".workflow_runs[]|[.id,.run_number]|@tsv", check=False).stdout.split("\n")
+    for line in runs:
+        if not line.strip():
+            continue
+        run_id, num = line.split("\t")
+        logtxt = gh("run", "view", run_id, "--log", check=False).stdout
+        if vid not in logtxt:
+            continue
+        m = re.search(rf"Row {row['id']} '.*?': (\d+) story sentences \(\+(\d+) intro, \+(\d+) outro\)", logtxt)
+        if not m:
+            continue
+        n, intro = int(m.group(1)), int(m.group(2))
+        d = WORK / f"art_{run_id}"
+        if not (d / f"story_{row['id']}_timings.json").exists():
+            gh("run", "download", run_id, "-n", f"video-{num}", "-D", str(d), check=False)
+        tf = d / f"story_{row['id']}_timings.json"
+        if not tf.exists():
+            log.info("Row %s: run %s has no timing file (expired?)", row["id"], run_id)
+            return None
+        t = json.loads(tf.read_text(encoding="utf-8"))
+        sents = t["sentences"]
+        if len(sents) < intro + n:
+            return None
+        a = 0.0 if intro == 0 else max(0.0, float(sents[intro]["start"]) - 0.15)
+        b = float(sents[intro + n - 1]["end"]) + 0.35
+        log.info("Row %s: exact story span %.1f -> %.1f s (run %s, %d intro / %d story sentences)",
+                 row["id"], a, b, run_id, intro, n)
+        return a, b
+    return None
+
+
 def story_span(path, row):
     """(start, end) of the story itself inside a part video, so each part's own intro (older parts:
     spoken title + 'இது ஒரு கற்பனை கதை') and outro (fiction line, quiz/comment lines, subscribe ask) are cut.
@@ -252,7 +292,7 @@ def build(s, parts):
             if res.returncode or not dest.exists():
                 raise FileNotFoundError(f"{name} is not kept in the '{RELEASE}' release")
         files.append(dest)
-    spans = [story_span(f, r) for f, r in zip(files, parts)]
+    spans = [exact_span(r) or story_span(f, r) for f, r in zip(files, parts)]
     n, name = len(files), s["title_ta"]
     segs = []
     # one new intro
