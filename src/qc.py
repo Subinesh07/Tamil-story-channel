@@ -83,7 +83,7 @@ Other series on the channel (plot summaries):
 Return JSON only:
 {{"title_true": true/false (does what the title and thumbnail promise really happen in THIS script?),
   "title_problem": "short reason if false, else empty",
-  "names": {{"<character>": ["every different Tamil spelling of this character's name used in title, description and script"]}},
+  "names": {{"<character>": ["only GENUINELY DIFFERENT Tamil spellings of the bare name itself (e.g. இனியா vs இன்யா). IGNORE honorifics and relations (அம்மா, சார், மாமா, ஐயா, வக்கீல்), case endings (-வுக்கு, -வின், -ட்ட), short forms and nicknames, pronouns, and English spellings. List a character only if 2+ different bare spellings occur."]}},
   "near_duplicate_of": "title of another series above whose plot this episode basically repeats, else empty",
   "score": 1-10 (natural spoken Tamil, emotional depth, clear progression, satisfying payoff or cliffhanger),
   "weakest": "the single biggest storytelling weakness, one sentence"}}"""
@@ -117,9 +117,19 @@ def check_row(row, all_rows=None, smap=None, use_llm=True):
     if rep:
         if rep.get("title_true") is False:
             block.append(f"title promises something the story does not show: {rep.get('title_problem', '')}")
-        bad = {k: v for k, v in (rep.get("names") or {}).items() if isinstance(v, list) and len(set(v)) > 1}
+        def _bare(x):   # drop honorifics / endings the editor may still include
+            x = re.sub(r"[A-Za-z' ]+", "", x)
+            for w in ("அம்மா", "சார்", "மாமா", "ஐயா", "வக்கீல்", "குட்டி", "பாட்டி", "தாத்தா", "ராஜா"):
+                x = x.replace(w, "")
+            return x.strip()
+        bad = {}
+        for k, v in (rep.get("names") or {}).items():
+            forms = {_bare(x) for x in v if isinstance(x, str) and _bare(x)} if isinstance(v, list) else set()
+            forms = {f for f in forms if not any(f != g and f.startswith(g) for g in forms)}   # case endings
+            if len(forms) > 1:
+                bad[k] = sorted(forms)
         if bad:
-            block.append("name spelt differently: " + "; ".join(f"{k}: {'/'.join(sorted(set(v)))}" for k, v in bad.items()))
+            block.append("name spelt differently: " + "; ".join(f"{k}: {'/'.join(v)}" for k, v in bad.items()))
         if rep.get("near_duplicate_of"):
             block.append(f"plot repeats '{rep['near_duplicate_of']}'")
         score = rep.get("score")
