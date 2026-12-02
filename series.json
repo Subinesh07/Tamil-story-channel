@@ -582,6 +582,86 @@
       "key_facts_en": null,
       "core_conflict": "property or inheritance",
       "drop_reason": "2 Dec 2026 audit: 4th/5th ancestral-house story in a row"
+    },
+    {
+      "id": "family-10",
+      "genre": "family serial",
+      "status": "active",
+      "parts_total": 3,
+      "parts_done": 2,
+      "so_far": [
+        "Nandhini enters medical college and achieves academic success, but she grows deeply distant from her tailor father Selvaraj. When Selvaraj avoids looking her in the eye during conversations, Nandhini mistakes his failing vision for cold indifference and a lack of pride in her achievements. The part ends on a bitter cliffhanger as she walks away in anger.",
+        "Financial pressure mounts as Selvaraj hides his failing vision by working night shifts. Nandhini tries to figure out why the college fees keep getting delayed. The tension reaches a peak as the family confronts mounting debts. The part ends on a cliffhanger."
+      ],
+      "title_ta": "இதயத்தின் தையல்",
+      "title_en": "Stitches of the Heart",
+      "premise_en": "A hardworking tailor father secretly sacrifices his own eyesight to fund his daughter's medical education, leading to heartbreaking misunderstandings when she mistakes his worsening blindness for apathy. A tearful midnight confession over a half-stitched blouse brings the family together in an overwhelming wave of gratitude.",
+      "core_conflict": "parent and child",
+      "characters": [
+        {
+          "name": "Selvaraj",
+          "role": "Appa (Tailor)",
+          "age": 58,
+          "gender": "male",
+          "appearance_en": "Round face, silver-grey short hair, neatly trimmed salt-and-pepper moustache, wearing a faded cotton checkered shirt and a measuring tape draped around his neck."
+        },
+        {
+          "name": "Nagavalli",
+          "role": "Amma",
+          "age": 53,
+          "gender": "female",
+          "appearance_en": "Oval face, long black hair tied in a loose braid with small silver strands, wearing a simple maroon cotton saree with a small kumkum dot on her forehead."
+        },
+        {
+          "name": "Thangam",
+          "role": "Patti",
+          "age": 79,
+          "gender": "female",
+          "appearance_en": "Wrinkled cheerful face, sparse white hair pulled back into a tiny knot, wearing a plain white cotton saree and traditional gold stud earrings."
+        },
+        {
+          "name": "Subbu",
+          "role": "Thatha",
+          "age": 82,
+          "gender": "male",
+          "appearance_en": "Deep-set kind eyes, clean-shaven face with deep laugh lines, wearing a white veshti and a crisp folded cotton shirt draped loosely over his shoulders."
+        },
+        {
+          "name": "Nandhini",
+          "role": "Daughter (Medical Student)",
+          "age": 23,
+          "gender": "female",
+          "appearance_en": "Round expressive eyes, shoulder-length wavy black hair left loose, wearing a simple yellow salwar kameez with a stethoscope around her neck."
+        },
+        {
+          "name": "Karthikeyan",
+          "role": "Younger Brother",
+          "age": 19,
+          "gender": "male",
+          "appearance_en": "Lean face, short messy black hair, clean-shaven, wearing a blue college t-shirt and canvas backpack."
+        },
+        {
+          "name": "Revathi",
+          "role": "Elder Sister",
+          "age": 28,
+          "gender": "female",
+          "appearance_en": "Calm composed face, hair tied in a neat bun, wearing a green silk-cotton saree with glass bangles on both wrists."
+        },
+        {
+          "name": "Ezhil",
+          "role": "Brother-in-law",
+          "age": 32,
+          "gender": "male",
+          "appearance_en": "Square jaw, short neatly combed hair, clean-shaven, wearing a formal light blue button-down shirt and ironed trousers."
+        }
+      ],
+      "arc": [
+        "Part 1: Nandhini enters medical college and grows distant from her father Selvaraj, believing his refusal to look her in the eye during conversations stems from cold indifference and lack of pride in her academic success.",
+        "Part 2: The family experiences mounting financial stress as Selvaraj secretly hides his rapidly failing vision from eye strain and exhaustion while continuing to stitch night shifts under dim light to pay college fees.",
+        "Part 3: Nandhini discovers a hidden medical prescription and unfinished eyeglasses behind the sewing machine, realizing the depth of her father's sacrifice, leading to an emotional reunion that dissolves all resentment."
+      ],
+      "person": null,
+      "key_facts_en": null
     }
   ]
 }
