@@ -140,6 +140,9 @@ def _best(ws, sentence, from_end):
     return best
 
 
+TIMINGS = {}   # row id -> (timings, intro sentences, story sentences), filled by exact_span
+
+
 def exact_span(row):
     """Exact story start/end from the timing file the producing run saved (kept 7 days as an artifact):
     find the produce run whose log mentions this video id, read 'N story sentences (+I intro, +O outro)'
@@ -172,6 +175,7 @@ def exact_span(row):
         sents = t["sentences"]
         if len(sents) < intro + n:
             return None
+        TIMINGS[str(row["id"])] = (t, intro, n)   # kept for the full-story Shorts
         a = 0.0 if intro == 0 else max(0.0, float(sents[intro]["start"]) - 0.15)
         b = float(sents[intro + n - 1]["end"]) + 0.35
         log.info("Row %s: exact story span %.1f -> %.1f s (run %s, %d intro / %d story sentences)",
@@ -431,6 +435,46 @@ def add_to_full_playlist(vid):
         log.warning("Full-stories playlist add failed: %s", str(e)[:200])
 
 
+def full_shorts(s, parts, vid, full_when):
+    """2 Dec 2026 (owner): Shorts for the full story too. Two Shorts cut from the parts already kept in the
+    release (no voice or picture credits): Part 1's opening hook and the middle part's strongest stretch,
+    each sending people to the full-story video. The Related video button is set in Studio afterwards."""
+    from shorts import make_short, pick_segment, upload_short, window_at
+    WORK.mkdir(parents=True, exist_ok=True)
+    name, n = s["title_ta"], len(parts)
+    picks = [(parts[0], "open", " – முழு கதை ஒரே வீடியோவில் 🎬", full_when + timedelta(hours=2)),
+             (parts[n // 2], "mid", " – எல்லா பகுதிகளும் ஒரே வீடியோவில் 🔥",
+              (full_when + timedelta(days=1)).replace(hour=13, minute=0))]
+    made = []
+    for r, kind, ending, when in picks:
+        f = WORK / f"story_{r['id']}.mp4"
+        if not f.exists():
+            gh("release", "download", RELEASE, "-p", f.name, "-D", str(WORK), "--clobber", check=False)
+        if str(r["id"]) not in TIMINGS:
+            exact_span(r)
+        if not f.exists() or str(r["id"]) not in TIMINGS:
+            log.warning("Full-story Short (%s) skipped: no video or timing file for row %s", kind, r["id"])
+            continue
+        t, intro, cnt = TIMINGS[str(r["id"])]
+        seg = pick_segment(t, intro) if kind == "open" else (window_at(t, intro + cnt // 2, intro) or [None, None])[:2]
+        if not seg or seg[0] is None:
+            log.warning("Full-story Short (%s) skipped: no 30-55 s window", kind)
+            continue
+        hook = parts[0]["title_ta"].split(" | ")[0].split(" – ")[0].strip(" .…")
+        out = WORK / f"{s['id']}_full_short_{kind}.mp4"
+        path = make_short(f, t, intro, f"{name} – முழு கதை", out, seg=tuple(seg),
+                          cta="எல்லா பகுதிகளும் ஒரே வீடியோவில்!")
+        if not path:
+            continue
+        row = {"title_ta": f"{name}: {hook}", "description_ta": f"{name} – முழு கதை, எல்லா {n} பகுதிகளும் ஒரே வீடியோவில்.",
+               "script_ta": "", "genre": s["genre"], "series_id": ""}
+        sid = upload_short(path, row, vid, None, when=when, ending=ending)
+        made.append(sid)
+        log.info("Full-story Short (%s): %s -> set Related video = %s in Studio", kind, sid, vid)
+    s["compilation_shorts"] = s.get("compilation_shorts", []) + made
+    return made
+
+
 def main():
     logging.basicConfig(level=logging.INFO, format="%(asctime)s %(levelname)s %(message)s")
     if "voices" in sys.argv:
@@ -438,6 +482,24 @@ def main():
         return
     dry = "--dry-run" in sys.argv
     only = sys.argv[sys.argv.index("--series") + 1] if "--series" in sys.argv else None
+    if "--shorts-only" in sys.argv:   # Shorts for a full story already uploaded
+        import series as S
+        data = S.load()
+        rows = {}
+        with open(ROOT / "stories.csv", encoding="utf-8", newline="") as fh:
+            import csv
+            for r in csv.DictReader(fh):
+                rows.setdefault(r["series_id"], []).append(r)
+        for s in data["series"]:
+            if s["id"] != only or not s.get("compilation_id"):
+                continue
+            parts = sorted([r for r in rows.get(s["id"], []) if r.get("video_id")], key=lambda r: int(r["part"] or 0))
+            last = datetime.fromisoformat(parts[-1]["publish_at"]).astimezone(IST)
+            when = max((last + timedelta(days=1)).replace(hour=15, minute=0, second=0, microsecond=0),
+                       datetime.now(IST))
+            full_shorts(s, parts, s["compilation_id"], when)
+            S.save(data)
+        return
     data, todo = ready_series(only)
     if not todo:
         log.info("No finished series waiting for a compilation")
@@ -475,6 +537,10 @@ def main():
         add_to_playlist(dict(row, series_id=s["id"]), vid)
         add_to_full_playlist(vid)
         post_comment({"series_id": ""}, vid, f"இந்த கதையில உங்களுக்கு பிடிச்ச பகுதி எது? ({n} பகுதிகள்)")
+        try:
+            full_shorts(s, parts, vid, when)
+        except Exception as e:
+            log.warning("Full-story Shorts failed: %s", str(e)[:200])
         old = s.get("compilation_id")
         s["compilation_id"] = vid
         if old and old != vid:

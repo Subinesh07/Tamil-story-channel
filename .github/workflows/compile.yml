@@ -9,6 +9,10 @@ on:
     inputs:
       series:
         description: "Optional: remake this series now (e.g. family-7), even if it was compiled before"
+      shorts_only:
+        description: "Only make the Shorts for this series' full story (already uploaded)"
+        type: boolean
+        default: false
         required: false
         default: ""
 
@@ -68,7 +72,8 @@ jobs:
           YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
           YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
         run: |
-          if [ -n "${{ inputs.series }}" ]; then python src/compile_series.py --series "${{ inputs.series }}"
+          if [ "${{ inputs.shorts_only }}" = "true" ]; then python src/compile_series.py --series "${{ inputs.series }}" --shorts-only
+          elif [ -n "${{ inputs.series }}" ]; then python src/compile_series.py --series "${{ inputs.series }}"
           else python src/compile_series.py; fi
       - name: Save
         run: |
