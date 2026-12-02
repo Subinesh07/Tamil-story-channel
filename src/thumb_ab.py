@@ -85,7 +85,7 @@ def design_a(face, hook1, hook2, name, mins, parts):
     img = cover(face)
     shade(img, "bottom", 235, 0.6)
     d = ImageDraw.Draw(img)
-    full_badge(d, mins, parts)
+    full_badge(d, mins, parts, y=118)
     f1 = fit(d, hook1, TW - 80, 96)
     heavy(d, (40, TH - 290), hook1, f1, YELLOW, outline=11, shadow=7)
     f2 = fit(d, hook2, TW - 80, 104)
