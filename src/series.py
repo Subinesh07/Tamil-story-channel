@@ -8,6 +8,7 @@ series.json keeps every series' "bible": title, premise, fixed characters, the p
 a running summary, so each new part continues the same story.
 """
 import json
+import re
 import logging
 import os
 from datetime import datetime, timedelta, time
@@ -279,9 +280,31 @@ def active_series(data, genre, prefer_id=None):
     return None
 
 
+CONFLICTS = ["property or inheritance", "marriage and in-laws", "parent and child", "siblings (not property)",
+             "friendship and loyalty", "education or career", "illness and caregiving", "village or community",
+             "hidden past or identity", "love and romance", "city life and migration", "old age and loneliness",
+             "money, debt or business (not land or house)", "adoption or found family", "honesty and conscience"]
+PROPERTY = re.compile(r"ancestral|inherit|property|propert|\bwill\b|deed|house|home|land|estate|evict", re.I)
+
+
+def _too_similar(plan, data, genre):
+    """2 Dec 2026 audit: 4 of the last 5 family series were the same story (a fight over an ancestral house).
+    A new series must not repeat the central conflict of the last 3 series of its genre, and a property story
+    is refused while 2 of the last 4 already were."""
+    same = [s for s in data["series"] if s.get("genre", "").split()[0] == genre.split()[0]][-4:]
+    conflict = (plan.get("core_conflict") or "").lower()
+    if conflict and conflict in [(s.get("core_conflict") or "").lower() for s in same[-3:]]:
+        return f"core conflict '{conflict}' was used in the last 3 series"
+    if PROPERTY.search(plan.get("premise_en", "")) and sum(bool(PROPERTY.search(s.get("premise_en") or ""))
+                                                         for s in same) >= 2:
+        return "another house/property story (2 of the last 4 already were)"
+    return ""
+
+
 def create_series(genre, data, complete, used_names):
     g = GENRES[genre]
-    done = [s["title_en"] + (f" ({s.get('person')})" if s.get("person") else "") for s in data["series"]]
+    done = [s["title_en"] + (f" ({s.get('person')})" if s.get("person") else "") +
+            (f": {s.get('premise_en')[:160]}" if s.get("premise_en") else "") for s in data["series"]]
     person_rule = ("Pick ONE famous real person (anywhere in the world, any era) whose life is very well "
                    "documented and dramatic, and who is NOT in the list of done series. Include \"person\" "
                    "and \"key_facts_en\" (10-15 well-documented facts in life order). Characters must be "
@@ -289,9 +312,35 @@ def create_series(genre, data, complete, used_names):
                    "Invent original characters with fresh Tamil names (not: "
                    f"{', '.join(sorted(used_names)) or 'none'}). Fully original: do not copy any film, "
                    "serial, book or YouTube story.")
-    plan = complete(f"""Create a new Tamil YouTube story SERIES: {g['brief']}.
+    recent_conf = [s.get("core_conflict") for s in data["series"] if s.get("core_conflict")][-4:]
+    for attempt in range(3):
+        plan = _plan_series(g, genre, done, person_rule, recent_conf, complete, attempt)
+        why = "" if genre == "real lives" else _too_similar(plan, data, genre)
+        if not why:
+            break
+        log.info("Series idea refused (%s): %s", why, plan.get("title_en"))
+        done.append(f"REFUSED ({why}): {plan.get('premise_en', '')[:160]}")
+    else:
+        raise ValueError(f"no sufficiently different series idea: {why}")
+    if len(plan.get("arc", [])) < 2:
+        raise ValueError("series plan has no arc")
+    sid = f"{genre.split()[0]}-{len(data['series']) + 1}"
+    s = {"id": sid, "genre": genre, "status": "active", "parts_total": len(plan["arc"]),
+         "parts_done": 0, "so_far": [], **{k: plan.get(k) for k in
+                                            ("title_ta", "title_en", "premise_en", "core_conflict", "characters",
+                                             "arc", "person", "key_facts_en")}}
+    data["series"].append(s)
+    log.info("New %s series: %s (%d parts, conflict: %s)", genre, s["title_en"], s["parts_total"],
+             s.get("core_conflict"))
+    return s
+
+
+def _plan_series(g, genre, done, person_rule, recent_conf, complete, attempt):
+    return complete(f"""Create a new Tamil YouTube story SERIES: {g['brief']}.
 It will run for {g['parts']} weekly parts of about 22 minutes each.
-Series already done (make this clearly different): {'; '.join(done) or 'none'}.
+Series already done - the new one must have a DIFFERENT central conflict, setting, kind of characters and
+kind of ending, not a variation of any of these: {'; '.join(done) or 'none'}.
+Central conflicts used recently (do not use): {', '.join(recent_conf) or 'none'}.
 {person_rule}
 Return JSON:
 {{"title_ta": "short catchy Tamil series name (max 30 characters)",
@@ -300,18 +349,9 @@ Return JSON:
   {'"person": "full name", "key_facts_en": ["..."],' if genre == 'real lives' else ''}
   "characters": [{{"name": "...", "role": "...", "age": 0,
                    "gender": "male/female", "appearance_en": "fixed look: face, hair, facial hair (beard / moustache only / clean-shaven), clothes - identical in every picture"}}],
+  "core_conflict": "exactly one of: {' | '.join(CONFLICTS)}",
   "arc": ["one-line outline of part 1", "... part 2", "... (exactly {g['parts']} items)"]}}""",
                     want_json=True, max_tokens=6000)
-    if len(plan.get("arc", [])) < 2:
-        raise ValueError("series plan has no arc")
-    sid = f"{genre.split()[0]}-{len(data['series']) + 1}"
-    s = {"id": sid, "genre": genre, "status": "active", "parts_total": len(plan["arc"]),
-         "parts_done": 0, "so_far": [], **{k: plan.get(k) for k in
-                                            ("title_ta", "title_en", "premise_en", "characters", "arc",
-                                             "person", "key_facts_en")}}
-    data["series"].append(s)
-    log.info("New %s series: %s (%d parts)", genre, s["title_en"], s["parts_total"])
-    return s
 
 
 def episode_brief(s):

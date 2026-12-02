@@ -58,7 +58,8 @@
         "Justice is served as the property is legally restored, and Iniya reconciles the broken family unit."
       ],
       "person": null,
-      "key_facts_en": null
+      "key_facts_en": null,
+      "core_conflict": "property or inheritance"
     },
     {
       "id": "adventure-2",
@@ -357,7 +358,8 @@
         "Part 6: The annual village pottery fair brings a heartwarming realization that family is life's greatest treasure."
       ],
       "person": null,
-      "key_facts_en": null
+      "key_facts_en": null,
+      "core_conflict": "village or community"
     },
     {
       "id": "family-7",
@@ -451,12 +453,13 @@
       "compilation_shorts": [
         "eIpA08Tvh7w",
         "9e2YAPjIZSY"
-      ]
+      ],
+      "core_conflict": "property or inheritance"
     },
     {
       "id": "family-8",
       "genre": "family serial",
-      "status": "done",
+      "status": "dropped",
       "parts_total": 3,
       "parts_done": 3,
       "so_far": [
@@ -510,12 +513,14 @@
         "Part 3: The Unspoken Debt - The brothers break down as Kokila Patti reveals that Maragatham secretly sold her own sacred jewels and starved in silence to quietly settle Aravind's forgotten court debt and Viswanathan's failed business loan, culminating in a tear-filled reunion by the village temple river."
       ],
       "person": null,
-      "key_facts_en": null
+      "key_facts_en": null,
+      "core_conflict": "property or inheritance",
+      "drop_reason": "2 Dec 2026 audit: 4th/5th ancestral-house story in a row"
     },
     {
       "id": "family-9",
       "genre": "family serial",
-      "status": "active",
+      "status": "dropped",
       "parts_total": 3,
       "parts_done": 1,
       "so_far": [
@@ -574,7 +579,9 @@
         "Part 3: The unlocked chest reveals fifteen years of hospital receipts proving Velumani took the blame and worked in hard labor to pay off a life-saving debt for Charulatha's childhood surgery, uniting the crying family in forgiveness."
       ],
       "person": null,
-      "key_facts_en": null
+      "key_facts_en": null,
+      "core_conflict": "property or inheritance",
+      "drop_reason": "2 Dec 2026 audit: 4th/5th ancestral-house story in a row"
     }
   ]
 }
