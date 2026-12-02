@@ -27,12 +27,12 @@ One story a day (time varies by weekday) + Doomsday Sat/Sun 11 AM, IST. Updated 
 | 2026-11-30 | 18 | The Palm-Leaf Trail - Part 4: The Shadow of the Temple Vault | Sea, Forest, Temple: The Palm-Leaf Trail Part 4 | parked |  |
 | 2026-12-01 | 24 | Betrayal in the Family: Iniya's Career at Stake | If The Shadow Becomes Real Part 4 | done | [rA3FXTwsvw4](https://youtu.be/rA3FXTwsvw4) |
 | 2026-12-02 | 25 | If The Shadow Becomes Real - Part 5 | If The Shadow Becomes Real Part 5 | done | [dc-R-0C4otg](https://youtu.be/dc-R-0C4otg) |
-| 2026-12-03 | 26 | The Hidden Debt Revealed: A Father's Betrayal Exposed | If The Shadow Becomes Real Part 6 | done | [H5TaSNvENuE](https://youtu.be/H5TaSNvENuE) |
-| 2026-12-04 | 27 | The Shared Mango Tree Secret | Malaichaaral Grandfather Stories Part 2 | pending |  |
+| 2026-12-03 | 26 | The Hidden Debt Revealed: A Father's Betrayal Exposed | If The Shadow Becomes Real Part 6 | done | [wgrxmMUqo5c](https://youtu.be/wgrxmMUqo5c) |
+| 2026-12-04 | 27 | The Shared Mango Tree Secret | Malaichaaral Grandfather Stories Part 2 | done | [YTo-dppN9Nw](https://youtu.be/YTo-dppN9Nw) |
 | 2026-12-05 | 28 | The Demolition Trap: Iniya's Arrest | If The Shadow Becomes Real Part 7 | pending |  |
 | 2026-12-06 | 29 | Nizhal Nijamanal Part 8 | If The Shadow Becomes Real Part 8 | pending |  |
 | 2026-12-07 | 30 | The Silent Roots: The Sealed Trunk | The Root's Silent Tear Part 1 | pending |  |
 | 2026-12-08 | 31 | The Secret Inside the Iron Trunk | The Root's Silent Tear Part 2 | pending |  |
 | 2026-12-09 | 32 | The Root's Silent Tear - Part 3: The Unspoken Debt | The Root's Silent Tear Part 3 | pending |  |
 
-Pending stories: **6** ⚠️ below 10, the Generate stories workflow will top this up.
+Pending stories: **5** ⚠️ below 10, the Generate stories workflow will top this up.
