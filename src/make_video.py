@@ -638,6 +638,13 @@ def main():
                 return 0
         except Exception as e:
             log.warning("Duplicate check skipped: %s", str(e)[:150])
+    # editorial review: the owner approves the script before any credit is spent (REVIEW_SCRIPTS=on)
+    if (os.environ.get("REVIEW_SCRIPTS") == "on" and not args.test and not row.get("video_id")
+            and "script_ok" not in (row.get("fail_reason") or "")):
+        log.info("Row %s waits for script approval (Actions -> Approve script)", row["id"])
+        import status as ST
+        ST.stage(row["id"], "script", "waiting", "owner approval needed")
+        return 0
     # quality control before any voice or picture credit is spent (originality, names, title truth, quality)
     if not args.test and not row.get("video_id") and "qc_ok" not in (row.get("fail_reason") or ""):
         import qc

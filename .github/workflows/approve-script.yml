@@ -1,0 +1,29 @@
+name: Approve script
+
+# Editorial review stage 1: the owner has read status/review/row_N.md and approves the script(s).
+# (A story held by quality control can also be approved here: the owner's decision wins.)
+on:
+  workflow_dispatch:
+    inputs:
+      rows:
+        description: "Row ids to approve, e.g. 28,29"
+        required: true
+
+permissions:
+  contents: write
+
+jobs:
+  approve:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.11"
+      - run: pip install -q -r requirements.txt
+      - run: python src/review.py approve "${{ inputs.rows }}" && python src/review.py
+      - run: |
+          git config user.name "nila-bot"; git config user.email "bot@users.noreply.github.com"
+          git add stories.csv status/review
+          git diff --cached --quiet || (git commit -m "Script approved [skip ci]" && (git push || (git pull --rebase -X theirs && git push)))

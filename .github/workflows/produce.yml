@@ -107,6 +107,9 @@ jobs:
           if [ "${{ inputs.upload }}" = "false" ]; then ARGS="$ARGS --no-upload"; fi
           if [ "${{ inputs.fresh_pictures }}" = "true" ]; then export FRESH_PICTURES=1; fi
           if [ "${{ inputs.hold }}" = "true" ]; then export HOLD_FOR_APPROVAL=1; fi
+          # editorial review (owner): finished videos wait private until approved; scripts need approval first
+          if [ "${{ vars.REVIEW_VIDEOS }}" = "on" ]; then export HOLD_FOR_APPROVAL=1; fi
+          export REVIEW_SCRIPTS="${{ vars.REVIEW_SCRIPTS }}"
           if [ "${{ inputs.retry_failed }}" = "true" ]; then export RETRY_FAILED=1; fi
           if [ "${{ inputs.no_check }}" = "true" ]; then export NO_PICTURE_CHECK=1; fi
           python src/make_video.py $ARGS

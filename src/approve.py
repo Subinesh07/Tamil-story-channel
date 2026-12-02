@@ -17,9 +17,11 @@ if rid.startswith("video:"):   # a single video (e.g. Viewers' Corner): next day
     from zoneinfo import ZoneInfo
     vid = rid.split(":", 1)[1]
     when = (datetime.now(ZoneInfo("Asia/Kolkata")) + timedelta(days=1)).replace(hour=16, minute=0, second=0, microsecond=0)
+    cur = client().videos().list(part="status", id=vid).execute()["items"][0]["status"]
     client().videos().update(part="status", body={"id": vid, "status": {
         "privacyStatus": "private", "publishAt": when.astimezone(timezone.utc).isoformat().replace("+00:00", "Z"),
-        "selfDeclaredMadeForKids": False, "containsSyntheticMedia": False}}).execute()
+        "selfDeclaredMadeForKids": False,
+        "containsSyntheticMedia": bool(cur.get("containsSyntheticMedia"))}}).execute()   # keep the AI label as it is
     print(f"{vid}: scheduled for {when.isoformat()}")
     sys.exit(0)
 row = next(r for r in csv.DictReader(open(ROOT / "stories.csv", encoding="utf-8")) if r["id"] == rid)
