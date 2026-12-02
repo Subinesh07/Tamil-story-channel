@@ -316,6 +316,9 @@ def make_and_upload_short(row, video_id):
     except Exception as e:
         log.warning("Shorts trailer failed: %s", str(e)[:200])
         return
+    if "replaced " in (row.get("fail_reason") or ""):   # a replaced video keeps its old extra Short (re-pointed)
+        log.info("Replaced video: only the first Short is made again")
+        return
     make_extra_shorts(row, video_id)
     if os.environ.get("HOLD_FOR_APPROVAL"):
         cur = next((r for r in load_rows() if r["id"] == row["id"]), {}).get("fail_reason", "")
