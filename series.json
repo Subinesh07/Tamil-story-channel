@@ -64,7 +64,8 @@
       "setting": "small town",
       "emotional_theme": "justice",
       "antagonist": "relative",
-      "resolution": "justice served"
+      "resolution": "justice served",
+      "tone": "emotional drama"
     },
     {
       "id": "adventure-2",
@@ -393,7 +394,8 @@
       "setting": "hill station",
       "emotional_theme": "hope",
       "antagonist": "no villain",
-      "resolution": "community comes together"
+      "resolution": "community comes together",
+      "tone": "village fun"
     },
     {
       "id": "family-7",
@@ -493,7 +495,8 @@
       "setting": "temple town",
       "emotional_theme": "betrayal",
       "antagonist": "child",
-      "resolution": "justice served"
+      "resolution": "justice served",
+      "tone": "emotional drama"
     },
     {
       "id": "family-8",
@@ -559,7 +562,8 @@
       "setting": "temple town",
       "emotional_theme": "forgiveness",
       "antagonist": "relative",
-      "resolution": "reconciliation"
+      "resolution": "reconciliation",
+      "tone": "emotional drama"
     },
     {
       "id": "family-9",
@@ -630,7 +634,8 @@
       "setting": "village",
       "emotional_theme": "sacrifice",
       "antagonist": "relative",
-      "resolution": "sacrifice revealed"
+      "resolution": "sacrifice revealed",
+      "tone": "emotional drama"
     },
     {
       "id": "family-10",
@@ -715,7 +720,8 @@
       "setting": "small town",
       "emotional_theme": "sacrifice",
       "antagonist": "circumstance (illness, poverty, disaster)",
-      "resolution": "sacrifice revealed"
+      "resolution": "sacrifice revealed",
+      "tone": "emotional drama"
     }
   ]
 }

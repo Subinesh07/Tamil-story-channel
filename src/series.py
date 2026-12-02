@@ -283,11 +283,26 @@ def active_series(data, genre, prefer_id=None):
 CONFLICTS = ["property or inheritance", "marriage and in-laws", "parent and child", "siblings (not property)",
              "friendship and loyalty", "education or career", "illness and caregiving", "village or community",
              "hidden past or identity", "love and romance", "city life and migration", "old age and loneliness",
-             "money, debt or business (not land or house)", "adoption or found family", "honesty and conscience"]
+             "money, debt or business (not land or house)", "adoption or found family", "honesty and conscience",
+             "childhood and growing up", "everyday family comedy", "festival or celebration", "dreams and ambition"]
 PROPERTY = re.compile(r"ancestral|inherit|property|propert|\bwill\b|deed|house|home|land|estate|evict", re.I)
 
 
-DIMENSIONS = {   # six-dimensional story diversity tracker (2 Dec 2026)
+# 2 Dec 2026 - owner's direction for every new family story: NOT straight family fights and dramas.
+# Be diverse and creative (invent freely), never copy or retell another channel's / film's / serial's story.
+TONES = ["family comedy", "heartwarming", "motivational (struggle to success)", "children's world",
+         "romantic comedy", "light drama with humour", "village fun", "emotional drama", "suspense"]
+OWNER_SPARKS = """Kinds of stories the owner wants (sparks for imagination - invent your own, never reuse these exactly):
+- motivational: a hard-working mother and her son and daughter struggle while the husband is lazy; years later
+  the children succeed and the family changes
+- comedy: a husband stuck between his mother and his wife, funny everyday clashes, warm ending
+- children's drama + comedy: a little boy forced into his 'mottai' (head-shaving) function at the temple and his
+  hilarious rage, with happy family comedy scenes around it
+- happy family comedy scenes, festivals, school days, weddings, neighbours, village life, friendships
+Prefer light, positive, funny or uplifting stories; a quarrel-and-property drama only rarely."""
+FIGHT = re.compile(r"property|inherit|ancestral|will\b|deed|evict|betray|revenge|conspir|fraud|forg", re.I)
+
+DIMENSIONS = {   # story diversity tracker (2 Dec 2026): six dimensions + tone
     "core_conflict": CONFLICTS,
     "relationship": ["mother-son", "mother-daughter", "father-son", "father-daughter", "siblings",
                      "husband-wife", "in-laws", "grandparent-grandchild", "friends", "neighbours/community",
@@ -299,7 +314,9 @@ DIMENSIONS = {   # six-dimensional story diversity tracker (2 Dec 2026)
     "antagonist": ["relative", "spouse", "child", "outsider/stranger", "society/custom", "circumstance (illness, "
                    "poverty, disaster)", "own flaw", "no villain"],
     "resolution": ["reconciliation", "justice served", "sacrifice revealed", "new beginning", "bittersweet loss",
-                   "self-discovery", "community comes together", "open ending"],
+                   "self-discovery", "community comes together", "open ending", "happy celebration",
+                   "success after struggle"],
+    "tone": TONES,
 }
 
 
@@ -311,6 +328,14 @@ def diversity_clash(plan, data, genre, recent=6, max_same=3):
         hits = [d for d in DIMENSIONS if plan.get(d) and s.get(d) and plan[d].lower() == s[d].lower()]
         if len(hits) >= max_same:
             return f"shares {', '.join(hits)} with '{s.get('title_en')}'"
+    tone = (plan.get("tone") or "").lower()
+    if genre.startswith("family"):
+        if tone in ("emotional drama", "suspense") and sum((s.get("tone") or "emotional drama").lower() in
+                                                           ("emotional drama", "suspense") for s in same[-3:]) >= 1:
+            return "another heavy drama (owner: lighter, funnier, uplifting stories; heavy drama only rarely)"
+        if FIGHT.search(plan.get("premise_en", "")) and sum(bool(FIGHT.search(s.get("premise_en") or ""))
+                                                          for s in same[-4:]) >= 1:
+            return "another family fight / property / betrayal story (owner: not straight family fights)"
     conflict = (plan.get("core_conflict") or "").lower()
     if conflict and conflict in [(s.get("core_conflict") or "").lower() for s in same[-3:]]:
         return f"core conflict '{conflict}' was used in the last 3 series"
@@ -374,8 +399,10 @@ def _plan_series(g, genre, done, person_rule, recent_conf, complete, attempt):
 It will run for {g['parts']} weekly parts of about 22 minutes each.
 Series already done - the new one must have a DIFFERENT central conflict, setting, kind of characters and
 kind of ending, not a variation of any of these: {'; '.join(done) or 'none'}.
-Recent series as conflict / relationship / setting / emotional theme / antagonist / resolution - the new
-one must differ in at least 4 of these 6 from each: {'; '.join(recent_conf) or 'none'}.
+Recent series as conflict / relationship / setting / emotional theme / antagonist / resolution / tone - the
+new one must differ in at least 5 of these 7 from each: {'; '.join(recent_conf) or 'none'}.
+{OWNER_SPARKS if genre.startswith('family') else ''}
+Be original and highly imaginative; never copy, adapt or retell any existing film, serial, book or YouTube story.
 {person_rule}
 Return JSON:
 {{"title_ta": "short catchy Tamil series name (max 30 characters)",
@@ -390,6 +417,7 @@ Return JSON:
   "emotional_theme": "one of: {' | '.join(DIMENSIONS['emotional_theme'])}",
   "antagonist": "one of: {' | '.join(DIMENSIONS['antagonist'])}",
   "resolution": "how it ends, one of: {' | '.join(DIMENSIONS['resolution'])}",
+  "tone": "one of: {' | '.join(TONES)}",
   "arc": ["one-line outline of part 1", "... part 2", "... (exactly {g['parts']} items)"]}}""",
                     want_json=True, max_tokens=6000)
 
@@ -417,6 +445,7 @@ def episode_brief(s):
     return f"""SERIES: {s['title_ta']} ({s['title_en']}), {g['ta']}: {g['brief']}.
 This is PART {n} of {total}.
 Series premise: {s['premise_en']}
+Tone: {s.get('tone') or 'warm family story'} - {'keep it light: real humour, warm family moments, funny everyday scenes, an uplifting turn; no endless quarrels' if (s.get('tone') or '') not in ('emotional drama', 'suspense') else 'drama with heart; still give relief with warm or funny moments'}. Invent fresh situations; never retell an existing film, serial or YouTube story.
 Main characters (keep names and looks identical; you may add minor characters):
 {chars}
 Story so far:
