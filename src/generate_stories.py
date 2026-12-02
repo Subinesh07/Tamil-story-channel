@@ -680,7 +680,7 @@ def rewrite_rows(rows, ids):
     done = 0
     for rid in ids:
         old = next((r for r in rows if r["id"] == rid), None)
-        if not old or old["status"] not in ("pending", "hold"):
+        if not old or old["status"] not in ("pending", "hold", "needs_fix"):
             continue
         for attempt in range(3):
             try:
@@ -696,6 +696,8 @@ def rewrite_rows(rows, ids):
         new["status"] = "hold" if keep_hold else "pending"
         new["video_id"] = old.get("video_id", "") if keep_hold else ""
         new["fail_reason"] = old.get("fail_reason", "") if keep_hold else ""
+        if old["status"] == "needs_fix":   # quality control rewrite: one chance, then the owner decides
+            new["fail_reason"] = "qc_rewritten"
         rows[rows.index(old)] = {**old, **new}
         save_rows(rows)
         done += 1
@@ -764,6 +766,12 @@ def main():
         if held:
             n = rewrite_rows(rows, [r["id"] for r in held[:2]])
             log.info("Rewrote %d held stories this run (%d still waiting)", n, len(held) - n)
+            rows = load_rows()
+        # stories held by quality control get one rewrite (same events, fixed problems)
+        qc = [r["id"] for r in rows if r["status"] == "needs_fix" and "qc_rewritten" not in (r.get("fail_reason") or "")]
+        if qc:
+            n = rewrite_rows(rows, qc[:2])
+            log.info("Rewrote %d stories held by quality control", n)
             rows = load_rows()
     pending = sum(r["status"] == "pending" for r in rows)
     if args.auto:

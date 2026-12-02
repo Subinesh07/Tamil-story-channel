@@ -17,7 +17,7 @@ import requests
 
 log = logging.getLogger(__name__)
 
-CHECK_VERSION = "v5"   # bump when the rules change: saved pictures checked under older rules are checked again
+CHECK_VERSION = "v6"   # bump when the rules change: saved pictures checked under older rules are checked again
 
 RULES = """Reject a picture (ok=false) if ANY of these is true:
 - STYLE: it must look like a photorealistic cinematic film still. Reject cartoons, paintings, drawings,
@@ -37,6 +37,8 @@ RULES = """Reject a picture (ok=false) if ANY of these is true:
   clothes colour or hair length
   (Do NOT reject for small details a viewer would not notice: jewellery, nose pins, exact hairstyle,
   minor clothing details, a slightly different expression or background detail.)
+- CLOTHES vs GENDER: a man or boy wearing a saree, sari, half-saree, blouse, dupatta or any women's
+  clothing (2 Dec 2026: a bearded man in a saree reached a video)
 - deformed objects (merged wheels, melted furniture, broken weapons)
 - visible text, letters, watermarks or logos
 - the picture does not show the described moment, or contradicts what the narrator says: places,

@@ -632,6 +632,11 @@ def main():
                 return 0
         except Exception as e:
             log.warning("Duplicate check skipped: %s", str(e)[:150])
+    # quality control before any voice or picture credit is spent (originality, names, title truth, quality)
+    if not args.test and not row.get("video_id") and "qc_ok" not in (row.get("fail_reason") or ""):
+        import qc
+        if not qc.gate(row):
+            return 0
     keep = " needs_approval" if os.environ.get("HOLD_FOR_APPROVAL") else ""   # survives pauses / retries
     update_row(row["id"], status="processing", fail_reason=keep.strip())
     import status as ST
