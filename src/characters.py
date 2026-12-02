@@ -64,7 +64,7 @@ def facial_hair(c, g, age):
 MENS = {"m": "men's clothes: a plain shirt with trousers or a white veshti",
         "f": "age-appropriate simple clothes"}
 GARMENT = re.compile(r"\b(shirt|t-shirt|kurta|veshti|dhoti|lungi|trousers|jeans|pants|coat|jacket|vest|robe|"
-                     r"robes|chiton|armou?r|uniform|shorts|banian|shawl)\b", re.I)
+                     r"robes|chiton|armou?r|uniform|shorts|banian|shawl)s?\b", re.I)
 
 
 def _num(x):
