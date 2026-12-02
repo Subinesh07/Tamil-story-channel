@@ -232,6 +232,8 @@ def produce(row, upload=True, check_duration=True):
             sfx.append(("chime", s["start"] + 0.2))
         elif s["kind"] == "outro":
             sfx.append(("bell", s["start"] + 1.0))
+    import render as R
+    R.MUSIC_FILE = music_for(row)
     render_video(scenes, images, narration, ass, timings["total"], work, video, sfx=sfx)
 
     log.info("== Quality gate ==")
@@ -300,6 +302,21 @@ def produce(row, upload=True, check_duration=True):
 
 
 LAST = {}   # the video just rendered (used for the Shorts trailer)
+
+
+def music_for(row):
+    """The series' own theme, else the genre's, else the old loop (all original, made from scratch)."""
+    from config import GENRE_MUSIC, MUSIC_DIR, MUSIC_FILE
+    name = None
+    try:
+        import series as S
+        ser = next((x for x in S.load()["series"] if x.get("id") == row.get("series_id")), {})
+        name = ser.get("music")
+    except Exception:
+        pass
+    f = MUSIC_DIR / f"{name or GENRE_MUSIC.get(row.get('genre', ''), 'drama')}.mp3"
+    log.info("Background music: %s", f.name if f.exists() else MUSIC_FILE.name)
+    return f if f.exists() else MUSIC_FILE
 
 
 def make_and_upload_short(row, video_id):

@@ -124,6 +124,12 @@ CHANNEL_NAME_TA = "நிலா கதைகள்"
 CHANNEL_NAME_EN = "Nila Kathaigal"
 TTS_RATE = "+8%"            # natural conversational pace (slow speech sounded robotic)
 MUSIC_FILE = ROOT / "assets" / "music.mp3"   # optional soft background music (royalty-free)
+# Original themes made from scratch by scripts/make_music.py + make_themes.py (no samples: full commercial
+# rights). A series uses its own theme ("music" in series.json), else the genre's (2 Dec 2026 audit:
+# one loop under every video).
+MUSIC_DIR = ROOT / "assets" / "music"
+GENRE_MUSIC = {"family serial": "drama", "family emotional": "drama", "family moral": "village",
+               "horror": "mystery", "doomsday": "mystery", "adventure": "hopeful", "real lives": "hopeful"}
 MUSIC_VOLUME = 0.10
 THUMB_FONT = "/usr/share/fonts/truetype/noto/NotoSansTamil-Bold.ttf"
 
