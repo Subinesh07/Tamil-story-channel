@@ -1,0 +1,52 @@
+name: Thumbnail A/B test
+
+# Full-story videos: 3 designs from kept story pictures, each shown 2 days, best click rate wins.
+on:
+  schedule:
+    - cron: "41 18 * * *"   # 00:11 IST - day change, so each design gets whole days
+  workflow_dispatch:
+    inputs:
+      make_for:
+        description: "Series id to make the 3 designs for (blank = daily step only)"
+        required: false
+        default: ""
+      start:
+        description: "Also start the test now (false = only make the designs to look at)"
+        type: boolean
+        default: false
+
+permissions:
+  contents: write
+
+jobs:
+  ab:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.11"
+          cache: pip
+      - run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq fonts-noto-core libraqm0
+          pip install -r requirements.txt
+      - name: Designs / daily step
+        env:
+          GH_TOKEN: ${{ github.token }}
+          YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
+          YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
+          YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
+        run: |
+          if [ -n "${{ inputs.make_for }}" ]; then
+            if [ "${{ inputs.start }}" = "true" ]; then python src/thumb_ab.py make "${{ inputs.make_for }}"
+            else python src/thumb_ab.py make "${{ inputs.make_for }}" --no-step; fi
+          else python src/thumb_ab.py step; fi
+      - name: Save
+        if: always()
+        run: |
+          git config user.name "story-bot"; git config user.email "story-bot@users.noreply.github.com"
+          git add previews/thumb_ab thumb_ab.json status/ 2>/dev/null || true
+          git diff --cached --quiet && exit 0
+          git commit -m "Thumbnail A/B test [skip ci]"
+          for i in 1 2 3; do git pull --rebase -X theirs && git push && break; sleep 5; done
