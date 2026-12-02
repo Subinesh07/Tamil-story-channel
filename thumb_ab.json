@@ -6,8 +6,8 @@
       "B",
       "C"
     ],
-    "current": null,
-    "since": null,
+    "current": "A",
+    "since": "2026-12-02",
     "ctr": {},
     "done": false
   }
