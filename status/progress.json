@@ -592,6 +592,18 @@
  },
  "events": [
   {
+   "at": "2026-12-02T05:02:47+00:00",
+   "row": "",
+   "level": "info",
+   "msg": "Row 22: new thumbnail tried (8 views vs average 123)"
+  },
+  {
+   "at": "2026-12-02T05:02:43+00:00",
+   "row": "",
+   "level": "info",
+   "msg": "Row 13: new thumbnail tried (6 views vs average 123)"
+  },
+  {
    "at": "2026-12-01T10:44:21+00:00",
    "row": "",
    "level": "info",
@@ -1058,18 +1070,6 @@
    "row": "9",
    "level": "warn",
    "msg": "Paused: all free picture allowances are used up for today"
-  },
-  {
-   "at": "2026-11-24T03:26:52+00:00",
-   "row": "9",
-   "level": "warn",
-   "msg": "Paused: scene 5: every candidate was rejected by the checker (Oviya is missing the silver nose pin, the blueprint covers her mouth, and she is not pointing to"
-  },
-  {
-   "at": "2026-11-24T02:26:07+00:00",
-   "row": "9",
-   "level": "warn",
-   "msg": "Paused: scene 1: every candidate was rejected by the checker (checker answer did not cover every picture); pausing - the next run tries again"
   }
  ],
  "limits": {
