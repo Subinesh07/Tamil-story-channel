@@ -319,10 +319,11 @@
       "genre": "family moral",
       "status": "active",
       "parts_total": 6,
-      "parts_done": 2,
+      "parts_done": 3,
       "so_far": [
         "Kadhar rushes his pottery work and breaks his clay bird, leading Periannan to teach him a lesson about patience. Through a guided storytelling session under the banyan tree, Kadhar learns that good things take time. The part ends with a cliffhanger about a missing ancient pottery mould in the village.",
-        "Periannan continues his wisdom sessions. A dispute between Poongodi and a neighbor over a mango tree leads to a lesson on sharing. As they resolve the conflict, they find a clue leading back to the missing mould. The episode ends with them realizing the mould was hidden in plain sight."
+        "Periannan continues his wisdom sessions. A dispute between Poongodi and a neighbor over a mango tree leads to a lesson on sharing. As they resolve the conflict, they find a clue leading back to the missing mould. The episode ends with them realizing the mould was hidden in plain sight.",
+        "The village is in an uproar because the sacred brass lantern is missing. Kadhar suspects Guna, a poor boy from the outskirts, after seeing him run with a heavy sack. Periannan finds Guna and learns he only took it to repair a dent his father caused, fearing the village would banish them. Periannan helps him fix it secretly, teaching the children about trust. While cleaning the lantern to return it, they find the missing ancient pottery mould hidden in its hollow base, but a mysterious stranger is seen lurking in the temple shadows as they find it."
       ],
       "title_ta": "மழைச்சாரல் தாத்தா கதைகள்",
       "title_en": "Malaichaaral Grandfather Stories",
@@ -507,6 +508,70 @@
         "Part 1: The Gathering Storm - The brothers return to their childhood home for their father's 16th-day memorial, where long-simmering resentment erupts into a shouting match over dividing the property and mother Maragatham's alleged secret hoarding of family wealth.",
         "Part 2: The Locked Trunk - Spurred by an impending legal eviction notice and Aravind's threat to cut ties forever, Kokila Patti intervenes and forces Maragatham to unlock her rusted steel trunk, revealing not hidden gold or deeds, but decades of pawn slips, hospital IOUs, and legal discharge receipts.",
         "Part 3: The Unspoken Debt - The brothers break down as Kokila Patti reveals that Maragatham secretly sold her own sacred jewels and starved in silence to quietly settle Aravind's forgotten court debt and Viswanathan's failed business loan, culminating in a tear-filled reunion by the village temple river."
+      ],
+      "person": null,
+      "key_facts_en": null
+    },
+    {
+      "id": "family-9",
+      "genre": "family serial",
+      "status": "active",
+      "parts_total": 3,
+      "parts_done": 1,
+      "so_far": [
+        "Part 1 opens with a flashback of the stormy night fifteen years ago when Velumani was accused of stealing family money and exiled by his elder brother Sengottaiyan. In the present day, Velumani returns to his ancestral house on the morning of his niece Charulatha's wedding. Sengottaiyan catches him at the gate and publicly humiliates him, demanding he leave immediately. However, stroke-stricken Thatha Muthuganesan becomes severely agitated upon seeing Velumani and desperately points toward a locked chest in his room, ending the episode on a intense cliffhanger."
+      ],
+      "title_ta": "உயிர் சுமந்த மௌனம்",
+      "title_en": "The Silence That Saved Us",
+      "premise_en": "When Velumani returns to his ancestral house after fifteen years of exile for an alleged theft, his bitter older brother refuses to let him enter. As wedding preparations begin for his niece, an old secret hidden by their stroke-stricken grandfather unravels the true cost of Velumani's banishment. The family is forced to confront a decade of misplaced anger and realize the quiet sacrifice that kept them together.",
+      "characters": [
+        {
+          "name": "Muthuganesan",
+          "role": "Thatha (Grandfather)",
+          "age": 74,
+          "gender": "male",
+          "appearance_en": "Wrinkled face with deep smile lines, silver receding hair, thick black wire-rimmed reading glasses, wearing a plain white cotton dhoti and grey shoulder cloth."
+        },
+        {
+          "name": "Sivagami",
+          "role": "Patti (Grandmother)",
+          "age": 70,
+          "gender": "female",
+          "appearance_en": "Thin silver hair tied in a neat bun, small traditional gold nose pin, wearing a dark green cotton saree with maroon borders and red glass bangles."
+        },
+        {
+          "name": "Sengottaiyan",
+          "role": "Appa (Older Brother)",
+          "age": 48,
+          "gender": "male",
+          "appearance_en": "Short black hair with grey sideburns, thick handlebar moustache, clean-shaven jaw, wearing a crisp cream half-sleeve shirt and white dhoti."
+        },
+        {
+          "name": "Annapoorni",
+          "role": "Amma (Sister-in-law)",
+          "age": 44,
+          "gender": "female",
+          "appearance_en": "Long braided black hair with a strip of jasmine flowers, round forehead bindi, wearing a yellow silk-cotton saree with a wide red border."
+        },
+        {
+          "name": "Velumani",
+          "role": "Younger Brother (Exiled Uncle)",
+          "age": 42,
+          "gender": "male",
+          "appearance_en": "Thinned short black hair, light grey-speckled stubble beard, tired dark eye circles, wearing a faded light blue button-up shirt and brown cotton trousers."
+        },
+        {
+          "name": "Charulatha",
+          "role": "Niece (Bride-to-be)",
+          "age": 22,
+          "gender": "female",
+          "appearance_en": "Shoulder-length wavy black hair, expressive brown eyes, wearing a simple pastel pink chudidhar with silver ear studs."
+        }
+      ],
+      "arc": [
+        "Part 1: Velumani quietly returns to his ancestral home for niece Charulatha's wedding, facing bitter hostility from his brother Sengottaiyan who still blames him for a past theft.",
+        "Part 2: When wedding advance money goes missing, suspicion again falls on Velumani, causing stroke-stricken Thatha Muthuganesan to desperately attempt revealing a locked brass chest.",
+        "Part 3: The unlocked chest reveals fifteen years of hospital receipts proving Velumani took the blame and worked in hard labor to pay off a life-saving debt for Charulatha's childhood surgery, uniting the crying family in forgiveness."
       ],
       "person": null,
       "key_facts_en": null
