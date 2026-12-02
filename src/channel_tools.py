@@ -409,6 +409,31 @@ if __name__ == "__main__":
             print(f"STATS {it['id']} | {it['contentDetails']['duration']} | views {st.get('viewCount')} | "
                   f"likes {st.get('likeCount')} | comments {st.get('commentCount')} | {it['snippet']['title'][:60]}")
         sys.exit(0)
+    if len(sys.argv) > 1 and sys.argv[1] == "ailabel":   # altered/synthetic content label on every upload
+        yt = _yt()
+        pl = yt.channels().list(part="contentDetails", mine=True).execute()["items"][0]["contentDetails"][
+            "relatedPlaylists"]["uploads"]
+        ids, tok = [], None
+        while True:
+            r = yt.playlistItems().list(part="contentDetails", playlistId=pl, maxResults=50, pageToken=tok).execute()
+            ids += [i["contentDetails"]["videoId"] for i in r.get("items", [])]
+            tok = r.get("nextPageToken")
+            if not tok:
+                break
+        fixed = 0
+        for k in range(0, len(ids), 50):
+            for v in yt.videos().list(part="status", id=",".join(ids[k:k + 50])).execute().get("items", []):
+                st = v["status"]
+                if st.get("containsSyntheticMedia") is True:
+                    continue
+                body = {k2: st[k2] for k2 in ("privacyStatus", "publishAt", "license", "embeddable",
+                                              "publicStatsViewable", "selfDeclaredMadeForKids") if k2 in st}
+                body["containsSyntheticMedia"] = True
+                yt.videos().update(part="status", body={"id": v["id"], "status": body}).execute()
+                fixed += 1
+                print("AI LABEL set:", v["id"])
+        print(f"AI LABEL: {len(ids)} uploads checked, {fixed} labelled now")
+        sys.exit(0)
     if len(sys.argv) > 2 and sys.argv[1] == "comment":
         import csv
         for row in csv.DictReader(open(ROOT / "stories.csv", encoding="utf-8")):
