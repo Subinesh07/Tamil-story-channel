@@ -1,0 +1,5 @@
+{
+  "_what": "Editorial review by the owner. scripts: on = a story is voiced only after Actions -> Approve script. videos: on = finished videos upload PRIVATE until Actions -> Approve video. Set to off to go back to full automation.",
+  "scripts": "on",
+  "videos": "on"
+}

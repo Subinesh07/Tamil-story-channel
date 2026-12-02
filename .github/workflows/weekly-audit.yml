@@ -1,0 +1,47 @@
+name: Weekly monetization audit
+
+on:
+  schedule:
+    - cron: "17 3 * * 1"   # Monday 8:47 AM IST
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  issues: write
+
+jobs:
+  audit:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          fetch-depth: 50
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.11"
+          cache: pip
+      - run: pip install -q -r requirements.txt
+      - name: Inventory, analytics, review list, audit
+        env:
+          GH_TOKEN: ${{ github.token }}
+          YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
+          YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
+          YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
+          LLM_API_KEY: ${{ secrets.LLM_API_KEY }}
+          OPENROUTER_API_KEY: ${{ secrets.OPENROUTER_API_KEY }}
+          GROQ_API_KEY: ${{ secrets.GROQ_API_KEY }}
+          LLM_PROVIDER: ${{ vars.LLM_PROVIDER || 'gemini' }}
+          LLM_ORDER: ${{ vars.LLM_ORDER }}
+        run: |
+          python src/channel_tools.py inventory
+          python src/research.py || echo "research skipped"
+          python src/review.py
+          python src/weekly_audit.py
+          gh issue create --title "📋 Weekly monetization report $(date +%d-%b)" --body-file status/weekly_report.md || true
+      - name: Save
+        if: always()
+        run: |
+          git config user.name "nila-bot"; git config user.email "bot@users.noreply.github.com"
+          git add status/
+          git diff --cached --quiet || (git commit -m "Weekly audit [skip ci]" && (git push || (git pull --rebase -X theirs && git push)))

@@ -638,6 +638,13 @@ def main():
                 return 0
         except Exception as e:
             log.warning("Duplicate check skipped: %s", str(e)[:150])
+    try:   # editorial review settings (review.json, owner can switch off)
+        rv = json.loads((ROOT / "review.json").read_text(encoding="utf-8"))
+        os.environ.setdefault("REVIEW_SCRIPTS", rv.get("scripts", "off"))
+        if rv.get("videos") == "on" and not args.test:
+            os.environ["HOLD_FOR_APPROVAL"] = "1"
+    except (OSError, ValueError):
+        pass
     # editorial review: the owner approves the script before any credit is spent (REVIEW_SCRIPTS=on)
     if (os.environ.get("REVIEW_SCRIPTS") == "on" and not args.test and not row.get("video_id")
             and "script_ok" not in (row.get("fail_reason") or "")):

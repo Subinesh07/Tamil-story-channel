@@ -158,38 +158,51 @@ def gate(row):
 
 
 def catalogue():
-    """Every public long video, ranked by watch time (what reviewers see first), with QC findings."""
+    """Every public long video judged on four things - originality, storytelling quality, audience value and
+    watch-hour contribution - never on watch hours alone. Ranked by watch time (what reviewers see first).
+    Suggestions only: nothing is changed without the owner's approval."""
     rs, smap = rows(), series_map()
     research = json.loads((ROOT / "status" / "research.json").read_text(encoding="utf-8"))
     stats = {v["id"]: v for v in research.get("videos", [])}
+    inv_f = ROOT / "status" / "inventory.json"
+    inv = {v["id"]: v for v in json.loads(inv_f.read_text(encoding="utf-8"))} if inv_f.exists() else {}
     by_vid = {r["video_id"]: r for r in rs if r.get("video_id")}
-    longs = sorted((v for v in stats.values() if not v.get("short")), key=lambda v: -v.get("watch_min", 0))
-    lines = ["# Catalogue audit (quality control)", "",
-             f"Data: YouTube Analytics {research.get('updated', '')[:10]}. Ranked by watch time (what reviewers "
-             "see first). **Nothing is deleted or hidden without the owner's approval.**", "",
-             "| # | Video | Views | Watch min | Kept % | QC findings | Suggestion |", "|---|---|---|---|---|---|---|"]
-    conflicts = {}
+    longs = [v for v in stats.values() if not v.get("short") and inv.get(v["id"], {}).get("privacy", "public") == "public"]
+    total_w = sum(v.get("watch_min", 0) for v in longs) or 1
+    longs.sort(key=lambda v: -v.get("watch_min", 0))
+    lines = ["# Catalogue audit", "",
+             f"Analytics {research.get('updated', '')[:10]}. Each public long video is judged on originality, "
+             "quality, audience value and watch-hour contribution. **Suggestions only - nothing is deleted, hidden "
+             "or changed without the owner's approval.**", "",
+             "| # | Video | Originality | Quality | Audience value | Watch share | Findings | Suggestion |",
+             "|---|---|---|---|---|---|---|---|"]
     for i, v in enumerate(longs, 1):
         r = by_vid.get(v["id"])
-        if r and r.get("script_ta"):
-            res = check_row(r, rs, smap)
-            ser = smap.get(r.get("series_id"), {})
-            conflicts[ser.get("core_conflict") or "?"] = conflicts.get(ser.get("core_conflict") or "?", 0) + 1
-            found = res["block"] + [n for n in res["notes"] if not n.startswith(("central conflict", "description lacks"))]
-        else:
-            res, found = {}, ["not made by the current pipeline (older upload) - checked by title only"]
-        offtheme = any("off the channel theme" in f for f in found)
-        serious = [f for f in res.get("block", [])]
-        if offtheme and v.get("watch_min", 0) < 60:
-            sug = "consider private (off-theme, little watch time)"
-        elif serious:
-            sug = "fix title/description; story issue noted for future"
+        res = check_row(r, rs, smap) if r and r.get("script_ta") else {}
+        block = res.get("block", [])
+        orig = "low" if any(("repeats" in b or "shares" in b) for b in block) else ("ok" if res else "unchecked")
+        sc = res.get("score")
+        qual = f"{sc}/10" if sc else "unchecked"
+        views = max(1, v.get("views", 0))
+        eng = (v.get("likes", 0) + v.get("comments", 0)) * 100 / views
+        value = f"kept {v.get('avg_pct', 0)}%, {eng:.1f} likes+comments/100 views"
+        share = v.get("watch_min", 0) / total_w
+        low = sum([orig == "low", isinstance(sc, (int, float)) and sc < 6,
+                   v.get("avg_pct", 0) < 10 and views >= 20])
+        off = r is not None and not (r.get("genre") or "").startswith(THEME)
+        if low >= 2:
+            sug = "review: improve or replace (owner decides)"
+        elif off and share < 0.02:
+            sug = "off-theme and little watch time: consider private (owner decides)"
+        elif block:
+            sug = "keep; fix title/description where flagged"
         else:
             sug = "keep"
-        lines.append(f"| {i} | {v['title'][:60]} ({v['id']}) | {v['views']} | {v.get('watch_min', 0)} | "
-                     f"{v.get('avg_pct', '')} | {'; '.join(found)[:300] or 'ok'} | {sug} |")
-    lines += ["", "## Channel theme", "", "Central conflicts of the public family stories: " +
-              ", ".join(f"{k}: {n}" for k, n in conflicts.items())]
+        find = "; ".join(block + [n for n in res.get("notes", []) if n.startswith(("weakest", "off the"))])
+        if not r:
+            find = "older upload outside the current records - check by watching"
+        lines.append(f"| {i} | {v['title'][:55]} ({v['id']}) | {orig} | {qual} | {value} | {share:.0%} | "
+                     f"{find[:260] or 'ok'} | {sug} |")
     out = ROOT / "status" / "catalogue_audit.md"
     out.write_text("\n".join(lines), encoding="utf-8")
     print("\n".join(lines))
