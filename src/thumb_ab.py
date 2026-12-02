@@ -151,6 +151,9 @@ def make(series_id):
     for p in pics:   # which pictures were used, for the record
         log.info("picture: %s", p.name)
     state = json.loads(STATE.read_text()) if STATE.exists() else {}
+    if vid in state:   # remade designs: keep the running test
+        STATE.write_text(json.dumps(state, indent=2, ensure_ascii=False))
+        return
     state[vid] = {"series": series_id, "order": ["A", "B", "C"], "current": None, "since": None, "ctr": {},
                   "done": False}
     STATE.write_text(json.dumps(state, indent=2, ensure_ascii=False))
