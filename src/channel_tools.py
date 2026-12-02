@@ -447,6 +447,7 @@ if __name__ == "__main__":
         for k in range(0, len(ids), 50):
             for v in yt.videos().list(part="status", id=",".join(ids[k:k + 50])).execute().get("items", []):
                 st = v["status"]
+                # note: the API does not return containsSyntheticMedia when read, so this sets it every time
                 if st.get("containsSyntheticMedia") is True:
                     continue
                 body = {k2: st[k2] for k2 in ("privacyStatus", "publishAt", "license", "embeddable",

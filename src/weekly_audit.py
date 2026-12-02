@@ -26,9 +26,12 @@ def main():
     inv = json.loads((ROOT / "status" / "inventory.json").read_text(encoding="utf-8")) \
         if (ROOT / "status" / "inventory.json").exists() else []
     public = [v for v in inv if v.get("privacy") == "public"]
-    nolabel = [v["id"] for v in public if not v.get("ai_label")]
-    if nolabel:
-        risks.append(f"{len(nolabel)} public uploads without the AI label: {', '.join(nolabel[:10])}")
+    # the API does not return the AI label when read; check new uploads against the disclosure record instead
+    rec = (ROOT / "status" / "disclosure.md").read_text(encoding="utf-8") if (ROOT / "status" / "disclosure.md").exists() else ""
+    missing = [v["id"] for v in public if v["id"] not in rec]
+    if missing:
+        risks.append(f"{len(missing)} public uploads not yet in the AI disclosure record (status/disclosure.md): "
+                     f"{', '.join(missing[:10])} - check 'AI use' in Studio")
     rows = list(csv.DictReader(open(ROOT / "stories.csv", encoding="utf-8")))
     held = [r for r in rows if r["status"] == "needs_fix"]
     for r in held:
