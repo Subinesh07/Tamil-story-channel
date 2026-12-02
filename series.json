@@ -59,7 +59,12 @@
       ],
       "person": null,
       "key_facts_en": null,
-      "core_conflict": "property or inheritance"
+      "core_conflict": "property or inheritance",
+      "relationship": "father-daughter",
+      "setting": "small town",
+      "emotional_theme": "justice",
+      "antagonist": "relative",
+      "resolution": "justice served"
     },
     {
       "id": "adventure-2",
@@ -141,7 +146,13 @@
       ],
       "person": null,
       "key_facts_en": null,
-      "paused_reason": "26 Nov 2026: channel is family-only (audience 68% aged 55+, 60% women)"
+      "paused_reason": "26 Nov 2026: channel is family-only (audience 68% aged 55+, 60% women)",
+      "core_conflict": "hidden past or identity",
+      "relationship": "grandparent-grandchild",
+      "setting": "coastal",
+      "emotional_theme": "courage",
+      "antagonist": "circumstance (illness, poverty, disaster)",
+      "resolution": "self-discovery"
     },
     {
       "id": "doomsday-1",
@@ -206,7 +217,13 @@
         "doomsday tamil story",
         "end of the world tamil"
       ],
-      "paused_reason": "26 Nov 2026: channel is family-only (audience 68% aged 55+, 60% women)"
+      "paused_reason": "26 Nov 2026: channel is family-only (audience 68% aged 55+, 60% women)",
+      "core_conflict": "village or community",
+      "relationship": "strangers",
+      "setting": "hill station",
+      "emotional_theme": "courage",
+      "antagonist": "circumstance (illness, poverty, disaster)",
+      "resolution": "community comes together"
     },
     {
       "id": "horror-4",
@@ -251,7 +268,13 @@
       ],
       "person": null,
       "key_facts_en": null,
-      "paused_reason": "26 Nov 2026: channel is family-only (audience 68% aged 55+, 60% women)"
+      "paused_reason": "26 Nov 2026: channel is family-only (audience 68% aged 55+, 60% women)",
+      "core_conflict": "hidden past or identity",
+      "relationship": "strangers",
+      "setting": "hill station",
+      "emotional_theme": "guilt",
+      "antagonist": "outsider/stranger",
+      "resolution": "open ending"
     },
     {
       "id": "real-5",
@@ -313,7 +336,13 @@
         "Faced a troop mutiny at the Hyphasis River in 326 BC, forcing his exhausted army to turn back toward Babylon.",
         "Died in Babylon in June 323 BC at the age of 32 from an unspecified severe illness."
       ],
-      "paused_reason": "26 Nov 2026: channel is family-only (audience 68% aged 55+, 60% women)"
+      "paused_reason": "26 Nov 2026: channel is family-only (audience 68% aged 55+, 60% women)",
+      "core_conflict": "education or career",
+      "relationship": "father-son",
+      "setting": "abroad/returning",
+      "emotional_theme": "pride",
+      "antagonist": "outsider/stranger",
+      "resolution": "bittersweet loss"
     },
     {
       "id": "family-6",
@@ -359,7 +388,12 @@
       ],
       "person": null,
       "key_facts_en": null,
-      "core_conflict": "village or community"
+      "core_conflict": "village or community",
+      "relationship": "grandparent-grandchild",
+      "setting": "hill station",
+      "emotional_theme": "hope",
+      "antagonist": "no villain",
+      "resolution": "community comes together"
     },
     {
       "id": "family-7",
@@ -454,7 +488,12 @@
         "eIpA08Tvh7w",
         "9e2YAPjIZSY"
       ],
-      "core_conflict": "property or inheritance"
+      "core_conflict": "property or inheritance",
+      "relationship": "mother-son",
+      "setting": "temple town",
+      "emotional_theme": "betrayal",
+      "antagonist": "child",
+      "resolution": "justice served"
     },
     {
       "id": "family-8",
@@ -515,7 +554,12 @@
       "person": null,
       "key_facts_en": null,
       "core_conflict": "property or inheritance",
-      "drop_reason": "2 Dec 2026 audit: 4th/5th ancestral-house story in a row"
+      "drop_reason": "2 Dec 2026 audit: 4th/5th ancestral-house story in a row",
+      "relationship": "siblings",
+      "setting": "temple town",
+      "emotional_theme": "forgiveness",
+      "antagonist": "relative",
+      "resolution": "reconciliation"
     },
     {
       "id": "family-9",
@@ -581,7 +625,12 @@
       "person": null,
       "key_facts_en": null,
       "core_conflict": "property or inheritance",
-      "drop_reason": "2 Dec 2026 audit: 4th/5th ancestral-house story in a row"
+      "drop_reason": "2 Dec 2026 audit: 4th/5th ancestral-house story in a row",
+      "relationship": "siblings",
+      "setting": "village",
+      "emotional_theme": "sacrifice",
+      "antagonist": "relative",
+      "resolution": "sacrifice revealed"
     },
     {
       "id": "family-10",
@@ -661,7 +710,12 @@
         "Part 3: Nandhini discovers a hidden medical prescription and unfinished eyeglasses behind the sewing machine, realizing the depth of her father's sacrifice, leading to an emotional reunion that dissolves all resentment."
       ],
       "person": null,
-      "key_facts_en": null
+      "key_facts_en": null,
+      "relationship": "father-daughter",
+      "setting": "small town",
+      "emotional_theme": "sacrifice",
+      "antagonist": "circumstance (illness, poverty, disaster)",
+      "resolution": "sacrifice revealed"
     }
   ]
 }

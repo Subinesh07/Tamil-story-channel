@@ -283,6 +283,12 @@ def produce(row, upload=True, check_duration=True):
     video_id = yt_upload(out / video.name, {**row, "description_ta": desc, "chapters": chapters(scenes)})
     if thumb:
         set_thumbnail(video_id, thumb)
+    try:   # permanent production log (premise, script version, pictures, music, disclosure, status)
+        import production_log as PL
+        PL.record(row, video_id, images=images, music=str(music_for(row)),
+                  status="held for approval" if os.environ.get("HOLD_FOR_APPROVAL") else "scheduled")
+    except Exception as e:
+        log.warning("Production log not written: %s", str(e)[:120])
     make_and_upload_short(row, video_id)
     try:
         from community import draft

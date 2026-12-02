@@ -1,0 +1,14 @@
+# Story diversity tracker
+
+| Series | Status | core_conflict | relationship | setting | emotional_theme | antagonist | resolution |
+|---|---|---|---|---|---|---|---|
+| நிழல் நிஜமானால் | done | property or inheritance | father-daughter | small town | justice | relative | justice served |
+| கடலும் காடும் கோயிலும் | paused | hidden past or identity | grandparent-grandchild | coastal | courage | circumstance (illness, poverty, disaster) | self-discovery |
+| டூம்ஸ்டே: கடைசி 7 நாட்கள் | paused | village or community | strangers | hill station | courage | circumstance (illness, poverty, disaster) | community comes together |
+| நிழல் மணியின் ஓசை | paused | hidden past or identity | strangers | hill station | guilt | outsider/stranger | open ending |
+| அலெட்சாண்டர்: ஒரு மாமனிதன் | paused | education or career | father-son | abroad/returning | pride | outsider/stranger | bittersweet loss |
+| மழைச்சாரல் தாத்தா கதைகள் | active | village or community | grandparent-grandchild | hill station | hope | no villain | community comes together |
+| அம்மாவின் வீடு | done | property or inheritance | mother-son | temple town | betrayal | child | justice served |
+| வேரின் ஈரம் | dropped | property or inheritance | siblings | temple town | forgiveness | relative | reconciliation |
+| உயிர் சுமந்த மௌனம் | dropped | property or inheritance | siblings | village | sacrifice | relative | sacrifice revealed |
+| இதயத்தின் தையல் | active | parent and child | father-daughter | small town | sacrifice | circumstance (illness, poverty, disaster) | sacrifice revealed |

@@ -287,18 +287,51 @@ CONFLICTS = ["property or inheritance", "marriage and in-laws", "parent and chil
 PROPERTY = re.compile(r"ancestral|inherit|property|propert|\bwill\b|deed|house|home|land|estate|evict", re.I)
 
 
-def _too_similar(plan, data, genre):
-    """2 Dec 2026 audit: 4 of the last 5 family series were the same story (a fight over an ancestral house).
-    A new series must not repeat the central conflict of the last 3 series of its genre, and a property story
-    is refused while 2 of the last 4 already were."""
-    same = [s for s in data["series"] if s.get("genre", "").split()[0] == genre.split()[0]][-4:]
+DIMENSIONS = {   # six-dimensional story diversity tracker (2 Dec 2026)
+    "core_conflict": CONFLICTS,
+    "relationship": ["mother-son", "mother-daughter", "father-son", "father-daughter", "siblings",
+                     "husband-wife", "in-laws", "grandparent-grandchild", "friends", "neighbours/community",
+                     "employer-worker", "teacher-student", "strangers"],
+    "setting": ["village", "small town", "temple town", "city", "hill station", "coastal", "farm",
+                "workplace", "school/college", "hospital", "abroad/returning"],
+    "emotional_theme": ["betrayal", "sacrifice", "forgiveness", "loyalty", "guilt", "pride", "loneliness",
+                        "hope", "courage", "gratitude", "justice", "first love", "grief"],
+    "antagonist": ["relative", "spouse", "child", "outsider/stranger", "society/custom", "circumstance (illness, "
+                   "poverty, disaster)", "own flaw", "no villain"],
+    "resolution": ["reconciliation", "justice served", "sacrifice revealed", "new beginning", "bittersweet loss",
+                   "self-discovery", "community comes together", "open ending"],
+}
+
+
+def diversity_clash(plan, data, genre, recent=6, max_same=3):
+    """Refuse a series that shares 3+ of the six dimensions with any of the last 6 series of its genre,
+    repeats the central conflict of the last 3, or is another property story while 2 of the last 4 were."""
+    same = [s for s in data["series"] if s.get("genre", "").split()[0] == genre.split()[0]][-recent:]
+    for s in same:
+        hits = [d for d in DIMENSIONS if plan.get(d) and s.get(d) and plan[d].lower() == s[d].lower()]
+        if len(hits) >= max_same:
+            return f"shares {', '.join(hits)} with '{s.get('title_en')}'"
     conflict = (plan.get("core_conflict") or "").lower()
     if conflict and conflict in [(s.get("core_conflict") or "").lower() for s in same[-3:]]:
         return f"core conflict '{conflict}' was used in the last 3 series"
     if PROPERTY.search(plan.get("premise_en", "")) and sum(bool(PROPERTY.search(s.get("premise_en") or ""))
-                                                         for s in same) >= 2:
+                                                         for s in same[-4:]) >= 2:
         return "another house/property story (2 of the last 4 already were)"
     return ""
+
+
+_too_similar = diversity_clash
+
+
+def diversity_table(data=None):
+    """Markdown table of every series on the six dimensions (status/diversity.md)."""
+    data = data or load()
+    head = "| Series | Status | " + " | ".join(DIMENSIONS) + " |"
+    lines = ["# Story diversity tracker", "", head, "|" + "---|" * (len(DIMENSIONS) + 2)]
+    for s in data["series"]:
+        lines.append(f"| {s.get('title_ta') or s.get('title_en')} | {s.get('status')} | " +
+                     " | ".join(s.get(d) or "?" for d in DIMENSIONS) + " |")
+    return "\n".join(lines)
 
 
 def create_series(genre, data, complete, used_names):
@@ -312,7 +345,8 @@ def create_series(genre, data, complete, used_names):
                    "Invent original characters with fresh Tamil names (not: "
                    f"{', '.join(sorted(used_names)) or 'none'}). Fully original: do not copy any film, "
                    "serial, book or YouTube story.")
-    recent_conf = [s.get("core_conflict") for s in data["series"] if s.get("core_conflict")][-4:]
+    recent_conf = [" / ".join(s.get(d) or "?" for d in DIMENSIONS) for s in data["series"]
+                   if s.get("core_conflict")][-6:]
     for attempt in range(3):
         plan = _plan_series(g, genre, done, person_rule, recent_conf, complete, attempt)
         why = "" if genre == "real lives" else _too_similar(plan, data, genre)
@@ -327,8 +361,8 @@ def create_series(genre, data, complete, used_names):
     sid = f"{genre.split()[0]}-{len(data['series']) + 1}"
     s = {"id": sid, "genre": genre, "status": "active", "parts_total": len(plan["arc"]),
          "parts_done": 0, "so_far": [], **{k: plan.get(k) for k in
-                                            ("title_ta", "title_en", "premise_en", "core_conflict", "characters",
-                                             "arc", "person", "key_facts_en")}}
+                                            ("title_ta", "title_en", "premise_en", "characters", "arc", "person",
+                                             "key_facts_en", *DIMENSIONS)}}
     data["series"].append(s)
     log.info("New %s series: %s (%d parts, conflict: %s)", genre, s["title_en"], s["parts_total"],
              s.get("core_conflict"))
@@ -340,7 +374,8 @@ def _plan_series(g, genre, done, person_rule, recent_conf, complete, attempt):
 It will run for {g['parts']} weekly parts of about 22 minutes each.
 Series already done - the new one must have a DIFFERENT central conflict, setting, kind of characters and
 kind of ending, not a variation of any of these: {'; '.join(done) or 'none'}.
-Central conflicts used recently (do not use): {', '.join(recent_conf) or 'none'}.
+Recent series as conflict / relationship / setting / emotional theme / antagonist / resolution - the new
+one must differ in at least 4 of these 6 from each: {'; '.join(recent_conf) or 'none'}.
 {person_rule}
 Return JSON:
 {{"title_ta": "short catchy Tamil series name (max 30 characters)",
@@ -350,6 +385,11 @@ Return JSON:
   "characters": [{{"name": "...", "role": "...", "age": 0,
                    "gender": "male/female", "appearance_en": "fixed look: face, hair, facial hair (beard / moustache only / clean-shaven), clothes - identical in every picture"}}],
   "core_conflict": "exactly one of: {' | '.join(CONFLICTS)}",
+  "relationship": "the central relationship, one of: {' | '.join(DIMENSIONS['relationship'])}",
+  "setting": "one of: {' | '.join(DIMENSIONS['setting'])}",
+  "emotional_theme": "one of: {' | '.join(DIMENSIONS['emotional_theme'])}",
+  "antagonist": "one of: {' | '.join(DIMENSIONS['antagonist'])}",
+  "resolution": "how it ends, one of: {' | '.join(DIMENSIONS['resolution'])}",
   "arc": ["one-line outline of part 1", "... part 2", "... (exactly {g['parts']} items)"]}}""",
                     want_json=True, max_tokens=6000)
 

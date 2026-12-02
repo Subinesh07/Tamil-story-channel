@@ -409,6 +409,29 @@ if __name__ == "__main__":
             print(f"STATS {it['id']} | {it['contentDetails']['duration']} | views {st.get('viewCount')} | "
                   f"likes {st.get('likeCount')} | comments {st.get('commentCount')} | {it['snippet']['title'][:60]}")
         sys.exit(0)
+    if len(sys.argv) > 1 and sys.argv[1] == "inventory":   # every upload with dates, privacy and AI label
+        yt = _yt()
+        pl = yt.channels().list(part="contentDetails", mine=True).execute()["items"][0]["contentDetails"][
+            "relatedPlaylists"]["uploads"]
+        ids, tok = [], None
+        while True:
+            r = yt.playlistItems().list(part="contentDetails", playlistId=pl, maxResults=50, pageToken=tok).execute()
+            ids += [i["contentDetails"]["videoId"] for i in r.get("items", [])]
+            tok = r.get("nextPageToken")
+            if not tok:
+                break
+        inv = []
+        for k in range(0, len(ids), 50):
+            for v in yt.videos().list(part="snippet,status,contentDetails,statistics",
+                                      id=",".join(ids[k:k + 50])).execute().get("items", []):
+                inv.append({"id": v["id"], "title": v["snippet"]["title"], "uploaded": v["snippet"]["publishedAt"],
+                            "privacy": v["status"]["privacyStatus"], "publishAt": v["status"].get("publishAt", ""),
+                            "duration": v["contentDetails"]["duration"],
+                            "ai_label": v["status"].get("containsSyntheticMedia"),
+                            "views": int(v["statistics"].get("viewCount", 0))})
+        (ROOT / "status" / "inventory.json").write_text(json.dumps(inv, ensure_ascii=False, indent=1), encoding="utf-8")
+        print(f"INVENTORY {len(inv)} uploads")
+        sys.exit(0)
     if len(sys.argv) > 1 and sys.argv[1] == "ailabel":   # altered/synthetic content label on every upload
         yt = _yt()
         pl = yt.channels().list(part="contentDetails", mine=True).execute()["items"][0]["contentDetails"][
