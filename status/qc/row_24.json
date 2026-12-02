@@ -3,14 +3,15 @@
  "series": "நிழல் நிஜமானால்",
  "part": "4",
  "overlap": 0.028,
- "score": 8,
+ "score": 4,
  "block": [
-  "name spelt differently: Iniya: இனி/இனியா; Kathiravan: கதிரவன்/சித்தப்பா"
+  "title promises something the story does not show: The title and thumbnail promise a shocking letter and a public humiliation, but the script contains a repetitive, non-linear structure where the same scene (the public humiliation) is narrated, interrupted by a flashback, and then re-narrated with conflicting details.",
+  "plot repeats 'The Root's Silent Tear'",
+  "storytelling score 4/10: The script suffers from severe chronological inconsistency, frequently jumping back and forth between the climax and the buildup, which destroys the narrative tension and emotional impact."
  ],
  "notes": [
   "template lines: கொஞ்சம் பின்னாடி போவோம்",
   "description lacks the fiction line (added at upload)",
-  "weakest point (8/10): The middle portion of the script suffers from repetitive conflict loops where the fake medical report is brought up, debated, and dismissed multiple times before the final reveal.",
   "central conflict: property or inheritance"
  ]
 }

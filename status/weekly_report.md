@@ -2,6 +2,7 @@
 
 ## What changed
 
+- QC: name check flags only genuinely different spellings (not honorifics, case endings, English)
 - AI disclosure record per video (rule, style era, decision), weekly audit uses it
 - Weekly monetization audit (risks, decisions, catalogue judged on originality/quality/audience value/watch share)
 - Editorial review stage: script approval before credits, finished videos held private until approved; approve keeps AI label; இனியா in all scripts
@@ -26,7 +27,6 @@
 - Full story: cut each part at its exact story start/end from the producing run's saved timing file (listening only as fallback)
 - Full story cut: also find where each part's own outro starts (its known closing lines / fiction line)
 - Full story cut: accept a weaker last-sentence match when the sentence before it is heard just before; shorter listening windows
-- Compile: never miss the slot because of the voice check limit (text-only cards as fallback)
 
 ## What remains risky
 
@@ -36,6 +36,8 @@
 
 - Old video: காட்டுக்குள் மாட்டிய 4 பேரின் தவிப்பு! 400 வருஷ இரகசியம (VI0JCda2iDI) - off-theme and little watch time: consider private (owner decides)
 - Old video: சென்னிமலை கிராமத்து மணி சத்தம்... நள்ளிரவு 12 மணிக்கு ந (aT5rP36PJNc) - off-theme and little watch time: consider private (owner decides)
+- Old video: மண்ணில் செய்த பறவை உடைந்தது… ஊரே தேடும்… - review: improve or replace (owner decides)
+- Old video: சித்தப்பாவின் சதி... நடுத்தெருவில் நின்ற இனியா!… - review: improve or replace (owner decides)
 - 5 scripts/videos wait for your approval (status/review/README.md)
 
 Full details: status/catalogue_audit.md, status/diversity.md, status/production_log.csv, ASSETS_LICENCES.md, status/disclosure.md
