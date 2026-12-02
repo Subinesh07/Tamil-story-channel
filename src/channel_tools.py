@@ -434,6 +434,31 @@ if __name__ == "__main__":
                 print("AI LABEL set:", v["id"])
         print(f"AI LABEL: {len(ids)} uploads checked, {fixed} labelled now")
         sys.exit(0)
+    if len(sys.argv) > 2 and sys.argv[1] == "rename":   # fix a misspelt name in titles + descriptions: old>new,old2>new
+        pairs = [x.split(">") for x in sys.argv[2].split(",")]
+        yt = _yt()
+        pl = yt.channels().list(part="contentDetails", mine=True).execute()["items"][0]["contentDetails"][
+            "relatedPlaylists"]["uploads"]
+        ids, tok = [], None
+        while True:
+            r = yt.playlistItems().list(part="contentDetails", playlistId=pl, maxResults=50, pageToken=tok).execute()
+            ids += [i["contentDetails"]["videoId"] for i in r.get("items", [])]
+            tok = r.get("nextPageToken")
+            if not tok:
+                break
+        for k in range(0, len(ids), 50):
+            for v in yt.videos().list(part="snippet", id=",".join(ids[k:k + 50])).execute().get("items", []):
+                sn = v["snippet"]
+                t, d = sn["title"], sn.get("description", "")
+                for a, b in pairs:
+                    t, d = t.replace(a, b), d.replace(a, b)
+                if (t, d) != (sn["title"], sn.get("description", "")):
+                    body = {k2: sn[k2] for k2 in ("categoryId", "tags", "defaultLanguage", "defaultAudioLanguage")
+                            if k2 in sn}
+                    body.update(title=t[:100], description=d)
+                    yt.videos().update(part="snippet", body={"id": v["id"], "snippet": body}).execute()
+                    print("RENAMED", v["id"], t[:70])
+        sys.exit(0)
     if len(sys.argv) > 2 and sys.argv[1] == "comment":
         import csv
         for row in csv.DictReader(open(ROOT / "stories.csv", encoding="utf-8")):
