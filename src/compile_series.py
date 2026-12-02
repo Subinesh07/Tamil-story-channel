@@ -362,7 +362,6 @@ def thumbnail(s, parts, total):
         x0 = (im.width - TW // 2) // 2
         img.paste(im.crop((x0, 0, x0 + TW // 2, TH)), (i * TW // 2, 0))
     d = ImageDraw.Draw(img, "RGBA")
-    d.rectangle([TW // 2 - 4, 0, TW // 2 + 4, TH], fill=WHITE)
     for y in range(TH // 2, TH):   # dark bottom so the text stands out
         d.line([(0, y), (TW, y)], fill=(0, 0, 0, int(215 * (y - TH // 2) / (TH // 2))))
     name = s["title_ta"]

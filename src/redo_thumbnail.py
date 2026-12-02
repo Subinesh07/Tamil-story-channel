@@ -17,6 +17,8 @@ log = logging.getLogger("redo_thumbnail")
 
 def main():
     logging.basicConfig(level=logging.INFO, format="%(levelname)s %(name)s: %(message)s")
+    import os
+    os.environ.setdefault("NO_NEW_ASSETS", "1")   # the story's own checked pictures, no new AI picture
     rid = sys.argv[1]
     row = next(r for r in load_rows() if r["id"] == rid)
     if not row.get("video_id"):

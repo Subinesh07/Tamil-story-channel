@@ -101,7 +101,6 @@ def design_b(left, right, name, mins, parts):
     img.paste(cover(right, TW // 2, TH, 0.5), (TW // 2, 0))
     shade(img, "bottom", 230, 0.45)
     d = ImageDraw.Draw(img)
-    d.rectangle([TW // 2 - 6, 0, TW // 2 + 6, TH], fill=YELLOW)
     ribbon(d, 30, 30, "வீட்டை இழந்த அம்மா", _font(48))
     ribbon(d, TW // 2 + 30, 30, "கடைசியில்..?", _font(48), bg=(20, 120, 40))
     big = "அம்மா ஜெயிச்சாங்களா?"

@@ -221,7 +221,7 @@ def split_arrow(img, t):
     """Before/after split scene: setup ribbon left-top, arrow across, reveal in yellow at the bottom."""
     img = _shade(img, top=0.25, bottom=0.40)
     d = ImageDraw.Draw(img)
-    d.line([(WIDTH // 2, 0), (WIDTH // 2, HEIGHT)], fill=WHITE, width=6)
+    # 2 Dec 2026 (owner): never a line down the middle - it cut through the faces
     ribbons(d, 30, 30, t["line1"], WIDTH - t.get("_reserve", 120), start=60)
     _arrow(d, WIDTH * 0.36, HEIGHT * 0.50, WIDTH * 0.58, HEIGHT * 0.40)
     if t.get("ribbon"):
