@@ -9,12 +9,12 @@ on:
     inputs:
       series:
         description: "Optional: remake this series now (e.g. family-7), even if it was compiled before"
+        required: false
+        default: ""
       shorts_only:
         description: "Only make the Shorts for this series' full story (already uploaded)"
         type: boolean
         default: false
-        required: false
-        default: ""
 
 permissions:
   contents: write
