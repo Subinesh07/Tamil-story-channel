@@ -310,7 +310,8 @@ def drawable_prompts(prompts, contexts=None, cards=None, genre=""):
             "stay still on the left or right of the frame\n"
             + ("4) refer to each person by NAME only (exact names: " + ", ".join(cards) + "); NEVER describe their "
                "clothes, colours, hair or face - their fixed look is added automatically. Other people (doctor, "
-               "villager) get age + gender + clothes in a few words\n" if cards else
+               "villager) get age + gender + clothes in a few words; a man always 'in a shirt and veshti' or "
+               "'in a shirt and trousers', written out\n" if cards else
             "4) each character as a short ID line: age + gender + 3-4 identity details (hair, glasses, facial hair, main "
             "clothes colour) copied from the original; facial hair only in positive words (e.g. 'thin moustache, smooth "
             "shaved chin'), never the words 'no beard'\n") +

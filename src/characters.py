@@ -61,14 +61,32 @@ def facial_hair(c, g, age):
     return "a short neatly trimmed black beard and moustache"
 
 
+MENS = {"m": "men's clothes: a plain shirt with trousers or a white veshti",
+        "f": "age-appropriate simple clothes"}
+GARMENT = re.compile(r"\b(shirt|t-shirt|kurta|veshti|dhoti|lungi|trousers|jeans|pants|coat|jacket|vest|robe|"
+                     r"robes|chiton|armou?r|uniform|shorts|banian|shawl)\b", re.I)
+
+
+def _num(x):
+    m = re.search(r"\d+", str(x))
+    return int(m.group()) if m else None
+
+
 def card(c, age_override=None):
     """One consistent description of a character for every picture."""
     g = gender(c)
+    base = _num(c.get("age", ""))
+    if age_override not in (None, "") and base is not None and _num(age_override) is not None \
+            and abs(_num(age_override) - base) <= 5:
+        age_override = None   # 2 Dec 2026: the writer gave every person an "age" equal to their own, so
+        # Part 5 lost all clothes words and men were drawn in sarees. Same age = not a flashback.
     age = age_override if age_override not in (None, "") else c.get("age", "")
     if age_override in (None, ""):
         look = c.get("appearance_en", "")
     else:   # flashback / years later: same person at another age, no grown-up details
-        look = "same family face as the grown-up character, age-appropriate simple clothes"
+        look = "same family face as the grown-up character, " + MENS.get(g, "age-appropriate simple clothes")
+    if g == "m" and not GARMENT.search(look):
+        look = f"{look}, {MENS['m']}".strip(", ")
     parts = [p for p in (age_words(age, g), look, facial_hair(c, g, age)) if p]
     return f"{c['name']} ({'; '.join(parts)})"
 
@@ -127,6 +145,8 @@ def fixed_cards(chars):
         else:
             wear = garment(c, g)
             clothes = look[len(face_only(c)):].strip(" ,.")
+            if not wear and g == "m" and not GARMENT.search(clothes):
+                wear = "half-sleeve shirt with dark trousers"   # never leave a man's clothes to the model's guess
             outfit = (f"ALWAYS the same plain {COLOURS[k % len(COLOURS)]} {wear}" if wear else
                       f"ALWAYS the same outfit: {clothes}" if clothes else "the same clothes in every picture")
             bits = [age_words(age, g), face_only(c), facial_hair(c, g, age), outfit]
@@ -151,7 +171,8 @@ def story_prompt(scene, cards, genre=""):
         def label(n):   # the picture model cannot read Tamil letters: use the English name
             return next((a for a in names(n)[1:] if re.fullmatch(r"[A-Za-z .'\-]+", a)), n)
         head += "Characters: " + " | ".join(f"{label(n)} = {cards[n]}" for n in present) + ". "
-    rules = ("Rules: only the named people, every head fully inside the frame with space above, "
+    rules = ("Rules: only the named people, every man and boy dressed in men's clothes (shirt with trousers, "
+             "veshti or lungi), every head fully inside the frame with space above, "
              "faces clearly show the emotion of the scene, anatomically correct hands with five fingers and "
              "natural wrists, natural bodies, no text or letters. ")
     return head + rules + "Scene: " + scene
