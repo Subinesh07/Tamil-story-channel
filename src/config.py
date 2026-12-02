@@ -21,6 +21,9 @@ SENTENCE_SEP = "।"
 PROMPT_SEP = "|"
 # Leda (1.08x) narrates ~118 Tamil words/min (measured: 1,892 words = 14.9 min at 1.15x), so ~2,600 words = 21-24 min
 MIN_WORDS, MAX_WORDS = 1150, 1450   # 10-12 min parts: new viewers stay longer
+# 2 Dec 2026 (owner): every other day a COMPLETE 30-35 min story (full story did best: 6 min average view)
+FULL_MIN_WORDS, FULL_MAX_WORDS = 3450, 4050
+FULL_SCENES = (70, 85)   # ~25 s per picture: keeps the free picture allowance (75/day) for part + full days
 MAX_WORDS_PER_SENTENCE = 15
 MIN_SCENES, MAX_SCENES = 20, 25   # story beats in the plan (pictures follow the script)
 MAX_PICTURES = 999   # no limit: quality first (never fewer pictures to save credits)
@@ -99,6 +102,8 @@ EXPERIMENT_START = "2026-11-26"
 HORROR_MIN_WORDS, HORROR_MAX_WORDS = 1850, 2250   # 15-18 min (top Tamil horror channels run 15-40 min)
 HORROR_HARD = (12.0, 22.0)
 HORROR_SOFT = (14.0, 20.0)
+FULL_HARD = (25.0, 42.0)   # full-story days (30-35 min)
+FULL_SOFT = (28.0, 38.0)
 EN_TAGS = {"horror": "Tamil Horror Story", "doomsday": "Tamil Story", "family serial": "Tamil Family Story",
            "family moral": "Tamil Family Story", "family emotional": "Tamil Family Story",
            "real lives": "Tamil Real Story", "adventure": "Tamil Adventure Story"}

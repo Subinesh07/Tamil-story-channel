@@ -117,10 +117,12 @@ def next_opening(rows):
 
 
 # ---------------- LLM steps ----------------
+SCENE_RANGE = [MIN_SCENES, MAX_SCENES]   # beats (pictures) per story; full-story days use FULL_SCENES
 
 def plan_story(genre, opening, premises, used_names, topic=None, series_brief=None,
                minutes="20-25", words="2,650"):
-    n_beats = random.randint(MIN_SCENES + 1, MAX_SCENES)
+    lo_s, hi_s = SCENE_RANGE
+    n_beats = random.randint(lo_s + 1, hi_s)
     avoid = "\n".join(premises[-80:]) or "(none yet)"
     prompt = f"""You are planning {'one part of a Tamil story series' if series_brief else 'an original Tamil ' + genre + ' story'} for a YouTube narration channel.
 It will be narrated for {minutes} minutes (about {words} Tamil words).
@@ -160,8 +162,8 @@ Each beat becomes ONE illustration, so describe a simple, paintable moment:
 - at most 2 people in the picture, named in "characters"; list [] if nobody is in it
 - no small objects held in hands, no vehicles or bicycles in close-up, no written text
 - a clear setting and one visible emotion"""
-    plan = write(prompt, want_json=True, max_tokens=8000)
-    if not MIN_SCENES <= len(plan.get("beats", [])) <= MAX_SCENES:
+    plan = write(prompt, want_json=True, max_tokens=8000 if hi_s <= 30 else 20000)
+    if not lo_s <= len(plan.get("beats", [])) <= hi_s:
         raise LLMError(f"plan has {len(plan.get('beats', []))} beats")
     return plan
 
@@ -367,7 +369,7 @@ def self_check(plan, sentences, lo=MIN_WORDS, hi=MAX_WORDS):
     long_ = [s for s in sentences if word_count(s) > MAX_WORDS_PER_SENTENCE]
     if long_:
         problems.append(f"{len(long_)} sentences over {MAX_WORDS_PER_SENTENCE} words")
-    if not MIN_SCENES <= len(plan["beats"]) <= MAX_SCENES:
+    if not SCENE_RANGE[0] <= len(plan["beats"]) <= SCENE_RANGE[1]:
         problems.append("scene count out of range")
     return words, problems
 
@@ -564,6 +566,11 @@ def write_story(rows, doomsday=False, redo=None, force=None):
         day = S.next_publish_date(rows)
         genre, why = S.genre_for(day, rows, data)
         lo, hi, n_parts, part_words, mins, approx = MIN_WORDS, MAX_WORDS, 2, "620-700", "10-12", "1,300"
+    SCENE_RANGE[:] = [MIN_SCENES, MAX_SCENES]
+    if genre == "family emotional":   # full-story day: one complete 30-35 min story
+        from config import FULL_MAX_WORDS, FULL_MIN_WORDS, FULL_SCENES
+        lo, hi, n_parts, part_words, mins, approx = FULL_MIN_WORDS, FULL_MAX_WORDS, 6, "600-680", "30-35", "3,700"
+        SCENE_RANGE[:] = list(FULL_SCENES)
     if genre == "horror" and not doomsday:   # longer horror episodes (experiment from 26 Nov)
         from config import HORROR_MAX_WORDS, HORROR_MIN_WORDS
         lo, hi, n_parts, part_words, mins, approx = HORROR_MIN_WORDS, HORROR_MAX_WORDS, 3, "640-740", "15-18", "2,000"

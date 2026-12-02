@@ -66,13 +66,13 @@ GENRES["doomsday"] = {
 # Sunday 5 PM "golden shot": one COMPLETE family-emotional story every week, written to be shared
 # (our best video so far is a family-emotional story). Same playlist every week.
 GENRES["family emotional"] = {
-    "ta": "குடும்பக் கதை", "parts": 1000,
-    "brief": "ONE complete, standalone, deeply emotional Tamil family story (amma, appa, patti, thatha, "
-             "son, daughter, in-laws, siblings) that people will want to share on WhatsApp with their family. "
-             "A relatable everyday situation, a hidden sacrifice or secret, a big emotional twist near the end "
-             "that brings tears, and a warm, satisfying ending with a quiet life lesson (never preachy). "
-             "The very first line must be a gripping hook. Title = a family member + a secret / one object, "
-             "like 'அம்மா மறைச்ச அந்த ஒரு கடிதம்'"}
+    "ta": "முழு கதை", "parts": 1000,
+    "brief": "ONE complete, standalone Tamil family story of 30-35 minutes with a full beginning, middle and "
+             "end. Follow the owner's direction: mostly light, funny, warm or motivational stories (family "
+             "comedy, struggle to success, children's world, village fun, romantic comedy) - not straight "
+             "family fights or property drama. Rich everyday Tamil life, lovable characters, real humour, "
+             "a few turns, and a satisfying happy or uplifting ending. The very first line must hook. "
+             "Invent everything fresh; never retell an existing film, serial or YouTube story."}
 GOLDEN_BIBLE = {
     "id": "golden-1", "genre": "family emotional", "status": "active", "parts_total": 1000, "parts_done": 0,
     "so_far": [], "title_ta": "தமிழ் குடும்ப கதைகள்", "title_en": "Tamil Family Stories",
@@ -262,6 +262,9 @@ def genre_for(day, rows, data):
     leg = next((x for x in data["series"] if x["id"] == sid), None) if sid else None
     if leg and leg["status"] == "active" and leg["parts_done"] < leg["parts_total"] and g_old.startswith("family"):
         return g_old, "finishing a started series"
+    # 2 Dec 2026 (owner): alternate days - a serial part one day, a complete 30-35 min story the next
+    if day.toordinal() % 2 == 1:
+        return "family emotional", "full-story day"
     if wd in WEEKLY:
         return WEEKLY[wd], "weekday"
     speed = views_per_day_by_series(rows)

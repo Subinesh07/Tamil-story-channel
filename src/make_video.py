@@ -243,6 +243,9 @@ def produce(row, upload=True, check_duration=True):
     if row.get("genre") == "horror":
         from config import HORROR_HARD, HORROR_SOFT
         bounds = {"hard": HORROR_HARD, "soft": HORROR_SOFT}
+    if row.get("genre") == "family emotional":
+        from config import FULL_HARD, FULL_SOFT
+        bounds = {"hard": FULL_HARD, "soft": FULL_SOFT}
     ok, failures, warnings = quality_gate(video, ass, timings, sentences, images, frame,
                                           check_duration=check_duration, **bounds)
     for w in warnings + img_warnings:
