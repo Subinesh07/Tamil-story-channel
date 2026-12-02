@@ -175,7 +175,47 @@ class PlaceholderProvider(ImageProvider):
         return buf.getvalue()
 
 
+OFF_STYLE = None
+
+
+def house_style(prompt):
+    """THE single gate for picture style (2 Dec 2026). Every prompt that reaches a real picture model passes
+    here, whoever built it (video scenes, thumbnails, previews): old style texts and drawing-style words are
+    removed and the house photo style is put first and last. Before this, the thumbnail had its own style text
+    ("thumbnail art, digital painting") that was never switched to the photo look, and drew a cartoon."""
+    import re
+    global OFF_STYLE
+    from config import PREVIOUS_IMAGE_STYLES
+    for old in PREVIOUS_IMAGE_STYLES:
+        prompt = prompt.replace(old, "")
+    if OFF_STYLE is None:
+        OFF_STYLE = re.compile(r"\b(viral YouTube thumbnail art|thumbnail art|semi-realistic|digital painting|"
+                               r"painterly|painting|painted|illustrat\w*|cartoon\w*|anime|watercolou?r|"
+                               r"3d render\w*|pixar|storybook|drawing|sketch|comic)\b,?", re.I)
+    prompt = re.sub(r"\s{2,}", " ", OFF_STYLE.sub("", prompt)).strip(" ,.")
+    return with_style(prompt)
+
+
+class StyleGate(ImageProvider):
+    """Wraps the real providers so no picture can be drawn outside the house style."""
+
+    def __init__(self, inner):
+        self.inner = inner
+        self.name = inner.name
+
+    def generate(self, prompt, seed=None):
+        return self.inner.generate(house_style(prompt), seed=seed)
+
+    def __getattr__(self, k):
+        return getattr(self.inner, k)
+
+
 def get_provider(seed=None) -> ImageProvider:
+    p = _get_provider(seed)
+    return p if isinstance(p, PlaceholderProvider) else StyleGate(p)
+
+
+def _get_provider(seed=None) -> ImageProvider:
     name = os.environ.get("IMAGE_PROVIDER", "auto").lower()
     if name == "placeholder":
         return PlaceholderProvider()

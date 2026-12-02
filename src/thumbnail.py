@@ -126,13 +126,11 @@ def make_thumbnail(scene_png, title, out_path, variant=0):
 # ---------------------------------------------------------------------------
 # "Drama" thumbnail: what top Tamil family-story channels use.
 # Realistic emotional scene + quoted shocking dialogue on top + curiosity hook at the bottom.
-THUMB_STYLE = ("photorealistic cinematic film still of real South Indian people, like a frame from a Tamil "
-               "movie, natural skin and real adult and child proportions, extremely dramatic moment, large close-up "
-               "faces with intense emotion, high contrast, rich natural colours, sharp focus, 35mm film look, "
-               "shocking but not graphic: no blood, no gore, no injuries, no dead bodies, no weapons "
-               "pointed at people; the shock comes from faces, a secret or a surprising situation that really happens "
-               "in the story, no text, no letters, no logos, no watermark")
-# 2 Dec 2026: the old "thumbnail art / digital painting" wording drew a cartoon for a grandfather-and-kids story
+from config import IMAGE_STYLE as _HOUSE
+# ONE style for every picture: the thumbnail adds only what to show, never its own look (2 Dec 2026)
+THUMB_STYLE = ("extremely dramatic moment, large faces with intense emotion, the shock comes from faces, a secret "
+               "or a surprising situation that really happens in the story, no blood, no injuries, no weapons "
+               "pointed at people. " + _HOUSE)
 BANDS = [((200, 20, 20), (255, 255, 255), (255, 214, 0)),     # red band, white quote, yellow hook
          ((255, 214, 0), (150, 0, 0), (255, 255, 255)),       # yellow band, dark red quote
          ((20, 20, 20), (255, 214, 0), (255, 60, 60))]        # black band, yellow quote, red hook
