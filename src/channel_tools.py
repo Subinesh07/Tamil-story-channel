@@ -458,6 +458,19 @@ if __name__ == "__main__":
                 print("AI LABEL set:", v["id"])
         print(f"AI LABEL: {len(ids)} uploads checked, {fixed} labelled now")
         sys.exit(0)
+    if len(sys.argv) > 2 and sys.argv[1] == "retitle":   # VID|new title|new first paragraph of the description
+        vid, title, para = (sys.argv[2].split("|") + ["", ""])[:3]
+        yt = _yt()
+        sn = yt.videos().list(part="snippet", id=vid).execute()["items"][0]["snippet"]
+        desc = sn.get("description", "")
+        if para:
+            rest = desc.split("\n\n", 1)[1] if "\n\n" in desc else ""
+            desc = para.strip() + ("\n\n" + rest if rest else "")
+        body = {k2: sn[k2] for k2 in ("categoryId", "tags", "defaultLanguage", "defaultAudioLanguage") if k2 in sn}
+        body.update(title=(title or sn["title"])[:100], description=desc)
+        yt.videos().update(part="snippet", body={"id": vid, "snippet": body}).execute()
+        print("RETITLED", vid, body["title"])
+        sys.exit(0)
     if len(sys.argv) > 2 and sys.argv[1] == "rename":   # fix a misspelt name in titles + descriptions: old>new,old2>new
         pairs = [x.split(">") for x in sys.argv[2].split(",")]
         yt = _yt()
