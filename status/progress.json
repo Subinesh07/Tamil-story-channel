@@ -584,6 +584,11 @@
     "state": "done",
     "note": "written; style [10, 9, 10], 4 logic problems fixed, foreign letters checked",
     "at": "2026-11-28T15:09:06+00:00"
+   },
+   "voice": {
+    "state": "waiting",
+    "note": "voice check could not run (gemini-3.5-flash HTTP 429); will retry next run",
+    "at": "2026-12-03T05:31:48+00:00"
    }
   },
   "29": {
@@ -644,6 +649,12 @@
   }
  },
  "events": [
+  {
+   "at": "2026-12-03T05:31:48+00:00",
+   "row": "28",
+   "level": "warn",
+   "msg": "Paused: voice check could not run (gemini-3.5-flash HTTP 429); will retry next run"
+  },
   {
    "at": "2026-12-02T12:06:49+00:00",
    "row": "36",
@@ -1117,12 +1128,6 @@
    "row": "11",
    "level": "warn",
    "msg": "Paused: scene 0: every candidate was rejected by the checker (Kathiravan is holding the documents instead of Iniya, has a beard instead of a smooth shaved chi"
-  },
-  {
-   "at": "2026-11-24T07:05:43+00:00",
-   "row": "9",
-   "level": "info",
-   "msg": "Video scheduled on YouTube (aT5rP36PJNc)"
   }
  ],
  "limits": {
