@@ -4,11 +4,11 @@
 
 **Series premise:** After her father's sudden death, a quiet interior designer discovers her greedy uncle has forged documents to seize their ancestral home. She navigates the complex web of family betrayal to reclaim her legacy through calm strategy rather than confrontation.
 
-**Story dimensions:** property or inheritance / father-daughter / small town / justice / relative / justice served
+**Story dimensions:** property or inheritance / father-daughter / small town / justice / relative / justice served / emotional drama
 
-**Quality control:** score -, blocks: none, notes: -
+**Quality control:** score 7, blocks: none, notes: ['description lacks the fiction line (added at upload)', 'weakest point (7/10): The sudden twist of Iniya getting arrested for data theft feels abrupt and disconnected from the house demolition plot without prior setup.', 'central conflict: property or inheritance']
 
-**Status:** pending 
+**Status:** pending waiting for Gemini voice daily limit
 
 ---
 

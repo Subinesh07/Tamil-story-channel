@@ -646,9 +646,35 @@
     "note": "written; style [8, 7, 9], 6 logic problems fixed, foreign letters checked",
     "at": "2026-12-02T12:06:49+00:00"
    }
+  },
+  "37": {
+   "script": {
+    "state": "done",
+    "note": "written; style [9, 7, 9], 1 logic problems fixed, foreign letters checked",
+    "at": "2026-12-03T14:33:11+00:00"
+   }
+  },
+  "38": {
+   "script": {
+    "state": "done",
+    "note": "written; style [7, 8, 9], 4 logic problems fixed, foreign letters checked",
+    "at": "2026-12-03T14:39:32+00:00"
+   }
   }
  },
  "events": [
+  {
+   "at": "2026-12-03T14:39:32+00:00",
+   "row": "38",
+   "level": "info",
+   "msg": "Story written: அப்பாவின் கண்ணீர் பின்னணியில் உடைந்த உண்மை… கடைசி நிமிட அதிர்ச்சி என்ன? | இதயத்த"
+  },
+  {
+   "at": "2026-12-03T14:33:11+00:00",
+   "row": "37",
+   "level": "info",
+   "msg": "Story written: இரவு 1 மணிக்கு அலறிய போன்… ரூம் நம்பர் 13-ல் நடந்த மர்மம் என்ன?"
+  },
   {
    "at": "2026-12-03T09:29:32+00:00",
    "row": "",
@@ -1116,18 +1142,6 @@
    "row": "11",
    "level": "warn",
    "msg": "Paused: all free picture allowances are used up for today"
-  },
-  {
-   "at": "2026-11-25T00:33:04+00:00",
-   "row": "11",
-   "level": "warn",
-   "msg": "Paused: scene 0: every candidate was rejected by the checker (The woman is shown from the back instead of facing front over the man's shoulder.); pausing - th"
-  },
-  {
-   "at": "2026-11-24T16:42:43+00:00",
-   "row": "17",
-   "level": "info",
-   "msg": "Story written: கடலுக்கு அடியில் 400 வருசத்து மர்மம்... அந்த விளக்கு சொன்ன… | கடலும் காடும் கோயி"
   }
  ],
  "limits": {

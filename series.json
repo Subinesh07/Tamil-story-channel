@@ -640,12 +640,13 @@
     {
       "id": "family-10",
       "genre": "family serial",
-      "status": "active",
+      "status": "done",
       "parts_total": 3,
-      "parts_done": 2,
+      "parts_done": 3,
       "so_far": [
         "Nandhini enters medical college and achieves academic success, but she grows deeply distant from her tailor father Selvaraj. When Selvaraj avoids looking her in the eye during conversations, Nandhini mistakes his failing vision for cold indifference and a lack of pride in her achievements. The part ends on a bitter cliffhanger as she walks away in anger.",
-        "Financial pressure mounts as Selvaraj hides his failing vision by working night shifts. Nandhini tries to figure out why the college fees keep getting delayed. The tension reaches a peak as the family confronts mounting debts. The part ends on a cliffhanger."
+        "Financial pressure mounts as Selvaraj hides his failing vision by working night shifts. Nandhini tries to figure out why the college fees keep getting delayed. The tension reaches a peak as the family confronts mounting debts. The part ends on a cliffhanger.",
+        "Nandhini finds a hidden prescription and broken glasses behind the sewing machine. She realizes her father sacrificed his eyesight to pay her college fees. A tearful midnight confession brings the family together in deep gratitude and love."
       ],
       "title_ta": "இதயத்தின் தையல்",
       "title_en": "Stitches of the Heart",
@@ -722,6 +723,21 @@
       "antagonist": "circumstance (illness, poverty, disaster)",
       "resolution": "sacrifice revealed",
       "tone": "emotional drama"
+    },
+    {
+      "id": "golden-1",
+      "genre": "family emotional",
+      "status": "done",
+      "parts_total": 1000,
+      "parts_done": 1,
+      "so_far": [
+        "Revathy receives a frantic phone call from her husband, Shankar, who has been missing for two days during a business trip to Ooty. She rushes to the remote Hilltop Resort and discovers he is staying in room 13, a room that staff claim has been locked for years. With the help of a friendly resort manager, she uncovers a web of supernatural secrets and past mysteries. Finally, she confronts the eerie truth and rescues Shankar just in time, leading to a heartwarming family reunion."
+      ],
+      "title_ta": "தமிழ் குடும்ப கதைகள்",
+      "title_en": "Tamil Family Stories",
+      "premise_en": "Standalone emotional family stories, a new family every week.",
+      "characters": [],
+      "arc": []
     }
   ]
 }

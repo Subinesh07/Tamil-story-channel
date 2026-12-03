@@ -36,7 +36,9 @@ One story a day (time varies by weekday) + Doomsday Sat/Sun 11 AM, IST. Updated 
 | 2026-12-08 | 31 | The Secret Inside the Iron Trunk | The Root's Silent Tear Part 2 | parked |  |
 | 2026-12-08 | 36 | Stitches of the Heart Part 2 | Stitches of the Heart Part 2 | pending |  |
 | 2026-12-09 | 32 | The Root's Silent Tear - Part 3: The Unspoken Debt | The Root's Silent Tear Part 3 | parked |  |
+| 2026-12-09 | 37 | The Midnight Call of Room 13 | pending |  |
 | 2026-12-10 | 33 | The Silence That Saved Us - Part 1 | The Silence That Saved Us Part 1 | parked |  |
+| 2026-12-10 | 38 | Stitches of the Heart - Part 3 | Stitches of the Heart Part 3 | pending |  |
 | 2026-12-11 | 34 | The Mystery of the Village Lantern | Malaichaaral Grandfather Stories Part 3 | pending |  |
 
-Pending stories: **5** ⚠️ below 10, the Generate stories workflow will top this up.
+Pending stories: **7** ⚠️ below 10, the Generate stories workflow will top this up.
