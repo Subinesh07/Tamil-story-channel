@@ -650,6 +650,12 @@
  },
  "events": [
   {
+   "at": "2026-12-03T09:29:32+00:00",
+   "row": "",
+   "level": "info",
+   "msg": "Row 23: new thumbnail tried (51 views vs average 118)"
+  },
+  {
    "at": "2026-12-03T05:31:48+00:00",
    "row": "28",
    "level": "warn",
@@ -1122,12 +1128,6 @@
    "row": "17",
    "level": "info",
    "msg": "Story written: கடலுக்கு அடியில் 400 வருசத்து மர்மம்... அந்த விளக்கு சொன்ன… | கடலும் காடும் கோயி"
-  },
-  {
-   "at": "2026-11-24T16:26:32+00:00",
-   "row": "11",
-   "level": "warn",
-   "msg": "Paused: scene 0: every candidate was rejected by the checker (Kathiravan is holding the documents instead of Iniya, has a beard instead of a smooth shaved chi"
   }
  ],
  "limits": {
