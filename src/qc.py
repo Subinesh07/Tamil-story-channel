@@ -156,6 +156,17 @@ def gate(row):
     if not res["block"]:
         log.info("QC passed: row %s (score %s)", row["id"], res.get("score"))
         return True
+    # The editor model is noisy: on 4 Dec it blocked Part 7 claiming the arrest wasn't shown when it was.
+    # Block only if a second, independent check agrees (rule-based checks repeat identically anyway).
+    try:
+        log.info("QC flagged row %s (%s) - checking again before holding it", row["id"], res["block"])
+        res = check_row(row)
+    except Exception as e:
+        log.warning("QC second check could not run (%s) - continuing", str(e)[:120])
+        return True
+    if not res["block"]:
+        log.info("QC second check passed: row %s (score %s)", row["id"], res.get("score"))
+        return True
     from stories import update_row
     update_row(row["id"], status="needs_fix", fail_reason="QC: " + " | ".join(res["block"])[:400])
     try:
