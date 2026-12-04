@@ -691,6 +691,12 @@
  },
  "events": [
   {
+   "at": "2026-12-04T22:42:20+00:00",
+   "row": "29",
+   "level": "warn",
+   "msg": "Row 29 held by quality control: template lines: கடைசி வரை பாருங்க | storytelling score 5/10: The script cuts off mid-sentence at line 121 and contains glaring internal contradictions regarding family relationships, calling Jayaram both fath"
+  },
+  {
    "at": "2026-12-04T20:02:43+00:00",
    "row": "39",
    "level": "info",
@@ -1163,12 +1169,6 @@
    "row": "19",
    "level": "info",
    "msg": "Story written: 63 வயசு அம்மாவை ஏமாற்றிய மகன்.. அந்த வீட்டின் ரகசியம் என்ன? கடைசியில்… | அம்மாவி"
-  },
-  {
-   "at": "2026-11-26T03:12:25+00:00",
-   "row": "12",
-   "level": "info",
-   "msg": "Video scheduled on YouTube (umpFh1o1xKY)"
   }
  ],
  "limits": {
