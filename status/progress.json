@@ -664,6 +664,12 @@
  },
  "events": [
   {
+   "at": "2026-12-04T06:16:37+00:00",
+   "row": "28",
+   "level": "warn",
+   "msg": "Row 28 held by quality control: title promises something the story does not show: The thumbnail claims Iniya is arrested ('கைதான இனியா..!'), but the episode ends during police confrontation and questioning without her actually being arreste"
+  },
+  {
    "at": "2026-12-03T14:39:32+00:00",
    "row": "38",
    "level": "info",
@@ -1136,12 +1142,6 @@
    "row": "11",
    "level": "warn",
    "msg": "Paused: picture checker unavailable (HTTP 429 from gemini-3.5-flash): Gemini limit reached, waiting instead of using unchecked pictures"
-  },
-  {
-   "at": "2026-11-25T01:05:26+00:00",
-   "row": "11",
-   "level": "warn",
-   "msg": "Paused: all free picture allowances are used up for today"
   }
  ],
  "limits": {

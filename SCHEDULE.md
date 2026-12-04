@@ -29,7 +29,7 @@ One story a day (time varies by weekday) + Doomsday Sat/Sun 11 AM, IST. Updated 
 | 2026-12-02 | 25 | If The Shadow Becomes Real - Part 5 | If The Shadow Becomes Real Part 5 | done | [dc-R-0C4otg](https://youtu.be/dc-R-0C4otg) |
 | 2026-12-03 | 26 | The Hidden Debt Revealed: A Father's Betrayal Exposed | If The Shadow Becomes Real Part 6 | done | [wgrxmMUqo5c](https://youtu.be/wgrxmMUqo5c) |
 | 2026-12-04 | 27 | The Shared Mango Tree Secret | Malaichaaral Grandfather Stories Part 2 | done | [YTo-dppN9Nw](https://youtu.be/YTo-dppN9Nw) |
-| 2026-12-05 | 28 | The Demolition Trap: Iniya's Arrest | If The Shadow Becomes Real Part 7 | pending |  |
+| 2026-12-05 | 28 | The Demolition Trap: Iniya's Arrest | If The Shadow Becomes Real Part 7 | needs_fix |  |
 | 2026-12-06 | 29 | Nizhal Nijamanal Part 8 | If The Shadow Becomes Real Part 8 | pending |  |
 | 2026-12-07 | 30 | The Silent Roots: The Sealed Trunk | The Root's Silent Tear Part 1 | parked |  |
 | 2026-12-07 | 35 | Stitches of the Heart - Part 1 | Stitches of the Heart Part 1 | pending |  |
@@ -41,4 +41,4 @@ One story a day (time varies by weekday) + Doomsday Sat/Sun 11 AM, IST. Updated 
 | 2026-12-10 | 38 | Stitches of the Heart - Part 3 | Stitches of the Heart Part 3 | pending |  |
 | 2026-12-11 | 34 | The Mystery of the Village Lantern | Malaichaaral Grandfather Stories Part 3 | pending |  |
 
-Pending stories: **7** ⚠️ below 10, the Generate stories workflow will top this up.
+Pending stories: **6** ⚠️ below 10, the Generate stories workflow will top this up.
