@@ -161,10 +161,22 @@ def make(series_id):
 
 
 def day_ctr(ya, vid, a, b):
-    r = ya.reports().query(ids="channel==MINE", startDate=a, endDate=b, filters=f"video=={vid}",
-                           metrics="videoThumbnailImpressions,videoThumbnailImpressionsClickRate").execute()
-    row = (r.get("rows") or [[0, 0]])[0]
-    return int(row[0]), float(row[1])
+    """Impressions + click rate for one video over a..b. The API rejects these metrics without a
+    dimension (3 Dec failure), so try video, then day (summed, rate weighted). None = no data yet."""
+    m = "videoThumbnailImpressions,videoThumbnailImpressionsClickRate"
+    for dim in ("video", "day"):
+        try:
+            r = ya.reports().query(ids="channel==MINE", startDate=a, endDate=b, filters=f"video=={vid}",
+                                   dimensions=dim, metrics=m).execute()
+        except Exception as e:
+            log.info("CTR query with dimension %s refused: %s", dim, str(e)[:120])
+            continue
+        rows = r.get("rows") or []
+        imp = sum(int(x[1]) for x in rows)
+        if not imp:
+            return None
+        return imp, sum(int(x[1]) * float(x[2]) for x in rows) / imp
+    return None
 
 
 def step():
@@ -181,9 +193,13 @@ def step():
         folder = ROOT / "previews" / "thumb_ab" / vid
         if t["current"]:
             since = date.fromisoformat(t["since"])
-            if (today - since).days < DAYS:
+            if (today - since).days < DAYS + 2:      # analytics lag ~2 days: wait for the data
                 continue
-            imp, ctr = day_ctr(ya, vid, since.isoformat(), (since + timedelta(days=DAYS - 1)).isoformat())
+            got = day_ctr(ya, vid, since.isoformat(), (since + timedelta(days=DAYS - 1)).isoformat())
+            if not got:
+                log.info("%s design %s: no click data yet - keeping it on", vid, t["current"])
+                continue
+            imp, ctr = got
             t["ctr"][t["current"]] = {"impressions": imp, "ctr": ctr}
             log.info("%s design %s: %d impressions, %.2f%% click rate", vid, t["current"], imp, ctr)
         left = [x for x in t["order"] if x not in t["ctr"]]
