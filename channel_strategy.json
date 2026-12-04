@@ -11,11 +11,11 @@
     "பயங்கரம்",
     "இரவு",
     "ஆவியின்",
-    "மணிக்கு",
-    "சிவகாசி",
-    "இரட்டை",
-    "ஆவிகளின்",
-    "திகில்"
+    "திக்",
+    "பேய்",
+    "விழுப்புரம்",
+    "வாலிபர்",
+    "சிவகாசி"
   ],
   "engagement_push": false,
   "history": [
@@ -69,6 +69,12 @@
       "date": "2026-12-02",
       "changes": [
         "Story writer will lean towards these popular themes (ideas only): பயங்கரம், இரவு, ஆவியின், மணிக்கு, சிவகாசி, இரட்டை, ஆவிகளின், திகில்"
+      ]
+    },
+    {
+      "date": "2026-12-04",
+      "changes": [
+        "Story writer will lean towards these popular themes (ideas only): பயங்கரம், இரவு, ஆவியின், திக், பேய், விழுப்புரம், வாலிபர், சிவகாசி"
       ]
     }
   ]
