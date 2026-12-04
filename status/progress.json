@@ -684,6 +684,12 @@
  },
  "events": [
   {
+   "at": "2026-12-04T15:14:42+00:00",
+   "row": "29",
+   "level": "warn",
+   "msg": "Row 29 held by quality control: template lines: யாருமே எதிர்பார்க்கல, கடைசி வரை பாருங்க | title promises something the story does not show: The episode is labeled as the final part ('இறுதிப் பகுதி'), but it ends abruptly mid-sentence on a n"
+  },
+  {
    "at": "2026-12-04T12:19:39+00:00",
    "row": "28",
    "level": "info",
@@ -1156,12 +1162,6 @@
    "row": "12",
    "level": "warn",
    "msg": "Paused: all free picture allowances are used up for today"
-  },
-  {
-   "at": "2026-11-25T09:41:55+00:00",
-   "row": "11",
-   "level": "info",
-   "msg": "Video scheduled on YouTube (H0oFO6ZW3vM)"
   }
  ],
  "limits": {

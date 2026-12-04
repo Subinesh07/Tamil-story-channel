@@ -1,0 +1,17 @@
+{
+ "row": "29",
+ "series": "நிழல் நிஜமானால்",
+ "part": "8",
+ "overlap": 0.024,
+ "score": 4,
+ "block": [
+  "template lines: யாருமே எதிர்பார்க்கல, கடைசி வரை பாருங்க",
+  "title promises something the story does not show: The episode is labeled as the final part ('இறுதிப் பகுதி'), but it ends abruptly mid-sentence on a new hospital secret cliffhanger.",
+  "name spelt differently: Kathiravan: கதிரவன்/கதிரேவன்",
+  "storytelling score 4/10: The pacing is severely disrupted by over 80 lines of repetitive post-resolution padding, followed by an incoherent jump back to the police station and an incomplete cliffhanger ending."
+ ],
+ "notes": [
+  "description lacks the fiction line (added at upload)",
+  "central conflict: property or inheritance"
+ ]
+}
