@@ -738,6 +738,63 @@
       "premise_en": "Standalone emotional family stories, a new family every week.",
       "characters": [],
       "arc": []
+    },
+    {
+      "id": "family-12",
+      "genre": "family serial",
+      "status": "active",
+      "parts_total": 3,
+      "parts_done": 1,
+      "so_far": [
+        "Iyal explores her attic and finds a hidden notebook filled with deeply emotional poems written by her stern father, Ganeshan. Thinking they are amateur scribbles, she posts them on her social media, which triggers an overnight viral sensation. As the family celebrates the unexpected attention, Ganeshan catches a glimpse of his work online and turns deathly pale, signaling a deep-seated secret."
+      ],
+      "title_ta": "அப்பாவின் பழைய டயரி",
+      "title_en": "Appa's Forgotten Journal",
+      "premise_en": "When a bubbly college student discovers her stern father’s secret passion for writing poetry, she accidentally publishes them, sparking a local literary sensation. The family must navigate the sudden fame while uncovering the silent emotional void the father has been hiding for years.",
+      "characters": [
+        {
+          "name": "Iyal",
+          "role": "Daughter",
+          "age": 21,
+          "gender": "female",
+          "appearance_en": "Round face, long wavy hair tied in a loose ponytail, wearing casual colorful kurtis and silver jhumkas."
+        },
+        {
+          "name": "Ganeshan",
+          "role": "Father",
+          "age": 52,
+          "gender": "male",
+          "appearance_en": "Square jaw, salt-and-pepper short hair, thick moustache, wearing simple cotton shirts and veshti."
+        },
+        {
+          "name": "Banu",
+          "role": "Mother",
+          "age": 48,
+          "gender": "female",
+          "appearance_en": "Oval face, tied-back hair in a neat bun, traditional cotton sarees, gold chain."
+        },
+        {
+          "name": "Senthil",
+          "role": "Grandfather",
+          "age": 78,
+          "gender": "male",
+          "appearance_en": "Wrinkled face, bald top with white side hair, clean-shaven, wearing white shirts and spectacles."
+        }
+      ],
+      "arc": [
+        "Iyal finds a hidden notebook in Ganeshan's old chest and, thinking they are just scribbles, shares them on her social media, where they go viral.",
+        "Ganeshan feels exposed and retreats into silence, causing a rift as his past artistic dreams clash with his pragmatic life as a clerk.",
+        "Iyal organizes a surprise poetry reading that honors her father's sacrifice, leading to a tearful reconciliation where the family finally understands his quiet heart."
+      ],
+      "person": null,
+      "key_facts_en": null,
+      "core_conflict": "hidden past or identity",
+      "relationship": "father-daughter",
+      "setting": "small town",
+      "emotional_theme": "gratitude",
+      "antagonist": "no villain",
+      "resolution": "reconciliation",
+      "tone": "heartwarming"
     }
   ]
 }

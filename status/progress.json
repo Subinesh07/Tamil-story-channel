@@ -614,8 +614,8 @@
   "29": {
    "script": {
     "state": "done",
-    "note": "written; style [8, 9, 9], 4 logic problems fixed, foreign letters checked",
-    "at": "2026-11-28T15:09:43+00:00"
+    "note": "written; style [9, 9, 10], 2 logic problems fixed, foreign letters checked",
+    "at": "2026-12-04T20:01:48+00:00"
    }
   },
   "30": {
@@ -680,9 +680,28 @@
     "note": "written; style [7, 8, 9], 4 logic problems fixed, foreign letters checked",
     "at": "2026-12-03T14:39:32+00:00"
    }
+  },
+  "39": {
+   "script": {
+    "state": "done",
+    "note": "written; style [8, 9, 9], 2 logic problems fixed, foreign letters checked",
+    "at": "2026-12-04T20:02:43+00:00"
+   }
   }
  },
  "events": [
+  {
+   "at": "2026-12-04T20:02:43+00:00",
+   "row": "39",
+   "level": "info",
+   "msg": "Story written: அப்பா எழுதிய ரகசிய கவிதை! வைரலான மர்மம்... என்ன நடந்தது? | அப்பாவின் பழைய டயரி -"
+  },
+  {
+   "at": "2026-12-04T20:01:48+00:00",
+   "row": "29",
+   "level": "info",
+   "msg": "Story written: போலீஸ் ஜீப்பில் இனியா... கதறி அழுத அம்மா! கடைசி நிமிட ட்விஸ்ட்! | நிழல் நிஜமானால"
+  },
   {
    "at": "2026-12-04T16:27:14+00:00",
    "row": "",
@@ -1150,18 +1169,6 @@
    "row": "12",
    "level": "info",
    "msg": "Video scheduled on YouTube (umpFh1o1xKY)"
-  },
-  {
-   "at": "2026-11-26T03:12:16+00:00",
-   "row": "",
-   "level": "info",
-   "msg": "Row 12: 1 extra Shorts scheduled (next afternoons, 1 PM)"
-  },
-  {
-   "at": "2026-11-25T18:13:20+00:00",
-   "row": "",
-   "level": "info",
-   "msg": "Row 8: new thumbnail tried (17 views vs average 234)"
   }
  ],
  "limits": {
