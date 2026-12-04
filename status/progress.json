@@ -586,9 +586,29 @@
     "at": "2026-12-04T09:53:35+00:00"
    },
    "voice": {
-    "state": "waiting",
-    "note": "voice check could not run (gemini-3.5-flash HTTP 429); will retry next run",
-    "at": "2026-12-03T05:31:48+00:00"
+    "state": "done",
+    "note": "Leda voice ready, listening check and click check passed",
+    "at": "2026-12-04T11:40:46+00:00"
+   },
+   "pictures": {
+    "state": "done",
+    "note": "23 pictures, all real and different",
+    "at": "2026-12-04T11:44:57+00:00"
+   },
+   "video": {
+    "state": "done",
+    "note": "9.0 min, quality check passed",
+    "at": "2026-12-04T11:48:29+00:00"
+   },
+   "short": {
+    "state": "done",
+    "note": "Short Og4eZu-CVBk scheduled 30 min after the video",
+    "at": "2026-12-04T12:17:21+00:00"
+   },
+   "upload": {
+    "state": "done",
+    "note": "https://youtu.be/yO5S5hLzEZY scheduled 2026-12-05T11:00",
+    "at": "2026-12-04T12:19:39+00:00"
    }
   },
   "29": {
@@ -663,6 +683,18 @@
   }
  },
  "events": [
+  {
+   "at": "2026-12-04T12:19:39+00:00",
+   "row": "28",
+   "level": "info",
+   "msg": "Video scheduled on YouTube (yO5S5hLzEZY)"
+  },
+  {
+   "at": "2026-12-04T12:18:41+00:00",
+   "row": "",
+   "level": "info",
+   "msg": "Row 28: 1 extra Shorts scheduled (next afternoons, 1 PM)"
+  },
   {
    "at": "2026-12-04T09:53:35+00:00",
    "row": "28",
@@ -1130,33 +1162,21 @@
    "row": "11",
    "level": "info",
    "msg": "Video scheduled on YouTube (H0oFO6ZW3vM)"
-  },
-  {
-   "at": "2026-11-25T09:41:38+00:00",
-   "row": "",
-   "level": "info",
-   "msg": "Row 11: 1 extra Shorts scheduled (next afternoons, 1 PM)"
-  },
-  {
-   "at": "2026-11-25T08:16:23+00:00",
-   "row": "11",
-   "level": "warn",
-   "msg": "Paused: 13 scene(s) need a hand-made picture after 2 tries: 07, 08, 09, 11, 12, 13, 14, 16, 17, 18, 19, 21, 22\n  scene 07: Iniya is wearing a yellow saree ins"
   }
  ],
  "limits": {
   "cloudflare": {
    "blocked_at": "2026-12-02T05:44:53+00:00",
-   "worked_at": "2026-12-02T03:14:52+00:00",
+   "worked_at": "2026-12-04T11:43:39+00:00",
    "note": "Cloudflare daily free allowance used up (HTTP 429: {\"errors\":[{\"message\":\"AiError: AiError: you have used up your daily free allocation of 10,000 neur",
-   "last_reset_seen": "2026-11-29T21:54:49+00:00"
+   "last_reset_seen": "2026-12-04T11:43:39+00:00"
   },
   "pollinations": {
    "blocked_at": "2026-11-29T14:48:08+00:00",
    "note": "Pollinations free allowance used up"
   },
   "leda": {
-   "worked_at": "2026-12-02T05:43:48+00:00"
+   "worked_at": "2026-12-04T11:40:36+00:00"
   },
   "cloudflare_2": {
    "worked_at": "2026-12-02T05:44:57+00:00",
@@ -1360,6 +1380,17 @@
     "பெரியவங்ககிட்ட கேட்பேன்"
    ],
    "at": "2026-12-02T06:46:50+00:00"
+  },
+  "28": {
+   "post": "🏠 நிழல் நிஜமானால் - பகுதி 7\n\nவீட்டை காப்பாத்த நின்ன இனியாவுக்கு காத்திருந்த அந்த பேரதிர்ச்சி என்ன?\nகதீரவனின் துரோகத்தை சட்டப்படி இனியா தடுத்து நிறுத்துவாளா?\nகடைசியில் போலீஸ் யாரை கைது செய்ய போறாங்கன்னு பாருங்க!\n\n▶️ https://youtu.be/yO5S5hLzEZY\n⏰ காலை 11 மணிக்கு – நிலா கதைகள்\n#நிலாகதைகள் #TamilStory",
+   "poll": "🗳️ கதீரவனுக்கு பின்னாடி இருந்து திட்டம் போடும் அந்த மர்ம நபர் யார்?",
+   "options": [
+    "குடும்பத்து நபர்",
+    "ரகசிய தொழிலதிபர்",
+    "காவல் துறை அதிகாரி",
+    "எதிர்பாராத புதிய எதிரி"
+   ],
+   "at": "2026-12-04T12:19:37+00:00"
   }
  }
 }
