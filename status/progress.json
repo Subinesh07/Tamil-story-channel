@@ -691,6 +691,12 @@
  },
  "events": [
   {
+   "at": "2026-12-05T04:35:26+00:00",
+   "row": "35",
+   "level": "warn",
+   "msg": "Row 35 held by quality control: title promises something the story does not show: The script does not feature any shocking action by the daughter at college as promised in the title, and the text abruptly cuts off mid-sentence. | storytelli"
+  },
+  {
    "at": "2026-12-04T22:42:20+00:00",
    "row": "29",
    "level": "warn",
@@ -1163,12 +1169,6 @@
    "row": "20",
    "level": "info",
    "msg": "Story written: மகனும் மருமகளும் போட்ட பிளான்.. காமாட்சி பாட்டியின் மர்மமான முடிவு என்ன? | அம்மா"
-  },
-  {
-   "at": "2026-11-26T05:20:30+00:00",
-   "row": "19",
-   "level": "info",
-   "msg": "Story written: 63 வயசு அம்மாவை ஏமாற்றிய மகன்.. அந்த வீட்டின் ரகசியம் என்ன? கடைசியில்… | அம்மாவி"
   }
  ],
  "limits": {
