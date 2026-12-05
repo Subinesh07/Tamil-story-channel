@@ -683,6 +683,31 @@
     "state": "done",
     "note": "written; style [9, 8, 9], 3 logic problems fixed, foreign letters checked",
     "at": "2026-12-05T05:08:29+00:00"
+   },
+   "voice": {
+    "state": "done",
+    "note": "Leda voice ready, listening check and click check passed",
+    "at": "2026-12-05T15:27:33+00:00"
+   },
+   "pictures": {
+    "state": "done",
+    "note": "26 pictures, all real and different",
+    "at": "2026-12-05T15:29:47+00:00"
+   },
+   "video": {
+    "state": "done",
+    "note": "9.7 min, quality check passed",
+    "at": "2026-12-05T15:34:19+00:00"
+   },
+   "short": {
+    "state": "done",
+    "note": "Short g1im_g7OSgE scheduled 30 min after the video",
+    "at": "2026-12-05T16:14:27+00:00"
+   },
+   "upload": {
+    "state": "done",
+    "note": "https://youtu.be/oB6LFIrjXTE scheduled 2026-12-07T17:00",
+    "at": "2026-12-05T16:15:50+00:00"
    }
   },
   "36": {
@@ -715,6 +740,24 @@
   }
  },
  "events": [
+  {
+   "at": "2026-12-05T16:15:50+00:00",
+   "row": "35",
+   "level": "info",
+   "msg": "Video scheduled on YouTube (oB6LFIrjXTE)"
+  },
+  {
+   "at": "2026-12-05T16:15:34+00:00",
+   "row": "",
+   "level": "info",
+   "msg": "Row 35: 1 extra Shorts scheduled (next afternoons, 1 PM)"
+  },
+  {
+   "at": "2026-12-05T14:41:59+00:00",
+   "row": "35",
+   "level": "warn",
+   "msg": "Row 35 published despite editor notes: storytelling score 4/10: The script repetitively recycles the exact same medical notice reveal and hiding beats three different times, and abruptly cuts off mid-sentence at the end."
+  },
   {
    "at": "2026-12-05T07:10:30+00:00",
    "row": "29",
@@ -1176,30 +1219,12 @@
    "row": "19",
    "level": "warn",
    "msg": "Paused: voice check could not run (gemini-3.5-flash HTTP 503); will retry next run"
-  },
-  {
-   "at": "2026-11-26T10:45:14+00:00",
-   "row": "19",
-   "level": "warn",
-   "msg": "Paused: voice check could not run (gemini-3.5-flash HTTP 503); will retry next run"
-  },
-  {
-   "at": "2026-11-26T10:38:18+00:00",
-   "row": "19",
-   "level": "warn",
-   "msg": "Paused: voice check could not run (gemini-3.5-flash HTTP 503); will retry next run"
-  },
-  {
-   "at": "2026-11-26T10:31:42+00:00",
-   "row": "19",
-   "level": "warn",
-   "msg": "Paused: voice check could not run (gemini-3.5-flash HTTP 503); will retry next run"
   }
  ],
  "limits": {
   "cloudflare": {
    "blocked_at": "2026-12-02T05:44:53+00:00",
-   "worked_at": "2026-12-05T06:26:30+00:00",
+   "worked_at": "2026-12-05T15:28:14+00:00",
    "note": "Cloudflare daily free allowance used up (HTTP 429: {\"errors\":[{\"message\":\"AiError: AiError: you have used up your daily free allocation of 10,000 neur",
    "last_reset_seen": "2026-12-04T11:43:39+00:00"
   },
@@ -1208,7 +1233,7 @@
    "note": "Pollinations free allowance used up"
   },
   "leda": {
-   "worked_at": "2026-12-05T06:25:58+00:00"
+   "worked_at": "2026-12-05T15:27:17+00:00"
   },
   "cloudflare_2": {
    "worked_at": "2026-12-02T05:44:57+00:00",
@@ -1434,6 +1459,17 @@
     "குடும்பத்தின் பாசம்"
    ],
    "at": "2026-12-05T07:10:29+00:00"
+  },
+  "35": {
+   "post": "🏠 மருத்துவக் கல்லூரி மாணவியின் கண்ணீர்!\n\nAppa ஏன் Nandhini-யோட கண்ணைப் பார்க்கவே பயப்படுறாரு?\nMedical college சேர்ந்த அப்புறம் அப்பா செல்வாராஜ் ரொம்ப மாறிட்டாரு.\nமகளோட பெரிய வெற்றியைக் கூட அவர் ஏன் கொண்டாடல?\n\n▶️ https://youtu.be/oB6LFIrjXTE\n⏰ சாயங்காலம் 5 மணிக்கு – நிலா கதைகள்\n#நிலாகதைகள் #TamilStory",
+   "poll": "🗳️ அடுத்த Part-ல அப்பாவோட இந்த நடத்தைக்கு என்ன காரணம் தெரியவரும்?",
+   "options": [
+    "மறைக்கப்பட்ட ஒரு ரகசியம்",
+    "மகள் மேல ஏதோ கோபம்",
+    "அப்பாவுக்கு உடல்நலப் பிரச்சனை",
+    "கடந்த கால குற்ற உணர்ச்சி"
+   ],
+   "at": "2026-12-05T16:15:47+00:00"
   }
  }
 }
