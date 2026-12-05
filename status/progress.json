@@ -616,6 +616,31 @@
     "state": "done",
     "note": "written; style [8, 7, 10], 2 logic problems fixed, foreign letters checked",
     "at": "2026-12-05T05:03:59+00:00"
+   },
+   "voice": {
+    "state": "done",
+    "note": "Leda voice ready, listening check and click check passed",
+    "at": "2026-12-05T06:26:15+00:00"
+   },
+   "pictures": {
+    "state": "done",
+    "note": "25 pictures, all real and different",
+    "at": "2026-12-05T06:28:02+00:00"
+   },
+   "video": {
+    "state": "done",
+    "note": "10.2 min, quality check passed",
+    "at": "2026-12-05T06:32:51+00:00"
+   },
+   "short": {
+    "state": "done",
+    "note": "Short KEhQRK7kOgA scheduled 30 min after the video",
+    "at": "2026-12-05T07:09:29+00:00"
+   },
+   "upload": {
+    "state": "done",
+    "note": "https://youtu.be/rBgTCbwZG0U scheduled 2026-12-06T11:00",
+    "at": "2026-12-05T07:10:30+00:00"
    }
   },
   "30": {
@@ -690,6 +715,18 @@
   }
  },
  "events": [
+  {
+   "at": "2026-12-05T07:10:30+00:00",
+   "row": "29",
+   "level": "info",
+   "msg": "Video scheduled on YouTube (rBgTCbwZG0U)"
+  },
+  {
+   "at": "2026-12-05T07:10:27+00:00",
+   "row": "",
+   "level": "info",
+   "msg": "Row 29: 1 extra Shorts scheduled (next afternoons, 1 PM)"
+  },
   {
    "at": "2026-12-05T05:08:29+00:00",
    "row": "35",
@@ -1157,24 +1194,12 @@
    "row": "19",
    "level": "warn",
    "msg": "Paused: voice check could not run (gemini-3.5-flash HTTP 503); will retry next run"
-  },
-  {
-   "at": "2026-11-26T05:32:29+00:00",
-   "row": "23",
-   "level": "info",
-   "msg": "Story written: அம்மா வீட்டை பறித்த மருமகள்.. கடைசியில் நடந்த அதிசயம் என்ன? - அம்மாவின்… | அம்மா"
-  },
-  {
-   "at": "2026-11-26T05:29:30+00:00",
-   "row": "22",
-   "level": "info",
-   "msg": "Story written: அம்மாவை வீட்டை விட்டு வெளியேற்றிய மகன்: 4வது நாளில் வக்கீல் செய்த… | அம்மாவின் வ"
   }
  ],
  "limits": {
   "cloudflare": {
    "blocked_at": "2026-12-02T05:44:53+00:00",
-   "worked_at": "2026-12-04T11:43:39+00:00",
+   "worked_at": "2026-12-05T06:26:30+00:00",
    "note": "Cloudflare daily free allowance used up (HTTP 429: {\"errors\":[{\"message\":\"AiError: AiError: you have used up your daily free allocation of 10,000 neur",
    "last_reset_seen": "2026-12-04T11:43:39+00:00"
   },
@@ -1183,7 +1208,7 @@
    "note": "Pollinations free allowance used up"
   },
   "leda": {
-   "worked_at": "2026-12-04T11:40:36+00:00"
+   "worked_at": "2026-12-05T06:25:58+00:00"
   },
   "cloudflare_2": {
    "worked_at": "2026-12-02T05:44:57+00:00",
@@ -1398,6 +1423,17 @@
     "எதிர்பாராத புதிய எதிரி"
    ],
    "at": "2026-12-04T12:19:37+00:00"
+  },
+  "29": {
+   "post": "🏠 நிழல் நிஜமானால் - பகுதி 8\n\nஇனியாவின் ஜெயில் வாழ்க்கை முடிவுக்கு வருமா?\nகதிரவனின் சதி முறியடிக்கப்படுமா? உண்மை வென்று குடும்பம் ஒன்று சேருமா?\n\n▶️ https://youtu.be/rBgTCbwZG0U\n⏰ காலை 11 மணிக்கு – நிலா கதைகள்\n#நிலாகதைகள் #TamilStory",
+   "poll": "🗳️ இந்த எபிசோட்ல உங்களை ரொம்பவும் ஈர்த்த விஷயம் எது?",
+   "options": [
+    "கதையின் கிளைமாக்ஸ் ட்விஸ்ட்",
+    "இனியாவின் மனஉறுதி",
+    "கதிரவனின் பாத்திரம்",
+    "குடும்பத்தின் பாசம்"
+   ],
+   "at": "2026-12-05T07:10:29+00:00"
   }
  }
 }
