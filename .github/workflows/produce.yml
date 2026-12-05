@@ -47,7 +47,7 @@ concurrency:
 jobs:
   produce:
     runs-on: ubuntu-latest
-    timeout-minutes: 240
+    timeout-minutes: 355   # full stories: ~25-30 min videos
     steps:
       - uses: actions/checkout@v5
 

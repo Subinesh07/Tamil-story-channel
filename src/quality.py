@@ -28,7 +28,16 @@ def quality_gate(video, ass_path, timings, sentences, images, frame_png,
     if missing:
         failures.append(f"missing images: {missing}")
 
-    errs = run(["ffmpeg", "-v", "error", "-i", str(video), "-f", "null", "-"], check=False).stderr.strip()
+    # full decode of a 25-30 min video took ~1 h on the runner (5 Dec timeout); long videos get a packet-level
+    # read of the whole file plus a full decode of the first and last 2 minutes
+    if v > 15 * 60:
+        errs = run(["ffmpeg", "-v", "error", "-i", str(video), "-map", "0", "-c", "copy", "-f", "null", "-"],
+                   check=False).stderr.strip()
+        for ss in (0, max(v - 120, 0)):
+            errs += run(["ffmpeg", "-v", "error", "-ss", f"{ss:.1f}", "-t", "120", "-i", str(video), "-f", "null",
+                         "-"], check=False).stderr.strip()
+    else:
+        errs = run(["ffmpeg", "-v", "error", "-i", str(video), "-f", "null", "-"], check=False).stderr.strip()
     if errs:
         failures.append("ffmpeg decode errors: " + errs[:300])
 
