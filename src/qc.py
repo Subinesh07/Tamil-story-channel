@@ -167,6 +167,19 @@ def gate(row):
     if not res["block"]:
         log.info("QC second check passed: row %s (score %s)", row["id"], res.get("score"))
         return True
+    hard = [b for b in res["block"] if b.startswith(("template lines", "shares "))]
+    if not hard and "qc_rewritten" in row.get("fail_reason", ""):
+        # Already rewritten once; only the editor model's opinions remain. Holding it would leave the day
+        # empty with nothing left to fix it (5 Dec: rows 29/35 stalled on complaints not found in the text).
+        log.warning("QC: row %s already rewritten - editor-only objections, publishing anyway: %s",
+                    row["id"], res["block"])
+        try:
+            import status as ST
+            ST.event(f"Row {row['id']} published despite editor notes: {' | '.join(res['block'])[:300]}",
+                     row["id"], "warn")
+        except Exception:
+            pass
+        return True
     from stories import update_row
     update_row(row["id"], status="needs_fix", fail_reason="QC: " + " | ".join(res["block"])[:400])
     try:

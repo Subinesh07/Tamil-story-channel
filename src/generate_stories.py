@@ -212,9 +212,10 @@ def write_part(plan, part, previous_text="", final_note=None, parts=PARTS, part_
     context = (lesson + keep + "OPENING (first 30 seconds decide everything): sentence 1 names the hero and her pain in "
                "plain words a grandmother instantly understands (e.g. '63 வயசு காமாட்சி அம்மாவை, சொந்த மகனே வீட்டை "
                "விட்டு வெளியே அனுப்ப நினைச்சான்.'). Then 2-3 gripping lines from the most dramatic moment of THIS "
-               "episode. Then ONE promise line that keeps them till the end, e.g. 'ஆனா கடைசில நடந்த திருப்பத்தை "
-               "யாருமே எதிர்பார்க்கல… கடைசி வரை பாருங்க.' NEVER say 'கொஞ்சம் பின்னாடி போவோம்' or 'இதெல்லாம் எப்படி "
-               "ஆரம்பிச்சது'. After the promise, continue forward with tension; give backstory only in one or two "
+               "episode. Then ONE promise line, written fresh for THIS story and naming its own object or secret "
+               "(e.g. 'ஒரு சின்ன கடிதம்… இருபது வருஷ ரகசியத்தையும் ஒரே நாள்ல உடைச்சுப் போட்டுச்சு.'). NEVER use "
+               "stock lines: 'யாருமே எதிர்பார்க்கல', 'கடைசி வரை பாருங்க', 'கொஞ்சம் பின்னாடி போவோம்', 'இதெல்லாம் "
+               "எப்படி ஆரம்பிச்சது'. After the promise, continue forward with tension; give backstory only in one or two "
                "sentences when it is needed."
                if part == 0 else
                keep + "The story so far ends like this; continue seamlessly from it:\n" + previous_text[-1200:])
