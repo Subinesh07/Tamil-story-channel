@@ -256,6 +256,8 @@ def views_per_day_by_series(rows):
 
 
 def genre_for(day, rows, data):
+    # 6 Dec 2026 (owner): from Monday only complete full-length stories - no more part-by-part serials.
+    return "family emotional", "full stories only (owner, 6 Dec)"
     wd = day.weekday()
     g_old = OLD_WEEKLY[wd]
     sid = LEGACY_SERIES.get(g_old)
