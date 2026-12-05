@@ -17,7 +17,7 @@ import requests
 
 log = logging.getLogger(__name__)
 
-CHECK_VERSION = "v6"   # bump when the rules change: saved pictures checked under older rules are checked again
+CHECK_VERSION = "v7"   # bump when the rules change: saved pictures checked under older rules are checked again
 
 RULES = """Reject a picture (ok=false) if ANY of these is true:
 - STYLE: it must look like a photorealistic cinematic film still. Reject cartoons, paintings, drawings,
@@ -58,8 +58,13 @@ While the picture is on screen, the narrator says (Tamil):
 
 """ + RULES + """
 
+Before judging, look at EVERY person in each picture one by one and decide, for each: is this a man or boy
+(beard, moustache, male face or build, short male hair) and what is he wearing? A saree/sari drape over the
+shoulder, a blouse with a pleated wrap, a half-saree or a dupatta on a male person = men_in_womens_clothes true.
+
 Judge EVERY picture separately. Answer only JSON:
-{{"results": [{{"ok": true or false, "problem": "short reason or empty"}}, ...one per picture in order]}}"""
+{{"results": [{{"men_in_womens_clothes": true or false, "ok": true or false, "problem": "short reason or empty"}},
+...one per picture in order]}}"""
 
 
 class CheckUnavailable(Exception):
@@ -163,7 +168,10 @@ def _parse(verdict, n):
     out = []
     for k in range(n):
         x = res[k] if k < len(res) and isinstance(res[k], dict) else {}
-        out.append((bool(x.get("ok", False)), x.get("problem", "") if x else "not judged"))
+        ok, why = bool(x.get("ok", False)), (x.get("problem", "") if x else "not judged")
+        if x.get("men_in_womens_clothes") is not False:   # missing or true -> reject (6 Dec: men in sarees again)
+            ok, why = False, why or "a man in women's clothing (or not confirmed otherwise)"
+        out.append((ok, why))
     return out
 
 
