@@ -758,6 +758,12 @@
  },
  "events": [
   {
+   "at": "2026-12-05T23:23:30+00:00",
+   "row": "40",
+   "level": "warn",
+   "msg": "Row 40 held by quality control: shares 33% of its phrases with story 35 | plot repeats 'Stitches of the Heart' | storytelling score 4/10: The script cuts off abruptly mid-sentence at line 116, while excessively looping the same repetitive c"
+  },
+  {
    "at": "2026-12-05T23:11:09+00:00",
    "row": "40",
    "level": "error",
@@ -1230,12 +1236,6 @@
    "row": "",
    "level": "info",
    "msg": "Row 19: 1 extra Shorts scheduled (next afternoons, 1 PM)"
-  },
-  {
-   "at": "2026-11-26T11:28:44+00:00",
-   "row": "19",
-   "level": "warn",
-   "msg": "Paused: voice check could not run (gemini-3.5-flash HTTP 503); will retry next run"
   }
  ],
  "limits": {
