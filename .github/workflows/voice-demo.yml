@@ -24,6 +24,7 @@ jobs:
           LLM_API_KEY: ${{ secrets.LLM_API_KEY }}
           VOICE_API_KEY: ${{ secrets.VOICE_API_KEY }}
           VOICE_API_KEY_2: ${{ secrets.VOICE_API_KEY_2 }}
+          VOICE_API_KEY_3: ${{ secrets.VOICE_API_KEY_3 }}
         run: python src/voice_demo.py
       - name: Save demos to the repo
         run: |

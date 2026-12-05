@@ -164,9 +164,9 @@ def verify_passage(wav, text, key):
 
 
 def _keys():
-    """Leda keys in order: VOICE_API_KEY_1..3 (extra accounts), then LLM_API_KEY.
+    """Leda keys in order: VOICE_API_KEY_3 first (owner's billed key, 6 Dec 2026), then VOICE_API_KEY_1..2, then LLM_API_KEY.
     The same Leda voice is used on every key, so switching keys never changes how it sounds."""
-    names = ["VOICE_API_KEY", "VOICE_API_KEY_2", "VOICE_API_KEY_3", "LLM_API_KEY"]
+    names = ["VOICE_API_KEY_3", "VOICE_API_KEY", "VOICE_API_KEY_2", "LLM_API_KEY"]
     keys = []
     for n in names:
         k = os.environ.get(n, "").strip()

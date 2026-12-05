@@ -93,6 +93,7 @@ jobs:
           LLM_API_KEY: ${{ secrets.LLM_API_KEY }}
           VOICE_API_KEY: ${{ secrets.VOICE_API_KEY }}
           VOICE_API_KEY_2: ${{ secrets.VOICE_API_KEY_2 }}
+          VOICE_API_KEY_3: ${{ secrets.VOICE_API_KEY_3 }}
           CHECK_API_KEY: ${{ secrets.CHECK_API_KEY }}
           CHECK_API_KEY_2: ${{ secrets.CHECK_API_KEY_2 }}
           OPENROUTER_API_KEY: ${{ secrets.OPENROUTER_API_KEY }}

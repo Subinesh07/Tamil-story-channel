@@ -26,7 +26,7 @@ def main():
                               f"{'found' if any('tts' in n for n in names) else 'NOT found'}" if r.ok
                               else f"HTTP {r.status_code}")
     # Extra Leda voice key(s)
-    for name in ("VOICE_API_KEY", "VOICE_API_KEY_2"):
+    for name in ("VOICE_API_KEY_3", "VOICE_API_KEY", "VOICE_API_KEY_2"):
         v = os.environ.get(name, "").strip()
         if not v:
             if name == "VOICE_API_KEY":
