@@ -758,6 +758,12 @@
  },
  "events": [
   {
+   "at": "2026-12-05T23:11:09+00:00",
+   "row": "40",
+   "level": "error",
+   "msg": "FAILED: Gemini TTS kept failing"
+  },
+  {
    "at": "2026-12-05T16:15:50+00:00",
    "row": "35",
    "level": "info",
@@ -1227,12 +1233,6 @@
   },
   {
    "at": "2026-11-26T11:28:44+00:00",
-   "row": "19",
-   "level": "warn",
-   "msg": "Paused: voice check could not run (gemini-3.5-flash HTTP 503); will retry next run"
-  },
-  {
-   "at": "2026-11-26T11:23:23+00:00",
    "row": "19",
    "level": "warn",
    "msg": "Paused: voice check could not run (gemini-3.5-flash HTTP 503); will retry next run"

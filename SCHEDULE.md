@@ -32,9 +32,9 @@ One story a day (time varies by weekday) + Doomsday Sat/Sun 11 AM, IST. Updated 
 | 2026-12-05 | 28 | Nizhal Nijamanal - Part 7: The Arrest Standoff | If The Shadow Becomes Real Part 7 | done | [yO5S5hLzEZY](https://youtu.be/yO5S5hLzEZY) |
 | 2026-12-06 | 29 | Shadow Becomes Real - Part 8: The Final Restoration | If The Shadow Becomes Real Part 8 | done | [rBgTCbwZG0U](https://youtu.be/rBgTCbwZG0U) |
 | 2026-12-07 | 30 | The Silent Roots: The Sealed Trunk | The Root's Silent Tear Part 1 | parked |  |
-| 2026-12-07 | 35 | Why does Appa avoid my eyes? | Stitches of the Heart Part 1 | parked | [oB6LFIrjXTE](https://youtu.be/oB6LFIrjXTE) |
+| 2026-12-07 | 35 | Why does Appa avoid my eyes? | Stitches of the Heart Part 1 | done | [oB6LFIrjXTE](https://youtu.be/oB6LFIrjXTE) |
 | 2026-12-08 | 36 | Stitches of the Heart Part 2 | Stitches of the Heart Part 2 | parked |  |
-| 2026-12-08 | 40 | Why does Appa avoid my eyes? | Stitches of the Heart – Full Story | processing |  |
+| 2026-12-08 | 40 | Why does Appa avoid my eyes? | Stitches of the Heart – Full Story | failed |  |
 | 2026-12-08 | 31 | The Secret Inside the Iron Trunk | The Root's Silent Tear Part 2 | parked |  |
 | 2026-12-09 | 37 | The Midnight Call of Room 13 | pending |  |
 | 2026-12-09 | 32 | The Root's Silent Tear - Part 3: The Unspoken Debt | The Root's Silent Tear Part 3 | parked |  |
