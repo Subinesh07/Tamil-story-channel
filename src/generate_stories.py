@@ -568,9 +568,9 @@ def write_story(rows, doomsday=False, redo=None, force=None):
         genre, why = S.genre_for(day, rows, data)
         lo, hi, n_parts, part_words, mins, approx = MIN_WORDS, MAX_WORDS, 2, "620-700", "10-12", "1,300"
     SCENE_RANGE[:] = [MIN_SCENES, MAX_SCENES]
-    if genre == "family emotional":   # full-story day: one complete 30-35 min story
+    if genre == "family emotional":   # full-story day: one complete ~25 min story
         from config import FULL_MAX_WORDS, FULL_MIN_WORDS, FULL_SCENES
-        lo, hi, n_parts, part_words, mins, approx = FULL_MIN_WORDS, FULL_MAX_WORDS, 6, "600-680", "30-35", "3,700"
+        lo, hi, n_parts, part_words, mins, approx = FULL_MIN_WORDS, FULL_MAX_WORDS, 6, "480-550", "24-27", "3,050"
         SCENE_RANGE[:] = list(FULL_SCENES)
     if genre == "horror" and not doomsday:   # longer horror episodes (experiment from 26 Nov)
         from config import HORROR_MAX_WORDS, HORROR_MIN_WORDS

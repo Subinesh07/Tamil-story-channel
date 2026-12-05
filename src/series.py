@@ -67,7 +67,7 @@ GENRES["doomsday"] = {
 # (our best video so far is a family-emotional story). Same playlist every week.
 GENRES["family emotional"] = {
     "ta": "முழு கதை", "parts": 1000,
-    "brief": "ONE complete, standalone Tamil family story of 30-35 minutes with a full beginning, middle and "
+    "brief": "ONE complete, standalone Tamil family story of about 25 minutes with a full beginning, middle and "
              "end. Follow the owner's direction: mostly light, funny, warm or motivational stories (family "
              "comedy, struggle to success, children's world, village fun, romantic comedy) - not straight "
              "family fights or property drama. Rich everyday Tamil life, lovable characters, real humour, "
