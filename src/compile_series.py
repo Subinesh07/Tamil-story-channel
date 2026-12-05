@@ -494,7 +494,7 @@ def main():
                 continue
             parts = sorted([r for r in rows.get(s["id"], []) if r.get("video_id")], key=lambda r: int(r["part"] or 0))
             last = datetime.fromisoformat(parts[-1]["publish_at"]).astimezone(IST)
-            when = max((last + timedelta(days=1)).replace(hour=15, minute=0, second=0, microsecond=0),
+            when = max((last + timedelta(days=1)).replace(hour=12, minute=0, second=0, microsecond=0),
                        datetime.now(IST))
             full_shorts(s, parts, s["compilation_id"], when)
             S.save(data)
@@ -515,7 +515,7 @@ def main():
                 raise
             continue
         last = datetime.fromisoformat(parts[-1]["publish_at"]).astimezone(IST)
-        when = (last + timedelta(days=1)).replace(hour=15, minute=0, second=0, microsecond=0)
+        when = (last + timedelta(days=1)).replace(hour=12, minute=0, second=0, microsecond=0)
         when = max(when, datetime.now(IST) + timedelta(hours=1))
         name, n = s["title_ta"], len(parts)
         hook = parts[0]["title_ta"].split(" | ")[0].split(" – ")[0].strip(" .…")

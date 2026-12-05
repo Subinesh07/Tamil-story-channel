@@ -112,7 +112,9 @@ EN_TAGS = {"horror": "Tamil Horror Story", "doomsday": "Tamil Story", "family se
 # 26 Nov 2026: India-wide data says publish 4-5 PM on weekdays (indexed before the 7-10 PM peak) and
 # 10-11 AM at weekends (viewing runs all day). Our viewers are mostly 55+ women: they watch YouTube in the
 # afternoon and TV serials from ~6:30 PM, so 5 PM catches them first. Studio has no hourly data for us yet.
-PUBLISH_HOURS = {0: 17, 1: 17, 2: 17, 3: 17, 4: 17, 5: 11, 6: 11}
+# 6 Dec 2026: OUR Studio data (28 days): viewers peak 6-8 PM Mon-Sat (Saturday evening strongest) and
+# 12-2 PM on Sunday. Publish ~2 h before each peak: 4 PM Mon-Sat, 11 AM Sunday. Shorts stay at 7:30 PM.
+PUBLISH_HOURS = {0: 16, 1: 16, 2: 16, 3: 16, 4: 16, 5: 16, 6: 11}
 SECOND_SLOT_HOURS = {0: 19, 1: 19, 2: 19, 3: 19, 4: 19, 5: 18, 6: 18}   # after the 2nd Cloudflare account refills   # when a day has two long videos
 MAX_AV_DRIFT = 1.0
 
