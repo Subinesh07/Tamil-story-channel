@@ -614,8 +614,8 @@
   "29": {
    "script": {
     "state": "done",
-    "note": "written; style [9, 9, 10], 2 logic problems fixed, foreign letters checked",
-    "at": "2026-12-04T20:01:48+00:00"
+    "note": "written; style [8, 7, 10], 2 logic problems fixed, foreign letters checked",
+    "at": "2026-12-05T05:03:59+00:00"
    }
   },
   "30": {
@@ -656,8 +656,8 @@
   "35": {
    "script": {
     "state": "done",
-    "note": "written; style [9, 9, 10], 3 logic problems fixed, foreign letters checked",
-    "at": "2026-12-02T12:01:25+00:00"
+    "note": "written; style [9, 8, 9], 3 logic problems fixed, foreign letters checked",
+    "at": "2026-12-05T05:08:29+00:00"
    }
   },
   "36": {
@@ -690,6 +690,18 @@
   }
  },
  "events": [
+  {
+   "at": "2026-12-05T05:08:29+00:00",
+   "row": "35",
+   "level": "info",
+   "msg": "Story written: அப்பா ஏன் என் கண்ணைப் பார்க்கல? | மருத்துவக் கல்லூரி மாணவியின் கண்ணீர்! | இதயத்த"
+  },
+  {
+   "at": "2026-12-05T05:03:59+00:00",
+   "row": "29",
+   "level": "info",
+   "msg": "Story written: ஜெயிலுக்கு போன மகள்… 1 கடிதம் மாற்றிய தலைவிதி! கடைசியில் அதிர்ச்சி! | நிழல் நிஜம"
+  },
   {
    "at": "2026-12-05T04:35:26+00:00",
    "row": "35",
@@ -1157,18 +1169,6 @@
    "row": "22",
    "level": "info",
    "msg": "Story written: அம்மாவை வீட்டை விட்டு வெளியேற்றிய மகன்: 4வது நாளில் வக்கீல் செய்த… | அம்மாவின் வ"
-  },
-  {
-   "at": "2026-11-26T05:28:21+00:00",
-   "row": "21",
-   "level": "info",
-   "msg": "Story written: அம்மாவின் சொத்தை விற்க திட்டம் போட்ட மருமகள்! அதிர்ச்சி கொடுத்த… | அம்மாவின் வீட"
-  },
-  {
-   "at": "2026-11-26T05:21:19+00:00",
-   "row": "20",
-   "level": "info",
-   "msg": "Story written: மகனும் மருமகளும் போட்ட பிளான்.. காமாட்சி பாட்டியின் மர்மமான முடிவு என்ன? | அம்மா"
   }
  ],
  "limits": {
