@@ -118,7 +118,9 @@ def suggestions(ours, others):
     tips.append(f"Competitors post about **{freq:.1f} videos/week**; we post 7.")
     best = sorted((v for o in others for v in o["videos"]), key=lambda v: -v["per_day"])[:10]
     words = Counter(w for v in best for w in re.findall(r"[஀-௿]{3,}|[A-Za-z]{4,}", v["title"].lower()))
-    common = [w for w, _ in words.most_common(12) if w not in {"story", "tamil", "stories"}][:8]
+    stop = {"story", "tamil", "stories", "family", "drama", "movie", "ஒரு", "பிறகு", "கண்டு", "என்று", "அந்த", "இந்த",
+            "தமிழ்", "கதை", "கதைகள்", "நடந்த", "என்ன", "செய்த", "வந்த", "போது", "அவள்", "அவன்", "அதிர்ச்சி"}
+    common = [w for w, _ in words.most_common(30) if w not in stop and len(w) >= 4][:8]
     if common:
         tips.append("Words that keep appearing in their best-performing titles: " + ", ".join(common)
                     + ". Use the themes as inspiration only. Never copy titles or stories.")
