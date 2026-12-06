@@ -742,12 +742,12 @@
    "voice": {
     "state": "done",
     "note": "Leda voice ready, listening check and click check passed",
-    "at": "2026-12-06T04:57:30+00:00"
+    "at": "2026-12-06T04:54:26+00:00"
    },
    "pictures": {
     "state": "waiting",
     "note": "all free picture allowances are used up for today",
-    "at": "2026-12-06T04:58:41+00:00"
+    "at": "2026-12-06T04:54:41+00:00"
    },
    "video": {
     "state": "done",
@@ -775,14 +775,86 @@
     "note": "written; style [9, 8, 10], 3 logic problems fixed, foreign letters checked",
     "at": "2026-12-06T02:11:23+00:00"
    }
+  },
+  "45": {
+   "script": {
+    "state": "done",
+    "note": "written; style [9, 9, 8], 6 logic problems fixed, foreign letters checked",
+    "at": "2026-12-06T03:30:14+00:00"
+   }
+  },
+  "46": {
+   "script": {
+    "state": "done",
+    "note": "written; style [7, 8, 9], 1 logic problems fixed, foreign letters checked",
+    "at": "2026-12-06T03:34:00+00:00"
+   }
+  },
+  "48": {
+   "script": {
+    "state": "done",
+    "note": "written; style [9, 9, 10], 6 logic problems fixed, foreign letters checked",
+    "at": "2026-12-06T04:41:19+00:00"
+   }
+  },
+  "49": {
+   "script": {
+    "state": "done",
+    "note": "written; style [9, 8, 9], 3 logic problems fixed, foreign letters checked",
+    "at": "2026-12-06T04:42:47+00:00"
+   }
+  },
+  "50": {
+   "script": {
+    "state": "done",
+    "note": "written; style [7, 9, 8], 6 logic problems fixed, foreign letters checked",
+    "at": "2026-12-06T04:45:34+00:00"
+   }
+  },
+  "51": {
+   "script": {
+    "state": "done",
+    "note": "written; style [9, 9, 10], 4 logic problems fixed, foreign letters checked",
+    "at": "2026-12-06T04:46:52+00:00"
+   }
   }
  },
  "events": [
   {
-   "at": "2026-12-06T04:58:41+00:00",
-   "row": "40",
-   "level": "warn",
-   "msg": "Paused: all free picture allowances are used up for today"
+   "at": "2026-12-06T04:46:52+00:00",
+   "row": "51",
+   "level": "info",
+   "msg": "Story written: அம்மாவுக்கு அவமானம்.. வீட்டை விட்டு வெளியேறிய 60 வயது பாட்டி.. கடைசியில் நடந்தது"
+  },
+  {
+   "at": "2026-12-06T04:45:34+00:00",
+   "row": "50",
+   "level": "info",
+   "msg": "Story written: திருமணத்தில் அவமானப்படுத்தப்பட்ட தந்தை.. யார் இவர்? கோடீஸ்வர ரகசியம்!"
+  },
+  {
+   "at": "2026-12-06T04:42:47+00:00",
+   "row": "49",
+   "level": "info",
+   "msg": "Story written: 25 வருஷம் கஷ்டம்… மகன் அவமானப்படுத்திய அம்மாவின் உண்மையான அடையாளம் என்ன?"
+  },
+  {
+   "at": "2026-12-06T04:41:19+00:00",
+   "row": "48",
+   "level": "info",
+   "msg": "Story written: மகனின் வீட்டில் வேலைக்காரி ஆன அம்மா! ஒரு பழைய பெட்டி மாற்றிய வாழ்க்கை… என்ன நடந்"
+  },
+  {
+   "at": "2026-12-06T03:34:00+00:00",
+   "row": "46",
+   "level": "info",
+   "msg": "Story written: அப்பாவின் ரகசிய கவிதை! 30 வருஷ தியாகம்..? | அப்பாவின் பழைய டயரி - பகுதி 3"
+  },
+  {
+   "at": "2026-12-06T03:30:14+00:00",
+   "row": "45",
+   "level": "info",
+   "msg": "Story written: அப்பாவின் ரகசியக் கடிதம்... 30 வருஷ ரகசியம் என்ன? | பாகம் 2 | அப்பாவின் பழைய டயர"
   },
   {
    "at": "2026-12-06T02:11:23+00:00",
@@ -1227,55 +1299,25 @@
    "row": "21",
    "level": "warn",
    "msg": "Paused: all free picture allowances are used up for today"
-  },
-  {
-   "at": "2026-11-27T03:47:28+00:00",
-   "row": "20",
-   "level": "info",
-   "msg": "Video scheduled on YouTube (AsDKQ3rf0RQ)"
-  },
-  {
-   "at": "2026-11-27T03:47:17+00:00",
-   "row": "",
-   "level": "info",
-   "msg": "Row 20: 1 extra Shorts scheduled (next afternoons, 1 PM)"
-  },
-  {
-   "at": "2026-11-26T22:58:29+00:00",
-   "row": "20",
-   "level": "warn",
-   "msg": "Paused: all free picture allowances are used up for today"
-  },
-  {
-   "at": "2026-11-26T17:55:27+00:00",
-   "row": "",
-   "level": "info",
-   "msg": "Row 9: new thumbnail tried (26 views vs average 206)"
-  },
-  {
-   "at": "2026-11-26T16:07:26+00:00",
-   "row": "25",
-   "level": "info",
-   "msg": "Story written: போன பகுதியில என்ன ஆச்சு? இன்யாவை மிரட்டிய கதிர்வேல்… அடுத்த அதிர்ச்சி… | நிழல் ந"
   }
  ],
  "limits": {
   "cloudflare": {
-   "blocked_at": "2026-12-06T04:58:40+00:00",
+   "blocked_at": "2026-12-06T04:54:40+00:00",
    "worked_at": "2026-12-05T15:28:14+00:00",
    "note": "Cloudflare daily free allowance used up (HTTP 429: {\"errors\":[{\"message\":\"AiError: AiError: you have used up your daily free allocation of 10,000 neur",
    "last_reset_seen": "2026-12-04T11:43:39+00:00"
   },
   "pollinations": {
-   "blocked_at": "2026-12-06T04:58:41+00:00",
+   "blocked_at": "2026-12-06T04:54:41+00:00",
    "note": "Pollinations free allowance used up"
   },
   "leda": {
-   "worked_at": "2026-12-05T20:53:44+00:00"
+   "worked_at": "2026-12-06T04:53:41+00:00"
   },
   "cloudflare_2": {
    "worked_at": "2026-12-05T20:56:48+00:00",
-   "blocked_at": "2026-12-06T04:58:40+00:00",
+   "blocked_at": "2026-12-06T04:54:41+00:00",
    "note": "Cloudflare daily free allowance used up (HTTP 429: {\"errors\":[{\"message\":\"AiError: AiError: you have used up your daily free allocation of 10,000 neur",
    "last_reset_seen": "2026-12-02T05:44:57+00:00"
   }
