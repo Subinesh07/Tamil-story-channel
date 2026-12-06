@@ -828,6 +828,12 @@
  },
  "events": [
   {
+   "at": "2026-12-06T12:35:37+00:00",
+   "row": "40",
+   "level": "warn",
+   "msg": "Row 40 held by quality control: shares 33% of its phrases with story 35 | title promises something the story does not show: The script abruptly cuts off mid-sentence at line 116, failing to deliver the promised full story ('முழு கதை'). | pl"
+  },
+  {
    "at": "2026-12-06T12:14:39+00:00",
    "row": "52",
    "level": "info",
@@ -1300,12 +1306,6 @@
    "row": "",
    "level": "info",
    "msg": "Row 13: 1 extra Shorts scheduled (next afternoons, 1 PM)"
-  },
-  {
-   "at": "2026-11-27T14:48:16+00:00",
-   "row": "20",
-   "level": "info",
-   "msg": "Video scheduled on YouTube (VbIdo7nTar0)"
   }
  ],
  "limits": {
