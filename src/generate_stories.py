@@ -696,6 +696,15 @@ def write_story(rows, doomsday=False, redo=None, force=None):
     ST.event(f"Story written: {row['title_ta'][:80]}", row["id"])
     if redo:
         return row, None, names
+    if ser.get("last_style"):   # remember which story type / narration this row used (story_learning.py)
+        try:
+            from config import ROOT
+            f = ROOT / "status" / "story_types.json"
+            m = json.loads(f.read_text(encoding="utf-8")) if f.exists() else {}
+            m[row["id"]] = ser.pop("last_style")
+            f.write_text(json.dumps(m, indent=1) + "\n", encoding="utf-8")
+        except Exception as e:
+            log.warning("story type not recorded: %s", e)
     ser["so_far"].append(plan.get("episode_summary_en") or plan.get("premise_en", ""))
     ser["parts_done"] = part
     if final:

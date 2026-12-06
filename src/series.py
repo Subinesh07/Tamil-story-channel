@@ -98,7 +98,39 @@ ELDER_STORY_TYPES = [
     "an elderly husband and wife's 40-year love, tested when the children want to split them between two houses",
     "a brother who gave up his studies for his siblings is forgotten once they settle; a family occasion brings "
     "the sacrifice to light",
+    "a widow or elderly couple living alone trusts a sweet-talking tenant, caller or 'helper'; small odd signs, "
+    "then the truth - a story that ends in safety and a lesson every lonely elder should hear (awareness story)",
+    "parents left at an old-age home 'for just two months'; what they quietly arranged beforehand changes "
+    "everything for the children",
 ]
+# 6 Dec 2026 research: ~1/3 of the top-30 videos of the biggest channel are told in FIRST PERSON (the wronged woman
+# tells her own story: "நான் பிரியா…"), incl. the 2.8M-view hit. Our narrator voice (Leda) is a woman's.
+NARRATIONS = {
+    "first": "NARRATION: FIRST PERSON. The wronged woman (mother, widow, daughter-in-law or daughter) tells her own "
+             "story in past tense (like 'நான் <her name>, எனக்கு <age> வயசு…', 'அன்னைக்கு நான்…'), with a fresh name every time; others appear through her eyes and in dialogue. "
+             "Her name and age come in the first two lines.",
+    "friend": "NARRATION: an elder friend tells the story to the viewer in third person, now and then speaking to "
+              "them directly ('நண்பர்களே…').",
+}
+
+
+def story_style(s, data_dir=None):
+    """Which story type and narration the next standalone story uses. Rotates through every type first; once
+    status/story_learning.json has results, 2 of 3 stories use the best-retaining types (the third keeps exploring)."""
+    n = s.get("parts_done", 0)
+    idx, narration = n % len(ELDER_STORY_TYPES), ("first" if n % 3 == 0 else "friend")
+    try:
+        from config import ROOT
+        learn = json.loads((ROOT / "status" / "story_learning.json").read_text(encoding="utf-8"))
+        best = [t for t in learn.get("best_types", []) if 0 <= t < len(ELDER_STORY_TYPES)]
+        if best and n % 3 != 2:
+            idx = best[(n // 3) % len(best)]
+        if learn.get("best_narration") in NARRATIONS and n % 3 != 2:
+            narration = learn["best_narration"]
+    except Exception:
+        pass
+    return idx, narration
+
 GOLDEN_BIBLE = {
     "id": "golden-1", "genre": "family emotional", "status": "active", "parts_total": 1000, "parts_done": 0,
     "so_far": [], "title_ta": "தமிழ் குடும்ப கதைகள்", "title_en": "Tamil Family Stories",
@@ -452,9 +484,11 @@ def episode_brief(s):
     """Prompt text that makes the next part continue the series."""
     if s["genre"] == "family emotional":
         done = "; ".join(t[:120] for t in s["so_far"][-12:]) or "none yet"
-        spark = ELDER_STORY_TYPES[s.get("parts_done", 0) % len(ELDER_STORY_TYPES)]
+        idx, narration = story_style(s)
+        s["last_style"] = {"type": idx, "narration": narration}
         return (f"STANDALONE STORY (not a serial): {GENRES['family emotional']['brief']}.\n"
-                f"Story type for this one (a spark only; invent your own characters, setting and twist): {spark}.\n"
+                f"Story type for this one (a spark only; invent your own characters, setting and twist): "
+                f"{ELDER_STORY_TYPES[idx]}.\n{NARRATIONS[narration]}\n"
                 f"A NEW family, new names and a clearly different situation from these earlier stories: {done}.\n"
                 "No recap, no 'part', no cliffhanger: the story is complete and resolved in this one video.")
     n, total = s["parts_done"] + 1, s["parts_total"]

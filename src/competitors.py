@@ -17,7 +17,7 @@ from zoneinfo import ZoneInfo
 from config import ROOT, TIMEZONE
 
 log = logging.getLogger("competitors")
-SEARCHES = ["tamil horror stories", "tamil pei kathai", "tamil family drama story", "tamil emotional story", "tamil audio story narration", "தமிழ் திகில் கதைகள்"]
+SEARCHES = ["tamil family story", "tamil family drama story", "tamil emotional story", "tamil audio story kathaigal", "தமிழ் குடும்ப கதைகள்", "மாமியார் மருமகள் கதை"]  # family-only since 26 Nov
 LIST_FILE = ROOT / "competitors.txt"
 REPORT_DIR = ROOT / "reports"
 IST = ZoneInfo(TIMEZONE)
