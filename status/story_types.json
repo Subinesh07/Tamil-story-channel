@@ -2,5 +2,13 @@
  "48": {
   "type": 5,
   "narration": "friend"
+ },
+ "49": {
+  "type": 0,
+  "narration": "first"
+ },
+ "50": {
+  "type": 0,
+  "narration": "first"
  }
 }

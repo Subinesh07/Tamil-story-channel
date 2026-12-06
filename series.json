@@ -813,6 +813,36 @@
       "antagonist": "no villain",
       "resolution": "reconciliation",
       "tone": "heartwarming"
+    },
+    {
+      "id": "golden-1",
+      "genre": "family emotional",
+      "status": "done",
+      "parts_total": 1000,
+      "parts_done": 1,
+      "so_far": [
+        "Pakkiyam, a 62-year-old widow, is slowly marginalized in the house she built with her late husband. Her son Saravanan and daughter-in-law Malathi relegate her to sleeping in the hall and humiliate her during a family function. However, her late husband Manickam left a bank passbook and joint ownership conditions that transfer full title of the home to Pakkiyam's sole name upon finding it. Saravanan realizes his injustice, begs for forgiveness, and Pakkiyam graciously allows them to stay under her terms."
+      ],
+      "title_ta": "தமிழ் குடும்ப கதைகள்",
+      "title_en": "Tamil Family Stories",
+      "premise_en": "Standalone emotional family stories, a new family every week.",
+      "characters": [],
+      "arc": []
+    },
+    {
+      "id": "golden-1",
+      "genre": "family emotional",
+      "status": "done",
+      "parts_total": 1000,
+      "parts_done": 1,
+      "so_far": [
+        "Padmavathi, a 65-year-old mother, faces everyday disrespect from her son and daughter-in-law after giving them her husband's savings. She is pushed to sleep in the hall and denied tea. However, a secret bank passbook from her late husband's days changes everything, leading to a public revelation and a tearful apology."
+      ],
+      "title_ta": "தமிழ் குடும்ப கதைகள்",
+      "title_en": "Tamil Family Stories",
+      "premise_en": "Standalone emotional family stories, a new family every week.",
+      "characters": [],
+      "arc": []
     }
   ]
 }
