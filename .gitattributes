@@ -1,1 +1,4 @@
 stories.csv merge=storiescsv
+story_index.md merge=union
+SCHEDULE.md merge=keepours
+status/** merge=keepours

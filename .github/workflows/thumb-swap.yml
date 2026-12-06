@@ -40,4 +40,4 @@ jobs:
         run: |
           git config user.name "nila-bot"; git config user.email "bot@users.noreply.github.com"
           git add stories.csv status/
-          git diff --cached --quiet || (git commit -m "Thumbnail swap [skip ci]" && (git push || (git config merge.storiescsv.driver "python3 scripts/merge_csv.py %O %A %B" && git pull --no-rebase --no-edit -X theirs && git push)))
+          git diff --cached --quiet || (git commit -m "Thumbnail swap [skip ci]" && (git push || (git config merge.storiescsv.driver "python3 scripts/merge_csv.py %O %A %B" && git config merge.keepours.driver true && git pull --no-rebase --no-edit -X theirs && git push)))

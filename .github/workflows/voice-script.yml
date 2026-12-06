@@ -39,6 +39,6 @@ jobs:
         run: |
           git config user.name "nila-bot"; git config user.email "bot@users.noreply.github.com"
           git add voice/
-          git commit -m "Viewers Corner script ready [skip ci]" && (git push || (git config merge.storiescsv.driver "python3 scripts/merge_csv.py %O %A %B" && git pull --no-rebase --no-edit -X theirs && git push))
+          git commit -m "Viewers Corner script ready [skip ci]" && (git push || (git config merge.storiescsv.driver "python3 scripts/merge_csv.py %O %A %B" && git config merge.keepours.driver true && git pull --no-rebase --no-edit -X theirs && git push))
           gh issue create --title "🎙️ Viewers' Corner – time to record (about 5 minutes)" \
             --body "A new script is ready. Open on your phone and record line by line: https://subinesh07.github.io/Tamil-story-channel/record.html"
