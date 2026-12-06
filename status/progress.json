@@ -789,9 +789,61 @@
     "note": "written; style [7, 8, 9], 1 logic problems fixed, foreign letters checked",
     "at": "2026-12-06T03:34:00+00:00"
    }
+  },
+  "48": {
+   "script": {
+    "state": "done",
+    "note": "written; style [9, 9, 10], 6 logic problems fixed, foreign letters checked",
+    "at": "2026-12-06T04:41:19+00:00"
+   }
+  },
+  "49": {
+   "script": {
+    "state": "done",
+    "note": "written; style [9, 8, 9], 3 logic problems fixed, foreign letters checked",
+    "at": "2026-12-06T04:42:47+00:00"
+   }
+  },
+  "50": {
+   "script": {
+    "state": "done",
+    "note": "written; style [7, 9, 8], 6 logic problems fixed, foreign letters checked",
+    "at": "2026-12-06T04:45:34+00:00"
+   }
+  },
+  "51": {
+   "script": {
+    "state": "done",
+    "note": "written; style [9, 9, 10], 4 logic problems fixed, foreign letters checked",
+    "at": "2026-12-06T04:46:52+00:00"
+   }
   }
  },
  "events": [
+  {
+   "at": "2026-12-06T04:46:52+00:00",
+   "row": "51",
+   "level": "info",
+   "msg": "Story written: அம்மாவுக்கு அவமானம்.. வீட்டை விட்டு வெளியேறிய 60 வயது பாட்டி.. கடைசியில் நடந்தது"
+  },
+  {
+   "at": "2026-12-06T04:45:34+00:00",
+   "row": "50",
+   "level": "info",
+   "msg": "Story written: திருமணத்தில் அவமானப்படுத்தப்பட்ட தந்தை.. யார் இவர்? கோடீஸ்வர ரகசியம்!"
+  },
+  {
+   "at": "2026-12-06T04:42:47+00:00",
+   "row": "49",
+   "level": "info",
+   "msg": "Story written: 25 வருஷம் கஷ்டம்… மகன் அவமானப்படுத்திய அம்மாவின் உண்மையான அடையாளம் என்ன?"
+  },
+  {
+   "at": "2026-12-06T04:41:19+00:00",
+   "row": "48",
+   "level": "info",
+   "msg": "Story written: மகனின் வீட்டில் வேலைக்காரி ஆன அம்மா! ஒரு பழைய பெட்டி மாற்றிய வாழ்க்கை… என்ன நடந்"
+  },
   {
    "at": "2026-12-06T03:34:00+00:00",
    "row": "46",
@@ -1247,30 +1299,6 @@
    "row": "21",
    "level": "warn",
    "msg": "Paused: all free picture allowances are used up for today"
-  },
-  {
-   "at": "2026-11-27T03:47:28+00:00",
-   "row": "20",
-   "level": "info",
-   "msg": "Video scheduled on YouTube (AsDKQ3rf0RQ)"
-  },
-  {
-   "at": "2026-11-27T03:47:17+00:00",
-   "row": "",
-   "level": "info",
-   "msg": "Row 20: 1 extra Shorts scheduled (next afternoons, 1 PM)"
-  },
-  {
-   "at": "2026-11-26T22:58:29+00:00",
-   "row": "20",
-   "level": "warn",
-   "msg": "Paused: all free picture allowances are used up for today"
-  },
-  {
-   "at": "2026-11-26T17:55:27+00:00",
-   "row": "",
-   "level": "info",
-   "msg": "Row 9: new thumbnail tried (26 views vs average 206)"
   }
  ],
  "limits": {
