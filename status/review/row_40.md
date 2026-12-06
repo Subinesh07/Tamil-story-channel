@@ -6,9 +6,9 @@
 
 **Story dimensions:** ? / ? / ? / ? / ? / ? / ?
 
-**Quality control:** score 7, blocks: ['shares 33% of its phrases with story 35', "plot repeats 'Stitches of the Heart'"], notes: ['description lacks the fiction line (added at upload)', 'weakest point (7/10): The script ends abruptly with a truncated sentence, failing to conclude the scene or deliver the final emotional beat.']
+**Quality control:** score 3, blocks: ['shares 33% of its phrases with story 35', "title promises something the story does not show: The script abruptly cuts off mid-sentence at line 116, failing to deliver the promised full story ('முழு கதை').", "plot repeats 'Stitches of the Heart'", 'storytelling score 3/10: The narrative is plagued by repetitive scenes of Selvam hiding the paper, introduces characters like Ezhil without explanation, and abruptly terminates mid-sentence before any resolution.'], notes: ['description lacks the fiction line (added at upload)']
 
-**Status:** pending waiting for free picture allowance
+**Status:** needs_fix QC: shares 33% of its phrases with story 35 | title promises something the story does not show: The script abruptly cuts off mid-sentence at line 116, failing to deliver the promised full story ('முழு கதை'). | plot repeats 'Stitches of the Heart' | storytelling score 3/10: The narrative is plagued by repetitive scenes of Selvam hiding the paper, introduces characters like Ezhil without explanation, an
 
 ---
 
