@@ -8,14 +8,14 @@
     "friendship or romance": 3
   },
   "trending_themes": [
-    "பயங்கரம்",
-    "இரவு",
-    "ஆவியின்",
-    "திக்",
-    "பேய்",
-    "விழுப்புரம்",
-    "வாலிபர்",
-    "சிவகாசி"
+    "பிறகு",
+    "ஆண்டுகளுக்குப்",
+    "முன்னாள்",
+    "ஒரு",
+    "குழந்தையைக்",
+    "கண்டு",
+    "மனைவி",
+    "கணவன்"
   ],
   "engagement_push": false,
   "history": [
@@ -75,6 +75,12 @@
       "date": "2026-12-04",
       "changes": [
         "Story writer will lean towards these popular themes (ideas only): பயங்கரம், இரவு, ஆவியின், திக், பேய், விழுப்புரம், வாலிபர், சிவகாசி"
+      ]
+    },
+    {
+      "date": "2026-12-06",
+      "changes": [
+        "Story writer will lean towards these popular themes (ideas only): பிறகு, ஆண்டுகளுக்குப், முன்னாள், ஒரு, குழந்தையைக், கண்டு, மனைவி, கணவன்"
       ]
     }
   ]
