@@ -67,12 +67,38 @@ GENRES["doomsday"] = {
 # (our best video so far is a family-emotional story). Same playlist every week.
 GENRES["family emotional"] = {
     "ta": "முழு கதை", "parts": 1000,
-    "brief": "ONE complete, standalone Tamil family story of about 25 minutes with a full beginning, middle and "
-             "end. Follow the owner's direction: mostly light, funny, warm or motivational stories (family "
-             "comedy, struggle to success, children's world, village fun, romantic comedy) - not straight "
-             "family fights or property drama. Rich everyday Tamil life, lovable characters, real humour, "
-             "a few turns, and a satisfying happy or uplifting ending. The very first line must hook. "
-             "Invent everything fresh; never retell an existing film, serial or YouTube story."}
+    # 6 Dec 2026 - owner: "more relatable is missing" (subscriber complaint). Research of 6 hit Tamil family-story
+    # channels (Vali Marakka Vazhi Thedu 150k subs, Tamil Story, Voice of Niru, Irunda Ulagam, Redmoon, Tamil Story
+    # Star): the 200k-2.8M-view stories are everyday family injustice told with concrete household detail, followed
+    # by a dignified reversal. Our audience is 68% aged 55+ and 60% women. This replaces the 2 Dec "light only" rule.
+    "brief": "ONE complete, standalone Tamil family drama of about 25 minutes that a 60-year-old Tamil amma or "
+             "appa feels could happen in their own street: an elder, a mother, a daughter-in-law or a simple honest "
+             "person is quietly disrespected or wronged by their own people (son, daughter-in-law, brother, "
+             "co-sister, in-laws, husband) for everyday reasons (status, money, convenience, shame of being poor). "
+             "The hero keeps their dignity; a secret planted in the first minute (a letter, diary, document, old "
+             "trunk, recording, a hidden past or identity) turns everything around in front of the same people "
+             "who humiliated them. Justice, not cruel revenge; the wrongdoers realise and apologise; a warm, "
+             "tearful, satisfying ending with a line elders will repeat. Give relief with a few warm or gently funny "
+             "family moments. Invent everything fresh; never retell an existing film, serial or YouTube story."}
+# Story types that older Tamil viewers click and finish (6 Dec 2026 research). One is offered per story, in rotation,
+# as a spark only - the plot, names, setting and twist must be original every time.
+ELDER_STORY_TYPES = [
+    "aged parents slowly pushed aside in the house they built (moved to the hall, tea no longer brought) - and the "
+    "late mother's / father's quiet foresight changes who really owns what",
+    "a widowed mother treated like a servant in her son's home; a skill, saving or past she never spoke of comes out",
+    "a daughter-in-law taunted for her poor family or for having no child; years later the truth shames the in-laws",
+    "a simple man humiliated at a wedding or family function for his clothes or job; who he really is comes out "
+    "in front of everyone",
+    "a son ashamed of his village parents in front of rich in-laws; one day changes him",
+    "an honest poor worker (auto driver, maid, watchman) wrongly accused or tempted by money in a family crisis; "
+    "honesty wins and changes a rich family",
+    "a couple separated by misunderstanding meet again after many years; a child or a letter reveals what really "
+    "happened",
+    "a father who saw daughters as a burden; the daughters become the ones who stand by him",
+    "an elderly husband and wife's 40-year love, tested when the children want to split them between two houses",
+    "a brother who gave up his studies for his siblings is forgotten once they settle; a family occasion brings "
+    "the sacrifice to light",
+]
 GOLDEN_BIBLE = {
     "id": "golden-1", "genre": "family emotional", "status": "active", "parts_total": 1000, "parts_done": 0,
     "so_far": [], "title_ta": "தமிழ் குடும்ப கதைகள்", "title_en": "Tamil Family Stories",
@@ -298,13 +324,8 @@ PROPERTY = re.compile(r"ancestral|inherit|property|propert|\bwill\b|deed|house|h
 TONES = ["family comedy", "heartwarming", "motivational (struggle to success)", "children's world",
          "romantic comedy", "light drama with humour", "village fun", "emotional drama", "suspense"]
 OWNER_SPARKS = """Kinds of stories the owner wants (sparks for imagination - invent your own, never reuse these exactly):
-- motivational: a hard-working mother and her son and daughter struggle while the husband is lazy; years later
-  the children succeed and the family changes
-- comedy: a husband stuck between his mother and his wife, funny everyday clashes, warm ending
-- children's drama + comedy: a little boy forced into his 'mottai' (head-shaving) function at the temple and his
-  hilarious rage, with happy family comedy scenes around it
-- happy family comedy scenes, festivals, school days, weddings, neighbours, village life, friendships
-Prefer light, positive, funny or uplifting stories; a quarrel-and-property drama only rarely."""
+""" + "\n".join("- " + t for t in ELDER_STORY_TYPES) + """
+Mix in warm or gently funny family moments, but the spine is an everyday family wrong set right with dignity."""
 FIGHT = re.compile(r"property|inherit|ancestral|will\b|deed|evict|betray|revenge|conspir|fraud|forg", re.I)
 
 DIMENSIONS = {   # story diversity tracker (2 Dec 2026): six dimensions + tone
@@ -335,12 +356,12 @@ def diversity_clash(plan, data, genre, recent=6, max_same=3):
             return f"shares {', '.join(hits)} with '{s.get('title_en')}'"
     tone = (plan.get("tone") or "").lower()
     if genre.startswith("family"):
-        if tone in ("emotional drama", "suspense") and sum((s.get("tone") or "emotional drama").lower() in
-                                                           ("emotional drama", "suspense") for s in same[-3:]) >= 1:
-            return "another heavy drama (owner: lighter, funnier, uplifting stories; heavy drama only rarely)"
+        if tone in ("emotional drama", "suspense") and all((s.get("tone") or "emotional drama").lower() in
+                                                           ("emotional drama", "suspense") for s in same[-3:]) and len(same) >= 3:
+            return "three heavy dramas in a row - give this one a warmer tone"
         if FIGHT.search(plan.get("premise_en", "")) and sum(bool(FIGHT.search(s.get("premise_en") or ""))
-                                                          for s in same[-4:]) >= 1:
-            return "another family fight / property / betrayal story (owner: not straight family fights)"
+                                                          for s in same[-3:]) >= 2:
+            return "2 of the last 3 were property / betrayal stories - pick another kind of family wrong"
     conflict = (plan.get("core_conflict") or "").lower()
     if conflict and conflict in [(s.get("core_conflict") or "").lower() for s in same[-3:]]:
         return f"core conflict '{conflict}' was used in the last 3 series"
@@ -431,7 +452,9 @@ def episode_brief(s):
     """Prompt text that makes the next part continue the series."""
     if s["genre"] == "family emotional":
         done = "; ".join(t[:120] for t in s["so_far"][-12:]) or "none yet"
+        spark = ELDER_STORY_TYPES[s.get("parts_done", 0) % len(ELDER_STORY_TYPES)]
         return (f"STANDALONE STORY (not a serial): {GENRES['family emotional']['brief']}.\n"
+                f"Story type for this one (a spark only; invent your own characters, setting and twist): {spark}.\n"
                 f"A NEW family, new names and a clearly different situation from these earlier stories: {done}.\n"
                 "No recap, no 'part', no cliffhanger: the story is complete and resolved in this one video.")
     n, total = s["parts_done"] + 1, s["parts_total"]
