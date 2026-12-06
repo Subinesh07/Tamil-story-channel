@@ -233,8 +233,11 @@ def story_span(path, row):
         end = min(outro_starts)
     elif c_last is not None:
         end = c_last
-    else:
-        raise RuntimeError(f"{path.name}: end of story not heard (last-sentence match {r:.2f}) - not cutting blindly")
+    elif i is not None and r >= 0.35:     # 6 Dec: a clear ending heard at 0.40 failed the whole compilation
+        end = tail[j][1] + 0.35
+    else:   # ending not found: keep this part's own short outro rather than skip the whole compilation
+        log.warning("%s: end of story not heard (match %.2f) - part kept uncut at the end", path.name, r)
+        return start, total
     if not (4 <= total - end <= 95) or end - start < 120:   # 6 Dec: a part with a 6.5 s outro was refused at 10
         raise RuntimeError(f"{path.name}: odd cut {start:.1f}-{end:.1f} of {total:.1f} - not cutting blindly")
     log.info("%s: story %.1f s -> %.1f s (of %.1f s; last-sentence match %.2f)", path.name, start, end, total, r)
