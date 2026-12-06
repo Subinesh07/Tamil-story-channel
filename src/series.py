@@ -75,8 +75,7 @@ GENRES["family emotional"] = {
              "appa feels could happen in their own street: an elder, a mother, a daughter-in-law or a simple honest "
              "person is quietly disrespected or wronged by their own people (son, daughter-in-law, brother, "
              "co-sister, in-laws, husband) for everyday reasons (status, money, convenience, shame of being poor). "
-             "The hero keeps their dignity; a secret planted in the first minute (a letter, diary, document, old "
-             "trunk, recording, a hidden past or identity) turns everything around in front of the same people "
+             "The hero keeps their dignity; a secret planted in the first minute turns everything around in front of the same people "
              "who humiliated them. Justice, not cruel revenge; the wrongdoers realise and apologise; a warm, "
              "tearful, satisfying ending with a line elders will repeat. Give relief with a few warm or gently funny "
              "family moments. Invent everything fresh; never retell an existing film, serial or YouTube story."}
@@ -486,9 +485,15 @@ def episode_brief(s):
         done = "; ".join(t[:120] for t in s["so_far"][-12:]) or "none yet"
         idx, narration = story_style(s)
         s["last_style"] = {"type": idx, "narration": narration}
+        secrets = ["a bank passbook", "a registered will at the sub-registrar office", "a voice recording on an old phone",
+                   "a letter left with the family lawyer", "a diary", "a land document in someone else's name",
+                   "a photo from 30 years ago", "a hidden skill or past job nobody knew", "an LIC policy",
+                   "a promise made to a dying friend"]
+        secret = secrets[s.get("parts_done", 0) % len(secrets)]
         return (f"STANDALONE STORY (not a serial): {GENRES['family emotional']['brief']}.\n"
                 f"Story type for this one (a spark only; invent your own characters, setting and twist): "
                 f"{ELDER_STORY_TYPES[idx]}.\n{NARRATIONS[narration]}\n"
+                f"The secret that turns the story is {secret} (NOT an old box or trunk - recent stories overused it).\n"
                 f"A NEW family, new names and a clearly different situation from these earlier stories: {done}.\n"
                 "No recap, no 'part', no cliffhanger: the story is complete and resolved in this one video.")
     n, total = s["parts_done"] + 1, s["parts_total"]
