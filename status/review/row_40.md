@@ -6,9 +6,9 @@
 
 **Story dimensions:** ? / ? / ? / ? / ? / ? / ?
 
-**Quality control:** score 4, blocks: ['shares 33% of its phrases with story 35', "plot repeats 'Stitches of the Heart'", 'storytelling score 4/10: The script cuts off abruptly mid-sentence at line 116, while excessively looping the same repetitive cycle of Nandini questioning her father and storming off.'], notes: ['description lacks the fiction line (added at upload)']
+**Quality control:** score 7, blocks: ['shares 33% of its phrases with story 35', "plot repeats 'Stitches of the Heart'"], notes: ['description lacks the fiction line (added at upload)', 'weakest point (7/10): The script ends abruptly with a truncated sentence, failing to conclude the scene or deliver the final emotional beat.']
 
-**Status:** needs_fix QC: shares 33% of its phrases with story 35 | plot repeats 'Stitches of the Heart' | storytelling score 4/10: The script cuts off abruptly mid-sentence at line 116, while excessively looping the same repetitive cycle of Nandini questioning her father and storming off.
+**Status:** pending waiting for free picture allowance
 
 ---
 

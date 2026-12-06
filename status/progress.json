@@ -793,33 +793,70 @@
   "48": {
    "script": {
     "state": "done",
-    "note": "written; style [9, 9, 10], 6 logic problems fixed, foreign letters checked",
-    "at": "2026-12-06T04:41:19+00:00"
+    "note": "written; style [8, 9, 9], 4 logic problems fixed, foreign letters checked",
+    "at": "2026-12-06T12:05:26+00:00"
    }
   },
   "49": {
    "script": {
     "state": "done",
-    "note": "written; style [9, 8, 9], 3 logic problems fixed, foreign letters checked",
-    "at": "2026-12-06T04:42:47+00:00"
+    "note": "written; style [8, 9, 10], 4 logic problems fixed, foreign letters checked",
+    "at": "2026-12-06T12:10:32+00:00"
    }
   },
   "50": {
    "script": {
     "state": "done",
-    "note": "written; style [7, 9, 8], 6 logic problems fixed, foreign letters checked",
-    "at": "2026-12-06T04:45:34+00:00"
+    "note": "written; style [9, 8, 9], 2 logic problems fixed, foreign letters checked",
+    "at": "2026-12-06T12:12:07+00:00"
    }
   },
   "51": {
    "script": {
     "state": "done",
-    "note": "written; style [9, 9, 10], 4 logic problems fixed, foreign letters checked",
-    "at": "2026-12-06T04:46:52+00:00"
+    "note": "written; style [9, 8, 10], 6 logic problems fixed, foreign letters checked",
+    "at": "2026-12-06T12:13:20+00:00"
+   }
+  },
+  "52": {
+   "script": {
+    "state": "done",
+    "note": "written; style [8, 9, 9], 6 logic problems fixed, foreign letters checked",
+    "at": "2026-12-06T12:14:39+00:00"
    }
   }
  },
  "events": [
+  {
+   "at": "2026-12-06T12:14:39+00:00",
+   "row": "52",
+   "level": "info",
+   "msg": "Story written: வீட்டை விற்ற மகன், ஆதரவற்ற 58 வயது அம்மா... ஒரு பழைய பெட்டி மாற்றிய வாழ்க்கை!"
+  },
+  {
+   "at": "2026-12-06T12:13:20+00:00",
+   "row": "51",
+   "level": "info",
+   "msg": "Story written: சொத்தை பிரித்த மகன்… 65 வயதில் அம்மாவின் மர்ம பெட்டி… என்ன நடந்தது?"
+  },
+  {
+   "at": "2026-12-06T12:12:07+00:00",
+   "row": "50",
+   "level": "info",
+   "msg": "Story written: மகன் அடிச்ச துடைப்பம்… 62 வயது பாட்டி கோடீஸ்வரியாக மாறியது எப்படி? - அதிர்ச்சி த"
+  },
+  {
+   "at": "2026-12-06T12:10:32+00:00",
+   "row": "49",
+   "level": "info",
+   "msg": "Story written: 25 வருஷ ரகசியம்: மகன் செய்த துரோகம்! கையில் இருந்த அந்த பெட்டி.. கடைசியில் அதிர்"
+  },
+  {
+   "at": "2026-12-06T12:05:26+00:00",
+   "row": "48",
+   "level": "info",
+   "msg": "Story written: 62 வயது வாட்ச்மேன் அப்பா மீது ரூ.50,000 திருட்டு பழி! பெட்டியைத் திறந்ததும் ஆடிப"
+  },
   {
    "at": "2026-12-06T04:46:52+00:00",
    "row": "51",
@@ -1269,36 +1306,6 @@
    "row": "20",
    "level": "info",
    "msg": "Video scheduled on YouTube (VbIdo7nTar0)"
-  },
-  {
-   "at": "2026-11-27T14:48:07+00:00",
-   "row": "",
-   "level": "info",
-   "msg": "Row 20: 1 extra Shorts scheduled (next afternoons, 1 PM)"
-  },
-  {
-   "at": "2026-11-27T14:27:41+00:00",
-   "row": "20",
-   "level": "warn",
-   "msg": "Paused: passage 2 kept failing the listening check: Whisper heard English at 0:00, 0:05, 0:10, 0:15"
-  },
-  {
-   "at": "2026-11-27T13:20:13+00:00",
-   "row": "20",
-   "level": "info",
-   "msg": "Video scheduled on YouTube (98OHCAUgogs)"
-  },
-  {
-   "at": "2026-11-27T13:20:07+00:00",
-   "row": "",
-   "level": "info",
-   "msg": "Row 20: 1 extra Shorts scheduled (next afternoons, 1 PM)"
-  },
-  {
-   "at": "2026-11-27T05:17:29+00:00",
-   "row": "21",
-   "level": "warn",
-   "msg": "Paused: all free picture allowances are used up for today"
   }
  ],
  "limits": {
