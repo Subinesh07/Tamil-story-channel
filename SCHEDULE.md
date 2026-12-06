@@ -42,5 +42,8 @@ One story a day (time varies by weekday) + Doomsday Sat/Sun 11 AM, IST. Updated 
 | 2026-12-10 | 33 | The Silence That Saved Us - Part 1 | The Silence That Saved Us Part 1 | parked |  |
 | 2026-12-11 | 34 | The Mystery of the Village Lantern | Malaichaaral Grandfather Stories Part 3 | pending |  |
 | 2026-12-12 | 39 | Appa's Forgotten Journal | Appa's Forgotten Journal Part 1 | pending |  |
+| 2027-01-20 | 41 | The Mystery in the Vegetable Patch: Healing an Old Feud | Malaichaaral Grandfather Stories Part 4 | pending |  |
+| 2027-01-21 | 42 | Malaichaaral Grandpa Stories: The Weaver's Secret | Malaichaaral Grandfather Stories Part 5 | pending |  |
+| 2027-01-22 | 43 | The Kiln's Secret: The Final Lesson | Malaichaaral Grandfather Stories Part 6 | pending |  |
 
-Pending stories: **3** ⚠️ below 10, the Generate stories workflow will top this up.
+Pending stories: **6** ⚠️ below 10, the Generate stories workflow will top this up.
