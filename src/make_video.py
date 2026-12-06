@@ -656,7 +656,8 @@ def main():
         ST.stage(row["id"], "script", "waiting", "owner approval needed")
         return 0
     # quality control before any voice or picture credit is spent (originality, names, title truth, quality)
-    if not args.test and not row.get("video_id") and "qc_ok" not in (row.get("fail_reason") or ""):
+    if not args.test and not row.get("video_id") and not any(k in (row.get("fail_reason") or "") for k in ("qc_ok", "merged:")) \
+            and not row.get("merged_from"):
         import qc
         if not qc.gate(row):
             return 0
