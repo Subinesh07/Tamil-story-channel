@@ -73,7 +73,30 @@ RULES = """Hard rules:
 - Hook in the first 30 seconds, rising tension, a turning point around 60%, emotional climax,
   and a satisfying ending that resolves the main conflict with a specific, earned moment
   (not a generic "everything ended well" summary).
-- Family-friendly. No graphic violence."""
+- Family-friendly. No graphic violence.
+- RELATABLE (6 Dec 2026: a subscriber said our stories are not relatable; hit channels win on this):
+  * Real household money and numbers: a pension amount, EB bill, rent, school fees, a hospital deposit, gold in
+    sovereigns, a chit fund, an LIC policy - at least 5 concrete rupee amounts, ages, years or days in the story.
+  * Show disrespect through small everyday signs first, each a little worse: morning tea no longer brought, a
+    chair taken away, eating after everyone, sleeping in the hall, the TV remote snatched, a phone call not
+    picked up, silence when the elder walks in. Three such signs before the big humiliation.
+  * Past sacrifice in specific objects, not adjectives: bangles sold for a business, a watch sold for a school
+    cycle, land mortgaged for college fees, an LIC policy broken for a bike.
+  * Places and occasions every Tamil family knows: kitchen, terrace, ration shop, temple festival, seemantham,
+    house-warming, wedding hall, bus stand, government hospital ward.
+  * One fresh, quotable proverb-like line from the elder that viewers will repeat in comments (your own words).
+  * Villains are ordinary people with everyday motives (status, money, convenience, shame), never cartoon evil;
+    give the hero one kind ally (a grandchild, maid, neighbour or old friend).
+  * The narrator talks to the viewer a few times like an elder friend ('நண்பர்களே…'), and once openly holds back
+    the twist, in fresh words each time (never the same sentence in two stories)."""
+
+# 6 Dec 2026 research: where hit Tamil family stories hold viewers (beat positions as a share of the story).
+SPIKE_MAP = """SPIKE MAP (where hit family videos make viewers stay): beat 1 = the injustice with concrete details
+(age, place, amount) AND the secret object that will be opened later; next ~10% = warm backstory of love and
+sacrifice in specific objects; ~15-35% = three small everyday humiliations, each worse; ~35% = the big cruel
+decision in front of others; ~45% = first hint the hero is not powerless (the secret object reappears);
+~60% = the secret opens in steps; ~80% = public vindication before the same people; last beats = apology,
+forgiveness on the hero's terms, a tearful warm ending."""
 
 
 # ---------------- index of premises and names ----------------
@@ -130,7 +153,7 @@ It will be narrated for {minutes} minutes (about {words} Tamil words).
 The part opens with {opening}.
 {('STORY IDEA (build the whole story on this idea, with your own original characters and twists): ' + topic) if topic else ''}
 {RULES}
-- Do NOT make it a mother-sacrifice plot unless the genre truly needs it, and vary the setting
+- A parent's sacrifice is welcome, but vary who is wronged (father, mother, daughter-in-law, brother, worker) and the setting
   (village, Chennai flat, small town, bus depot, school, market, hospital, farm, coastal town ...).
 - {'Keep the series characters; any NEW characters need fresh names.' if series_brief else 'Use fresh Tamil character names.'} Do not use any of these names: {', '.join(sorted(used_names)) or 'none'}.
 - Themes viewers are enjoying right now (use loosely as inspiration, never copy anyone's story):
@@ -158,6 +181,7 @@ Return JSON with exactly these keys:
 }}
 Give exactly {n_beats} beats in story order, covering hook, rising tension, turning point
 around beat {round(n_beats * 0.6)}, climax and {'the ending or cliffhanger the series brief asks for' if series_brief else 'ending'}.
+{SPIKE_MAP if 'STANDALONE' in (series_brief or '') else ''}
 Each beat becomes ONE illustration, so describe a simple, paintable moment:
 - at most 2 people in the picture, named in "characters"; list [] if nobody is in it
 - no small objects held in hands, no vehicles or bicycles in close-up, no written text

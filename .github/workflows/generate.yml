@@ -27,7 +27,9 @@ permissions:
   contents: write
 
 concurrency:
-  group: stories-csv
+  # own queue (6 Dec): in the shared stories-csv queue GitHub kept dropping waiting writing runs.
+  # Saves are safe in parallel now: stories.csv merges row by row (scripts/merge_csv.py).
+  group: generate
   cancel-in-progress: false
 
 jobs:
