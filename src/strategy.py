@@ -106,7 +106,9 @@ def update(ours, others, stories, today):
 
     # 3. trending themes: inspiration words for the story planner (never titles or plots)
     words = Counter(w for v in best for w in re.findall(r"[஀-௿]{3,}", v["title"]))
-    themes = [w for w, _ in words.most_common(8)]
+    stop = {"ஒரு", "பிறகு", "கண்டு", "என்று", "அந்த", "இந்த", "தமிழ்", "கதை", "கதைகள்", "நடந்த", "என்ன", "செய்த",
+            "வந்த", "போது", "அவள்", "அவன்", "அதிர்ச்சி", "ஆண்டுகளுக்குப்", "வருடங்களுக்கு"}
+    themes = [w for w, _ in words.most_common(30) if w not in stop and len(w) >= 4][:8]
     if themes and themes != s.get("trending_themes"):
         s["trending_themes"] = themes
         changes.append("Story writer will lean towards these popular themes (ideas only): "
