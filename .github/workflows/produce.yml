@@ -180,6 +180,6 @@ jobs:
           git diff --cached --quiet && exit 0
           git commit -m "Update story status [skip ci]"
           for i in 1 2 3; do
-            git pull --rebase -X theirs && git push && break
+            git config merge.storiescsv.driver "python3 scripts/merge_csv.py %O %A %B" && git pull --no-rebase --no-edit -X theirs && git push && break
             sleep 10
           done

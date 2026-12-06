@@ -44,5 +44,5 @@ jobs:
           git add stories.csv
           git diff --cached --quiet && exit 0
           git commit -m "Repair story text [skip ci]"
-          git pull --rebase
+          git config merge.storiescsv.driver "python3 scripts/merge_csv.py %O %A %B" && git pull --no-rebase --no-edit
           git push

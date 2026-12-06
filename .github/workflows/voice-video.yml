@@ -48,4 +48,4 @@ jobs:
             rm status/voice_review.md
           fi
           git add -A voice/
-          git diff --cached --quiet || (git commit -m "Viewers Corner #${{ inputs.episode }} made [skip ci]" && (git push || (git pull --rebase -X theirs && git push)))
+          git diff --cached --quiet || (git commit -m "Viewers Corner #${{ inputs.episode }} made [skip ci]" && (git push || (git config merge.storiescsv.driver "python3 scripts/merge_csv.py %O %A %B" && git pull --no-rebase --no-edit -X theirs && git push)))

@@ -34,4 +34,4 @@ jobs:
           git add previews/covers
           git diff --cached --quiet && exit 0
           git commit -m "Playlist covers [skip ci]"
-          git pull --rebase && git push
+          git config merge.storiescsv.driver "python3 scripts/merge_csv.py %O %A %B" && git pull --no-rebase --no-edit && git push

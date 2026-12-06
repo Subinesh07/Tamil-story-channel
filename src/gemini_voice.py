@@ -164,9 +164,10 @@ def verify_passage(wav, text, key):
 
 
 def _keys():
-    """Leda keys in order: VOICE_API_KEY_3 first (owner's billed key, 6 Dec 2026), then VOICE_API_KEY_1..2, then LLM_API_KEY.
+    """Leda keys in order: VOICE_API_KEY, VOICE_API_KEY_2, then VOICE_API_KEY_3 (needs billing on its project;
+    it answered 403 'free tier not available' on 6 Dec), then LLM_API_KEY.
     The same Leda voice is used on every key, so switching keys never changes how it sounds."""
-    names = ["VOICE_API_KEY_3", "VOICE_API_KEY", "VOICE_API_KEY_2", "LLM_API_KEY"]
+    names = ["VOICE_API_KEY", "VOICE_API_KEY_2", "VOICE_API_KEY_3", "LLM_API_KEY"]
     keys = []
     for n in names:
         k = os.environ.get(n, "").strip()
@@ -223,6 +224,10 @@ def _request(model, key, text, plain=False):
             return base64.b64decode(part["data"]), int(rate.group(1)) if rate else 24000
         if r.status_code == 429:
             raise GeminiQuota(f"Gemini voice daily limit reached: {r.text[:160]}")
+        if r.status_code in (401, 403):
+            # 6 Dec: VOICE_API_KEY_3 answered 403 'free tier not available, set up billing' and the voice
+            # stopped. A refused key never works on retry: move straight to the next key.
+            raise GeminiQuota(f"Gemini key refused (HTTP {r.status_code}): {r.text[:160]}")
         log.warning("Gemini TTS HTTP %d (attempt %d): %s", r.status_code, attempt + 1, r.text[:160])
         time.sleep(20 * (attempt + 1))
     raise RuntimeError("Gemini TTS kept failing")
