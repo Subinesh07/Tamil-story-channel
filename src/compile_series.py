@@ -235,7 +235,7 @@ def story_span(path, row):
         end = c_last
     else:
         raise RuntimeError(f"{path.name}: end of story not heard (last-sentence match {r:.2f}) - not cutting blindly")
-    if not (10 <= total - end <= 95) or end - start < 120:
+    if not (4 <= total - end <= 95) or end - start < 120:   # 6 Dec: a part with a 6.5 s outro was refused at 10
         raise RuntimeError(f"{path.name}: odd cut {start:.1f}-{end:.1f} of {total:.1f} - not cutting blindly")
     log.info("%s: story %.1f s -> %.1f s (of %.1f s; last-sentence match %.2f)", path.name, start, end, total, r)
     return start, end

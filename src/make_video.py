@@ -657,11 +657,15 @@ def main():
         return 0
     # quality control before any voice or picture credit is spent (originality, names, title truth, quality)
     if not args.test and not row.get("video_id") and not any(k in (row.get("fail_reason") or "") for k in ("qc_ok", "merged:")) \
+            and not any(f"merged_into:{row['id']}" in (r.get("fail_reason") or "") for r in rows) \
             and not row.get("merged_from"):
         import qc
         if not qc.gate(row):
             return 0
     keep = " needs_approval" if os.environ.get("HOLD_FOR_APPROVAL") else ""   # survives pauses / retries
+    import re as _re   # merge / QC markers must survive pauses too (6 Dec: losing them re-ran QC on a merged row)
+    keep += "".join(" " + m for m in _re.findall(r"merged:[\d,]+|qc_ok|script_ok", row.get("fail_reason") or "")
+                    if m not in keep)
     update_row(row["id"], status="processing", fail_reason=keep.strip())
     import status as ST
     try:
