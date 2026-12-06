@@ -742,17 +742,27 @@
    "voice": {
     "state": "done",
     "note": "Leda voice ready, listening check and click check passed",
-    "at": "2026-12-06T04:54:26+00:00"
+    "at": "2026-12-06T20:51:51+00:00"
    },
    "pictures": {
-    "state": "waiting",
-    "note": "all free picture allowances are used up for today",
-    "at": "2026-12-06T04:54:41+00:00"
+    "state": "done",
+    "note": "78 pictures, all real and different",
+    "at": "2026-12-06T20:59:28+00:00"
    },
    "video": {
     "state": "done",
     "note": "28.6 min, quality check passed",
-    "at": "2026-12-05T21:17:57+00:00"
+    "at": "2026-12-06T21:11:08+00:00"
+   },
+   "short": {
+    "state": "done",
+    "note": "Short pHunhEmVoHg scheduled 30 min after the video",
+    "at": "2026-12-06T22:47:57+00:00"
+   },
+   "upload": {
+    "state": "done",
+    "note": "https://youtu.be/FEFUCXsJYu8 scheduled 2026-12-08T16:00",
+    "at": "2026-12-06T22:51:30+00:00"
    }
   },
   "41": {
@@ -827,6 +837,18 @@
   }
  },
  "events": [
+  {
+   "at": "2026-12-06T22:51:30+00:00",
+   "row": "40",
+   "level": "info",
+   "msg": "Video scheduled on YouTube (FEFUCXsJYu8)"
+  },
+  {
+   "at": "2026-12-06T22:50:41+00:00",
+   "row": "",
+   "level": "info",
+   "msg": "Row 40: 1 extra Shorts scheduled (next afternoons, 1 PM)"
+  },
   {
    "at": "2026-12-06T18:50:59+00:00",
    "row": "",
@@ -1294,26 +1316,14 @@
    "row": "21",
    "level": "info",
    "msg": "Video scheduled on YouTube (SrpwF8m5eqo)"
-  },
-  {
-   "at": "2026-11-27T15:46:09+00:00",
-   "row": "",
-   "level": "info",
-   "msg": "Row 21: 1 extra Shorts scheduled (next afternoons, 1 PM)"
-  },
-  {
-   "at": "2026-11-27T15:19:50+00:00",
-   "row": "13",
-   "level": "info",
-   "msg": "Video scheduled on YouTube (GVK5nfdhBBU)"
   }
  ],
  "limits": {
   "cloudflare": {
    "blocked_at": "2026-12-06T04:54:40+00:00",
-   "worked_at": "2026-12-05T15:28:14+00:00",
+   "worked_at": "2026-12-06T20:54:46+00:00",
    "note": "Cloudflare daily free allowance used up (HTTP 429: {\"errors\":[{\"message\":\"AiError: AiError: you have used up your daily free allocation of 10,000 neur",
-   "last_reset_seen": "2026-12-04T11:43:39+00:00"
+   "last_reset_seen": "2026-12-06T20:54:46+00:00"
   },
   "pollinations": {
    "blocked_at": "2026-12-06T04:54:41+00:00",
@@ -1557,6 +1567,17 @@
     "கடந்த கால குற்ற உணர்ச்சி"
    ],
    "at": "2026-12-05T16:15:47+00:00"
+  },
+  "40": {
+   "post": "🌙 இதயத்தின் தையல் – முழு கதை\n\nஅப்பா ஏன் நந்தினியின் கண்ணைப் பார்த்து பேசவே மாட்டேங்குறாரு?\nமெடிக்கல் சீட் கிடைச்சும் அப்பா செல்வாராஜ் ஏன் மகளைத் தவிர்க்கிறாரு?\nஇதுக்கு பின்னாடி இருக்கிற அந்த வேதனையான உண்மை என்ன?\n\n▶️ https://youtu.be/FEFUCXsJYu8\n⏰ சாயங்காலம் 4 மணிக்கு – நிலா கதைகள்\n#நிலாகதைகள் #TamilStory",
+   "poll": "🗳️ செல்வாராஜ் மறைக்கும் அந்த உண்மை என்னவா இருக்கும்?",
+   "options": [
+    "நந்தினி வளர்ப்பு மகளா?",
+    "ஏதோ பெரிய ரகசியமா?",
+    "பழைய குடும்பப் பகையா?",
+    "அவருக்கு உடம்பு சரியில்லையா?"
+   ],
+   "at": "2026-12-06T22:51:28+00:00"
   }
  }
 }
