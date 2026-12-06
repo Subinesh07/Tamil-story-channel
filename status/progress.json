@@ -775,9 +775,35 @@
     "note": "written; style [9, 8, 10], 3 logic problems fixed, foreign letters checked",
     "at": "2026-12-06T02:11:23+00:00"
    }
+  },
+  "45": {
+   "script": {
+    "state": "done",
+    "note": "written; style [9, 9, 8], 6 logic problems fixed, foreign letters checked",
+    "at": "2026-12-06T03:30:14+00:00"
+   }
+  },
+  "46": {
+   "script": {
+    "state": "done",
+    "note": "written; style [7, 8, 9], 1 logic problems fixed, foreign letters checked",
+    "at": "2026-12-06T03:34:00+00:00"
+   }
   }
  },
  "events": [
+  {
+   "at": "2026-12-06T03:34:00+00:00",
+   "row": "46",
+   "level": "info",
+   "msg": "Story written: அப்பாவின் ரகசிய கவிதை! 30 வருஷ தியாகம்..? | அப்பாவின் பழைய டயரி - பகுதி 3"
+  },
+  {
+   "at": "2026-12-06T03:30:14+00:00",
+   "row": "45",
+   "level": "info",
+   "msg": "Story written: அப்பாவின் ரகசியக் கடிதம்... 30 வருஷ ரகசியம் என்ன? | பாகம் 2 | அப்பாவின் பழைய டயர"
+  },
   {
    "at": "2026-12-06T02:11:23+00:00",
    "row": "43",
@@ -1245,18 +1271,6 @@
    "row": "",
    "level": "info",
    "msg": "Row 9: new thumbnail tried (26 views vs average 206)"
-  },
-  {
-   "at": "2026-11-26T16:07:26+00:00",
-   "row": "25",
-   "level": "info",
-   "msg": "Story written: போன பகுதியில என்ன ஆச்சு? இன்யாவை மிரட்டிய கதிர்வேல்… அடுத்த அதிர்ச்சி… | நிழல் ந"
-  },
-  {
-   "at": "2026-11-26T16:02:16+00:00",
-   "row": "24",
-   "level": "info",
-   "msg": "Story written: சித்தப்பாவின் சதி... நடுத்தெருவில் நின்ற இனிவா! 26 வயதில் இப்படியொரு… | நிழல் நி"
   }
  ],
  "limits": {

@@ -34,16 +34,19 @@ One story a day (time varies by weekday) + Doomsday Sat/Sun 11 AM, IST. Updated 
 | 2026-12-07 | 30 | The Silent Roots: The Sealed Trunk | The Root's Silent Tear Part 1 | parked |  |
 | 2026-12-07 | 35 | Why does Appa avoid my eyes? | Stitches of the Heart Part 1 | done | [oB6LFIrjXTE](https://youtu.be/oB6LFIrjXTE) |
 | 2026-12-08 | 36 | Stitches of the Heart Part 2 | Stitches of the Heart Part 2 | parked |  |
-| 2026-12-08 | 40 | Why does Appa avoid my eyes? | Stitches of the Heart – Full Story | needs_fix |  |
+| 2026-12-08 | 40 | Why does Appa avoid my eyes? | Stitches of the Heart – Full Story | pending |  |
 | 2026-12-08 | 31 | The Secret Inside the Iron Trunk | The Root's Silent Tear Part 2 | parked |  |
 | 2026-12-09 | 37 | The Midnight Call of Room 13 | pending |  |
 | 2026-12-09 | 32 | The Root's Silent Tear - Part 3: The Unspoken Debt | The Root's Silent Tear Part 3 | parked |  |
 | 2026-12-10 | 38 | Stitches of the Heart - Part 3 | Stitches of the Heart Part 3 | parked |  |
 | 2026-12-10 | 33 | The Silence That Saved Us - Part 1 | The Silence That Saved Us Part 1 | parked |  |
-| 2026-12-11 | 34 | The Mystery of the Village Lantern | Malaichaaral Grandfather Stories Part 3 | pending |  |
+| 2026-12-11 | 34 | The Mystery of the Village Lantern | Malaichaaral Grandfather Stories Part 3 | parked |  |
+| 2026-12-11 | 44 | The Mystery of the Village Lantern | Malaichaaral Grandfather Stories – Full Story | pending |  |
 | 2026-12-12 | 39 | Appa's Forgotten Journal | Appa's Forgotten Journal Part 1 | pending |  |
-| 2027-01-20 | 41 | The Mystery in the Vegetable Patch: Healing an Old Feud | Malaichaaral Grandfather Stories Part 4 | pending |  |
-| 2027-01-21 | 42 | Malaichaaral Grandpa Stories: The Weaver's Secret | Malaichaaral Grandfather Stories Part 5 | pending |  |
-| 2027-01-22 | 43 | The Kiln's Secret: The Final Lesson | Malaichaaral Grandfather Stories Part 6 | pending |  |
+| 2027-01-20 | 41 | The Mystery in the Vegetable Patch: Healing an Old Feud | Malaichaaral Grandfather Stories Part 4 | parked |  |
+| 2027-01-21 | 42 | Malaichaaral Grandpa Stories: The Weaver's Secret | Malaichaaral Grandfather Stories Part 5 | parked |  |
+| 2027-01-22 | 43 | The Kiln's Secret: The Final Lesson | Malaichaaral Grandfather Stories Part 6 | parked |  |
+| 2027-01-23 | 45 | Appa's Forgotten Journal Part 2: The Ghost from the Past | Appa's Forgotten Journal Part 2 | pending |  |
+| 2027-01-24 | 46 | Appa's Forgotten Journal: The Final Verse | Appa's Forgotten Journal Part 3 | pending |  |
 
 Pending stories: **6** ⚠️ below 10, the Generate stories workflow will top this up.
