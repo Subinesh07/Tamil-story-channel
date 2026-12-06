@@ -285,7 +285,7 @@ def with_style(p):
     p = drawable_words(p)
     if not p.startswith(STYLE_PREFIX):
         p = STYLE_PREFIX + p
-    return p if IMAGE_STYLE[:60] in p else f"{p.rstrip('. ')}. {IMAGE_STYLE}"
+    return p if IMAGE_STYLE[-90:] in p else f"{p.rstrip('. ')}. {IMAGE_STYLE}"
 
 
 def drawable_words(p):

@@ -43,19 +43,29 @@ PAINTED_IMAGE_STYLE = ("2D digital painting, semi-realistic illustrated Tamil dr
                "blue moonlight on one side and warm orange lamp glow on the other. Every character wears a clearly "
                "visible small silver crescent-moon pendant. Every person's whole head and face fully inside the frame, natural "
                "anatomy, correct number of people. Detailed Tamil Nadu background, no text, no letters, no logos")
-# House look (back to the proven photorealistic cinematic style, 24 Nov)
-IMAGE_STYLE = PHOTO_IMAGE_STYLE.replace("no text, no letters, no logos",
+# 24 Nov - 6 Dec house look: photorealistic but moody ("mysterious", strong contrast, rim light, film look) -> the owner
+# found every picture too dark (6 Dec). Kept only so stored prompts can be switched to the bright look below.
+DARK_IMAGE_STYLE = PHOTO_IMAGE_STYLE.replace("no text, no letters, no logos",
     "every person's whole head and face fully inside the frame, natural anatomy, correct number of people, "
     "no text, no letters, no logos")
+DARK_STYLE_PREFIX = "photorealistic cinematic film still, South Indian people and setting, dramatic movie lighting: "
+# House look since 6 Dec 2026: same photorealistic style, but BRIGHT and clear for older viewers on phones
+IMAGE_STYLE = ("photorealistic film still, South Indian people and setting, bright warm natural light, well-lit scene, "
+               "soft even lighting on every face, clear cheerful colours, light background, high-key exposure, no heavy "
+               "shadows; at night a warm lamp or tube light lights the room and faces clearly; rich detail, expressive "
+               "faces, natural skin, sharp focus, every person's whole head and face fully inside the frame, natural "
+               "anatomy, correct number of people, no text, no letters, no logos")
 # Short style that goes FIRST in every drawn prompt: the free picture model reads only about the first
-# 250 words, so a style sentence at the end of a long description can be cut off (photo instead of painting)
-STYLE_PREFIX = "photorealistic cinematic film still, South Indian people and setting, dramatic movie lighting: "
+# 250 words, so a style sentence at the end of a long description can be cut off
+STYLE_PREFIX = "bright well-lit photorealistic film still, South Indian people and setting, soft warm daylight: "
 # every earlier picture style: stored prompts are switched to the current style, saved pictures still match
 PREVIOUS_IMAGE_STYLES = [
     "warm watercolor illustration, South Indian home, soft natural light, no text, no logos",
     OLD_IMAGE_STYLE,
+    DARK_IMAGE_STYLE,
     PHOTO_IMAGE_STYLE,
     PAINTED_IMAGE_STYLE,
+    DARK_STYLE_PREFIX,
 ]
 GENRE_MIX = {  # used by generate_stories.py for each new batch of 30
     "family emotional": 12,
