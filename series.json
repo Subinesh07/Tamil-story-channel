@@ -843,6 +843,36 @@
       "premise_en": "Standalone emotional family stories, a new family every week.",
       "characters": [],
       "arc": []
+    },
+    {
+      "id": "golden-1",
+      "genre": "family emotional",
+      "status": "done",
+      "parts_total": 1000,
+      "parts_done": 1,
+      "so_far": [
+        "Kanagavalli, a sixty-two-year-old widow, faces silent disrespect from her son and daughter-in-law after signing over her house papers. Stripped of her daily tea, her room, and her dignity, she quietly uses a secret fixed deposit passbook from her late husband to reclaim her respect. The family realizes their mistake, apologizes tearfully, and a warm family bond is restored."
+      ],
+      "title_ta": "தமிழ் குடும்ப கதைகள்",
+      "title_en": "Tamil Family Stories",
+      "premise_en": "Standalone emotional family stories, a new family every week.",
+      "characters": [],
+      "arc": []
+    },
+    {
+      "id": "golden-1",
+      "genre": "family emotional",
+      "status": "done",
+      "parts_total": 1000,
+      "parts_done": 1,
+      "so_far": [
+        "Nagamma, a 63-year-old widow, is gradually sidelined in the two-story house she built by her son Jeeva and daughter-in-law Ramya, going from her own room to the hall without a proper chair or morning tea. When they publicly insult her during a family gathering and demand she sign away the property papers, Nagamma produces her late husband's hidden bank passbook showing the original mortgage deed redemption and sole ownership. Faced with legal reality, the son breaks down and apologizes, leading to a tearful family reconciliation on her terms."
+      ],
+      "title_ta": "தமிழ் குடும்ப கதைகள்",
+      "title_en": "Tamil Family Stories",
+      "premise_en": "Standalone emotional family stories, a new family every week.",
+      "characters": [],
+      "arc": []
     }
   ]
 }
