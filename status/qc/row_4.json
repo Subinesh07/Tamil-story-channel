@@ -2,11 +2,13 @@
  "row": "4",
  "series": "",
  "part": "",
- "overlap": 0.02,
- "score": 7,
- "block": [],
+ "overlap": 0.036,
+ "score": 5,
+ "block": [
+  "title promises something the story does not show: The script does not feature or reveal a specific 'one word' written by the father as promised by the title.",
+  "storytelling score 5/10: The script contains a major character relationship contradiction, establishing Geetha as Senthil's sister in line 39 and later referring to her as his wife in lines 105-106."
+ ],
  "notes": [
-  "description lacks the fiction line (added at upload)",
-  "weakest point (7/10): Senthil's character arc is inconsistent as he shifts from deep emotional remorse after reading the diary back to aggressive legal hostility within a few sentences."
+  "description lacks the fiction line (added at upload)"
  ]
 }

@@ -2,16 +2,15 @@
  "row": "20",
  "series": "அம்மாவின் வீடு",
  "part": "2",
- "overlap": 0.033,
- "score": 7,
+ "overlap": 0.044,
+ "score": 5,
  "block": [
   "name spelt differently: காமாட்சி: காமட்சி/காமாட்சி",
-  "plot repeats 'If The Shadow Becomes Real'"
+  "storytelling score 5/10: The script drags heavily with repetitive dramatic fluff during the letter discovery, contains a continuity error (mentioning a landline phone and then switching to a tablet), and abruptly cuts off mid-sentence at the end."
  ],
  "notes": [
   "template lines: இதெல்லாம் எப்படி ஆரம்பிச்சது, கொஞ்சம் பின்னாடி போவோம்",
   "description lacks the fiction line (added at upload)",
-  "weakest point (7/10): The script contains significant repetition (e.g., the letter being read in lines 66-76 and again in lines 97-103), leading to narrative inconsistency and pacing issues.",
   "central conflict: property or inheritance"
  ]
 }

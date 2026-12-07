@@ -2,12 +2,14 @@
  "row": "10",
  "series": "டூம்ஸ்டே: கடைசி 7 நாட்கள்",
  "part": "2",
- "overlap": 0.03,
- "score": 8,
- "block": [],
+ "overlap": 0.041,
+ "score": 6,
+ "block": [
+  "title promises something the story does not show: The thumbnail and tagline claim an officer/enemy was waiting at Meera's house, but the episode ends just as the bus reaches the entrance of Chennai before she reaches her house."
+ ],
  "notes": [
   "off the channel theme (doomsday)",
-  "weakest point (8/10): The transition from the mountain escape to the sudden, widespread electronic failure in Chennai feels slightly rushed, lacking a momentary pause to build the tension of the city-wide blackout.",
+  "weakest point (6/10): The narrative style abruptly shifts midway from spoken Tamil narration into formal written book prose before switching back, breaking stylistic consistency, while also failing to deliver the thumbnail's promised climax at Meera's house.",
   "central conflict: village or community"
  ]
 }

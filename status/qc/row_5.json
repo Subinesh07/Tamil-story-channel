@@ -2,14 +2,13 @@
  "row": "5",
  "series": "நிழல் நிஜமானால்",
  "part": "1",
- "overlap": 0.02,
- "score": 6,
+ "overlap": 0.039,
+ "score": 5,
  "block": [
-  "plot repeats 'Amma's House'"
+  "storytelling score 5/10: The episode redundantly loops through finding hidden forged papers and being chased twice within the same room, ending abruptly on an unfinished sentence."
  ],
  "notes": [
   "description lacks the fiction line (added at upload)",
-  "weakest point (6/10): The middle portion suffers from repetitive cat-and-mouse hiding scenes inside the same room that slow down the narrative momentum.",
   "central conflict: property or inheritance"
  ]
 }

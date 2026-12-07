@@ -2,14 +2,15 @@
  "row": "28",
  "series": "நிழல் நிஜமானால்",
  "part": "7",
- "overlap": 0.04,
- "score": 4,
+ "overlap": 0.045,
+ "score": 9,
  "block": [
-  "title promises something the story does not show: The thumbnail claims Iniya is arrested ('கைதான இனியா..!'), but the episode ends during police confrontation and questioning without her actually being arrested.",
-  "storytelling score 4/10: The script awkwardly concludes the episode at line 100 only to restart an alternate version of the police confrontation and cut off mid-sentence at line 108."
+  "name spelt differently: Kathiravan: கதிரவன்/கதீரவன்"
  ],
  "notes": [
+  "template lines: யாருமே எதிர்பார்க்கல, கடைசி வரை பாருங்க",
   "description lacks the fiction line (added at upload)",
+  "weakest point (9/10): The plot's sudden pivot from a property dispute to a high-tech cybercrime accusation feels abrupt and happens too quickly after the initial victory.",
   "central conflict: property or inheritance"
  ]
 }

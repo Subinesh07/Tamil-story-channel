@@ -2,13 +2,10 @@
  "row": "13",
  "series": "மழைச்சாரல் தாத்தா கதைகள்",
  "part": "1",
- "overlap": 0.025,
- "score": 4,
+ "overlap": 0.059,
+ "score": 5,
  "block": [
-  "title promises something the story does not show: The title and thumbnail promise a story about a broken bird and a lost mold, but the script contains a logical error where the mold is found/handled in lines 117-118 and then immediately lost again with a 'where did it go?' reaction in line 119, making the narrative incoherent.",
-  "name spelt differently: காதர்: கதர்/காதர்",
-  "plot repeats 'The Silence That Saved Us'",
-  "storytelling score 4/10: The script suffers from a major continuity error where the 'missing mold' is treated as found in line 117 but then suddenly becomes lost again in line 119 without explanation, confusing the reader."
+  "storytelling score 5/10: The script suffers from a major logical contradiction where sentence 117 states the grandfather already recovered the mold from a thief and stored it, but sentence 119 immediately treats it as missing again."
  ],
  "notes": [
   "template lines: இதெல்லாம் எப்படி ஆரம்பிச்சது, கொஞ்சம் பின்னாடி போவோம்",
