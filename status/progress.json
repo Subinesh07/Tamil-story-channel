@@ -838,6 +838,12 @@
  },
  "events": [
   {
+   "at": "2026-12-07T02:45:24+00:00",
+   "row": "48",
+   "level": "warn",
+   "msg": "Row 48 held by quality control: title promises something the story does not show: The script cuts off mid-sentence at line 106 before the theft accusation is fully made, the iron box is opened, or the promised truth is revealed. | storytell"
+  },
+  {
    "at": "2026-12-06T23:48:30+00:00",
    "row": "50",
    "level": "info",
@@ -1310,12 +1316,6 @@
    "row": "14",
    "level": "info",
    "msg": "Video scheduled on YouTube (4POhBmuELSI)"
-  },
-  {
-   "at": "2026-11-28T00:03:53+00:00",
-   "row": "",
-   "level": "info",
-   "msg": "Row 14: 1 extra Shorts scheduled (next afternoons, 1 PM)"
   }
  ],
  "limits": {
