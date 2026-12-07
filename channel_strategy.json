@@ -8,14 +8,14 @@
     "friendship or romance": 3
   },
   "trending_themes": [
-    "பிறகு",
-    "ஆண்டுகளுக்குப்",
     "முன்னாள்",
-    "ஒரு",
-    "குழந்தையைக்",
-    "கண்டு",
     "மனைவி",
-    "கணவன்"
+    "குழந்தையைக்",
+    "கணவன்",
+    "பக்கத்து",
+    "நாட்டு",
+    "ராணிக்கு",
+    "பறவை"
   ],
   "engagement_push": false,
   "history": [
@@ -81,6 +81,12 @@
       "date": "2026-12-06",
       "changes": [
         "Story writer will lean towards these popular themes (ideas only): பிறகு, ஆண்டுகளுக்குப், முன்னாள், ஒரு, குழந்தையைக், கண்டு, மனைவி, கணவன்"
+      ]
+    },
+    {
+      "date": "2026-12-07",
+      "changes": [
+        "Story writer will lean towards these popular themes (ideas only): முன்னாள், மனைவி, குழந்தையைக், கணவன், பக்கத்து, நாட்டு, ராணிக்கு, பறவை"
       ]
     }
   ]
