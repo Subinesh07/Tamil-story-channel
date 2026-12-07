@@ -2,15 +2,15 @@
  "row": "19",
  "series": "அம்மாவின் வீடு",
  "part": "1",
- "overlap": 0.036,
- "score": 8,
+ "overlap": 0.052,
+ "score": 5,
  "block": [
-  "plot repeats 'The Root's Silent Tear'"
+  "title promises something the story does not show: The description promises events occurring after signing the house papers, but the script abruptly cuts off right as Sundar enters with the documents before any signing or twist takes place.",
+  "storytelling score 5/10: The pacing drags due to repetitive emotional monologues, and the episode abruptly cuts off mid-sentence at line 112 without resolving the main conflict promised in the title and description."
  ],
  "notes": [
   "template lines: இதெல்லாம் எப்படி ஆரம்பிச்சது, கொஞ்சம் பின்னாடி போவோம்",
   "description lacks the fiction line (added at upload)",
-  "weakest point (8/10): The shift from Kamakshi's internal emotional turmoil to the explicit reveal of Priya's phone call is too abrupt and lacks a natural bridge.",
   "central conflict: property or inheritance"
  ]
 }

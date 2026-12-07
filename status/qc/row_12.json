@@ -2,16 +2,16 @@
  "row": "12",
  "series": "அலெட்சாண்டர்: ஒரு மாமனிதன்",
  "part": "1",
- "overlap": 0.024,
- "score": 7,
+ "overlap": 0.041,
+ "score": 4,
  "block": [
-  "name spelt differently: அலெக்சாண்டர்: அலெக்சாண்டர்/அலெட்சாண்டர்"
+  "name spelt differently: அலெக்சாண்டர்: அலெக்சாண்டர்/அலெட்சாண்டர்",
+  "storytelling score 4/10: The script suffers from severe chronological repetition by depicting King Philip's death twice in separate sections, and it abruptly cuts off mid-sentence at line 118."
  ],
  "notes": [
   "template lines: இதெல்லாம் எப்படி ஆரம்பிச்சது, கொஞ்சம் பின்னாடி போவோம்",
   "off the channel theme (real lives)",
   "description lacks the fiction line (added at upload)",
-  "weakest point (7/10): The chronological flow is disjointed as it jumps between the Persian campaign and the past (childhood/Philip's death) without clear narrative transitions.",
   "central conflict: education or career"
  ]
 }

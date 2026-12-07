@@ -2,15 +2,13 @@
  "row": "11",
  "series": "நிழல் நிஜமானால்",
  "part": "2",
- "overlap": 0.028,
+ "overlap": 0.053,
  "score": 8,
- "block": [
-  "plot repeats 'The Root's Silent Tear'"
- ],
+ "block": [],
  "notes": [
   "template lines: இதெல்லாம் எப்படி ஆரம்பிச்சது, கொஞ்சம் பின்னாடி போவோம்",
   "description lacks the fiction line (added at upload)",
-  "weakest point (8/10): The transition from the garden incident to the morning medical examination feels rushed, lacking a bridge to show how the antagonist successfully manipulated the doctor's visit on such short notice.",
+  "weakest point (8/10): The mother's extreme gullibility and immediate acceptance of the insanity claim without questioning why the uncle is calling a doctor in the middle of the night feels forced.",
   "central conflict: property or inheritance"
  ]
 }

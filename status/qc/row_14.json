@@ -2,15 +2,14 @@
  "row": "14",
  "series": "நிழல் நிஜமானால்",
  "part": "3",
- "overlap": 0.023,
- "score": 7,
+ "overlap": 0.044,
+ "score": 5,
  "block": [
-  "plot repeats 'The Root's Silent Tear'"
+  "storytelling score 5/10: There is a severe first-person perspective glitch in sentence 89 where protagonist Iniya refers to herself in the third person ('நானும் இனியாவும்')."
  ],
  "notes": [
   "template lines: இதெல்லாம் எப்படி ஆரம்பிச்சது, கொஞ்சம் பின்னாடி போவோம்",
   "description lacks the fiction line (added at upload)",
-  "weakest point (7/10): The pacing feels repetitive with the protagonist internally debating the same facts multiple times, which slows down the tension during the critical confrontation scene.",
   "central conflict: property or inheritance"
  ]
 }

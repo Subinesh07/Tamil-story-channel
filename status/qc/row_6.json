@@ -2,15 +2,15 @@
  "row": "6",
  "series": "கடலும் காடும் கோயிலும்",
  "part": "1",
- "overlap": 0.019,
- "score": 8,
+ "overlap": 0.034,
+ "score": 4,
  "block": [
-  "name spelt differently: பால்: பாலு/பால்"
+  "title promises something the story does not show: The thumbnail ribbon promises that someone is following them ('யாரோ பின்னாடியே வராங்க!'), but no pursuer or antagonist appears in this episode.",
+  "storytelling score 4/10: The episode rushes from the grandmother's death straight to finding the copper box in a single episode without build-up, and the script abruptly cuts off mid-sentence at line 129."
  ],
  "notes": [
   "off the channel theme (adventure)",
   "description lacks the fiction line (added at upload)",
-  "weakest point (8/10): The physical effort and dialogue during the retrieval of the box from the tree hollow is slightly repetitive and slows down the pacing of the climax.",
   "central conflict: hidden past or identity"
  ]
 }

@@ -1,43 +1,43 @@
-# Weekly monetization-risk report – 02 Dec 2026
+# Weekly monetization-risk report – 07 Dec 2026
 
 ## What changed
 
-- QC: name check flags only genuinely different spellings (not honorifics, case endings, English)
-- AI disclosure record per video (rule, style era, decision), weekly audit uses it
-- Weekly monetization audit (risks, decisions, catalogue judged on originality/quality/audience value/watch share)
-- Editorial review stage: script approval before credits, finished videos held private until approved; approve keeps AI label; இனியா in all scripts
-- Six-dimension story diversity tracker, permanent production log, asset licence record, upload inventory
-- Quality control gate before voicing (template lines, plot overlap, names, title truth, editor score) + clothing rule in picture check
-- One spelling for the heroine (இனியா) in titles/descriptions; rename mode
-- AI label check for every upload (ailabel mode)
-- Music: original themes per genre/series (drama, village, mystery, hopeful), made from scratch with full rights
-- Originality: series must differ in central conflict; park 2 more ancestral-house series (family-8, family-9)
-- One picture style for everything: StyleGate on every provider, thumbnail style built from the house style, stored thumb prompts cleaned
-- Thumb A/B: remaking designs keeps the running test
-- Thumbnails: no centre line, real-photo look (no cartoon), redo uses story pictures
-- Thumb A/B: badge below the series ribbon
-- Row 24 (Part 4): undo wrong replacement, keep rA3FXTwsvw4
-- Replaced video: only remake its first Short
-- Replace one picture in an uploaded video (voice + other pictures reused)
-- compile.yml: fix input order
-- Full story gets 2 Shorts (Part 1 hook + middle part), no credits; shorts_only run
-- Rows 25, 28: picture text gets each person's real look back (was 'simple clothes')
-- Clothes words: plurals count (shirts)
-- Pictures: men never left without clothes words (Part 5 drew men in sarees)
-- Full story: cut each part at its exact story start/end from the producing run's saved timing file (listening only as fallback)
-- Full story cut: also find where each part's own outro starts (its known closing lines / fiction line)
-- Full story cut: accept a weaker last-sentence match when the sentence before it is heard just before; shorter listening windows
+- Compile: odd tail cut -> keep the part uncut at the end instead of skipping the series
+- Compile: accept last-sentence matches from 0.35; if a part's end is not heard keep it uncut instead of skipping the series
+- Row 40 unblocked: merged/QC markers survive picture pauses, merged rows also recognised via merged_into; compile accepts outros from 4 s (family-1 Part 5 has 6.5 s)
+- Rewrite 49-52 (all used an old box as the secret)
+- Rotate the story's secret object (4 of 5 new stories used an old box)
+- Owner 6 Dec: delete unmade standalone scripts 37, 48-51 (rewrite with research rules); series endings 40, 44, 47 kept
+- Bright picture style (owner 6 Dec: pictures too dark): well-lit, soft even light, light backgrounds, lamp-lit nights; old dark style text stripped from stored prompts; fix full-style check
+- Trending themes: drop filler words
+- Competitor themes: drop filler words
+- Story research round 2: first-person narration (1 in 3), awareness + old-age-home story types, learning loop (story type/narration -> retention, best types favoured), family-only competitor tracking
+- family-12 (அப்பாவின் பழைய டயரி): parts 39,45,46 merged into one full story (row 47) for 12 Dec 4 PM; series done
+- Relatable family drama for 55+ viewers: new brief, 10 rotating story types, real-life detail rules, spike map; relax 2 Dec light-only caps
+- Writing runs get their own queue so GitHub stops dropping them
+- Row 40 back to pending
+- Never lose written stories again: row-by-row merge driver for stories.csv in every workflow (two writing runs lost their stories to push conflicts); refused voice key (403) now skips to the next key; VOICE_API_KEY_3 moved last (its project has no billing)
+- Full-story builds: faster decode check for long videos (full decode took ~1 h) and 355-min job limit (row 40 hit the 4 h limit at the last step)
+- Picture check v7: per-person gender/clothes question; any picture not confirmed free of men in women's clothing is rejected (owner saw men in sarees again)
+- Use owner's billed Leda key VOICE_API_KEY_3 first (owner 6 Dec); free keys stay as backup
+- Owner 6 Dec: zero cost - full stories ~25 min (2850-3300 words, 58-68 pictures) so one fits the free daily credits
+- Row 35 (இதயத்தின் தையல் P1) stays published as made (owner: already-scheduled parts post as they are)
+- Owner 6 Dec: full stories only from Monday. Every day is a full-story day; merge_parts.py joins unpublished parts into one full video; இதயத்தின் தையல் parts 1-3 merged into row 40 (8 Dec 4 PM)
+- Publish times from our own Studio heatmap (6 Dec): 4 PM Mon-Sat, 11 AM Sun, full-story compilations noon; Shorts stay 7:30 PM
+- Stop stock-line blocks at the source: writer prompt no longer suggests the banned hook; fixed stock lines in rows 34/37; after one rewrite, editor-model-only objections no longer stall a day (rule checks still block)
+- Row 29 (நிழல் நிஜமானால் P8 finale): replaced the one stock hook line; rest of script reviewed by hand - QC complaints were not in the text; qc_ok
 
 ## What remains risky
 
-- no new risk found
+- 8 public uploads not yet in the AI disclosure record (status/disclosure.md): ysWSnnnTehU, dkhpdEC1UHM, KEhQRK7kOgA, b7d6EYAE8o4, rBgTCbwZG0U, oB6LFIrjXTE, Og4eZu-CVBk, yO5S5hLzEZY - check 'AI use' in Studio
 
 ## Needs your decision
 
-- Old video: காட்டுக்குள் மாட்டிய 4 பேரின் தவிப்பு! 400 வருஷ இரகசியம (VI0JCda2iDI) - off-theme and little watch time: consider private (owner decides)
-- Old video: சென்னிமலை கிராமத்து மணி சத்தம்... நள்ளிரவு 12 மணிக்கு ந (aT5rP36PJNc) - off-theme and little watch time: consider private (owner decides)
-- Old video: மண்ணில் செய்த பறவை உடைந்தது… ஊரே தேடும்… - review: improve or replace (owner decides)
-- Old video: சித்தப்பாவின் சதி... நடுத்தெருவில் நின்ற இனியா!… - review: improve or replace (owner decides)
+- Old video: பாட்டி கொடுத்த பனை ஓலை ரகசியம்… மர நடுவுல மறைஞ்சிருந்த… (cQ3rhliRRpU) - review: improve or replace (owner decides)
+- Old video: டூம்ஸ்டே 😱 7 நாள்ல உலகமே இருட்டாகும்! மீரா கண்டுபிடிச்ச (I-sDuTRqbpw) - off-theme and little watch time: consider private (owner decides)
+- Old video: 20 வயதில் ராஜாவான அலெக்சாண்டர்: 48,000… - off-theme and little watch time: consider private (owner decides)
+- Old video: டூம்ஸ்டே 😱 மலையிலிருந்து தப்பித்த மீரா! 6 நாளில் அழியும (zhaPl2ODEPA) - off-theme and little watch time: consider private (owner decides)
+- Old video: போன பகுதியில என்ன ஆச்சு? இனியாவை மிரட்டிய… - review: improve or replace (owner decides)
 - 5 scripts/videos wait for your approval (status/review/README.md)
 
 Full details: status/catalogue_audit.md, status/diversity.md, status/production_log.csv, ASSETS_LICENCES.md, status/disclosure.md
