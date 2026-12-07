@@ -805,6 +805,31 @@
     "state": "done",
     "note": "written; style [9, 9, 10], 2 logic problems fixed, foreign letters checked",
     "at": "2026-12-07T05:23:10+00:00"
+   },
+   "voice": {
+    "state": "done",
+    "note": "Leda voice ready, listening check and click check passed",
+    "at": "2026-12-07T15:31:35+00:00"
+   },
+   "pictures": {
+    "state": "done",
+    "note": "50 pictures, all real and different",
+    "at": "2026-12-07T15:42:01+00:00"
+   },
+   "video": {
+    "state": "done",
+    "note": "21.6 min, quality check passed",
+    "at": "2026-12-07T15:54:08+00:00"
+   },
+   "short": {
+    "state": "done",
+    "note": "Short xl4S-sxOFb4 scheduled 30 min after the video",
+    "at": "2026-12-07T17:50:27+00:00"
+   },
+   "upload": {
+    "state": "done",
+    "note": "https://youtu.be/gnpaUwUiRUA scheduled 2026-12-09T16:00",
+    "at": "2026-12-07T17:54:07+00:00"
    }
   },
   "49": {
@@ -837,6 +862,24 @@
   }
  },
  "events": [
+  {
+   "at": "2026-12-07T17:54:07+00:00",
+   "row": "48",
+   "level": "info",
+   "msg": "Video scheduled on YouTube (gnpaUwUiRUA)"
+  },
+  {
+   "at": "2026-12-07T17:52:39+00:00",
+   "row": "",
+   "level": "info",
+   "msg": "Row 48: 1 extra Shorts scheduled (next afternoons, 1 PM)"
+  },
+  {
+   "at": "2026-12-07T14:00:44+00:00",
+   "row": "48",
+   "level": "warn",
+   "msg": "Row 48 published despite editor notes: title promises something the story does not show: The script ends on a cliffhanger without actually revealing the 12 crore property document or the 'shocking truth' promised in the title. | plot repeat"
+  },
   {
    "at": "2026-12-07T05:35:37+00:00",
    "row": "52",
@@ -1298,29 +1341,11 @@
    "row": "22",
    "level": "error",
    "msg": "FAILED: Not uploading: Whisper heard English in the finished video at 1:46"
-  },
-  {
-   "at": "2026-11-28T15:09:43+00:00",
-   "row": "29",
-   "level": "info",
-   "msg": "Story written: போலீஸ் ஸ்டேஷனில் திடீர் திருப்பம்! - நிழல் நிஜமானால் இறுதிப் பகுதி | நிழல் நிஜமா"
-  },
-  {
-   "at": "2026-11-28T15:09:06+00:00",
-   "row": "28",
-   "level": "info",
-   "msg": "Story written: வீட்டை இடிக்க வந்த புல்டோசர்... இனியாவுக்கு காத்திருந்த பெரிய அதிர்ச்சி! | நிழல்"
-  },
-  {
-   "at": "2026-11-28T07:13:57+00:00",
-   "row": "22",
-   "level": "warn",
-   "msg": "Paused: voice check could not run (gemini-3.5-flash HTTP 429); will retry next run"
   }
  ],
  "limits": {
   "cloudflare": {
-   "blocked_at": "2026-12-06T04:54:40+00:00",
+   "blocked_at": "2026-12-07T15:38:11+00:00",
    "worked_at": "2026-12-06T20:54:46+00:00",
    "note": "Cloudflare daily free allowance used up (HTTP 429: {\"errors\":[{\"message\":\"AiError: AiError: you have used up your daily free allocation of 10,000 neur",
    "last_reset_seen": "2026-12-06T20:54:46+00:00"
@@ -1330,13 +1355,13 @@
    "note": "Pollinations free allowance used up"
   },
   "leda": {
-   "worked_at": "2026-12-06T04:53:41+00:00"
+   "worked_at": "2026-12-07T15:30:50+00:00"
   },
   "cloudflare_2": {
-   "worked_at": "2026-12-05T20:56:48+00:00",
+   "worked_at": "2026-12-07T15:38:17+00:00",
    "blocked_at": "2026-12-06T04:54:41+00:00",
    "note": "Cloudflare daily free allowance used up (HTTP 429: {\"errors\":[{\"message\":\"AiError: AiError: you have used up your daily free allocation of 10,000 neur",
-   "last_reset_seen": "2026-12-02T05:44:57+00:00"
+   "last_reset_seen": "2026-12-07T15:38:17+00:00"
   }
  },
  "community": {
@@ -1578,6 +1603,17 @@
     "அவருக்கு உடம்பு சரியில்லையா?"
    ],
    "at": "2026-12-06T22:51:28+00:00"
+  },
+  "48": {
+   "post": "🌙 ₹12 கோடி பத்திரம் வைத்திருந்த வாட்ச்மேன் அப்பா! அதிர்ச்சி உண்மை!\n\nசொந்த அப்பாவை திருடன் சொன்ன மகன்... அடுத்து நடந்த அதிர்ச்சி சம்பவம் என்ன?\nகிரஹப்பிரவேசத்துல அவமானப்பட்ட வாட்ச்மேன் அப்பாவோட உண்மை முகம் என்ன?\nஅந்த மஞ்சள் கவர் எப்படி மொத்த குடும்பத்தோட விதியை மாத்துச்சுன்னு பாருங்க!\n\n▶️ https://youtu.be/gnpaUwUiRUA\n⏰ சாயங்காலம் 4 மணிக்கு – நிலா கதைகள்\n#நிலாகதைகள் #TamilStory",
+   "poll": "🗳️ அந்த மஞ்சள் கவர்ல உண்மையாவே என்ன இருந்திருக்கும்?",
+   "options": [
+    "12 கோடி சொத்து பத்திரம்",
+    "பழைய கடன் பத்திரம்",
+    "மகன் பெயரில் எழுதிய பத்திரம்",
+    "ஒரு பெரிய ரகசிய கடிதம்"
+   ],
+   "at": "2026-12-07T17:54:06+00:00"
   }
  }
 }

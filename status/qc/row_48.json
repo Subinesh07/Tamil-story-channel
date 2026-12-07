@@ -2,13 +2,14 @@
  "row": "48",
  "series": "தமிழ் குடும்ப கதைகள்",
  "part": "6",
- "overlap": 0.033,
- "score": 4,
+ "overlap": 0.041,
+ "score": 6,
  "block": [
-  "title promises something the story does not show: The script cuts off mid-sentence at line 106 before the theft accusation is fully made, the iron box is opened, or the promised truth is revealed.",
-  "storytelling score 4/10: The script cuts off abruptly mid-sentence at line 106 without reaching the climax or resolving the plot promises made in the title and thumbnail."
+  "title promises something the story does not show: The script ends on a cliffhanger without actually revealing the 12 crore property document or the 'shocking truth' promised in the title.",
+  "plot repeats 'Stitches of the Heart'"
  ],
  "notes": [
-  "description lacks the fiction line (added at upload)"
+  "description lacks the fiction line (added at upload)",
+  "weakest point (6/10): The story cuts off abruptly before fulfilling the primary hook of the title regarding the 12 crore document and the father's hidden status."
  ]
 }
