@@ -863,6 +863,12 @@
  },
  "events": [
   {
+   "at": "2026-12-08T03:43:41+00:00",
+   "row": "49",
+   "level": "warn",
+   "msg": "Row 49 held by quality control: plot repeats 'Amma's House'"
+  },
+  {
    "at": "2026-12-07T21:02:37+00:00",
    "row": "",
    "level": "info",
@@ -1335,12 +1341,6 @@
    "row": "",
    "level": "info",
    "msg": "Row 22: 1 extra Shorts scheduled (next afternoons, 1 PM)"
-  },
-  {
-   "at": "2026-11-28T17:08:14+00:00",
-   "row": "23",
-   "level": "warn",
-   "msg": "Paused: voice check could not run (gemini-3.5-flash HTTP 503); will retry next run"
   }
  ],
  "limits": {

@@ -39,7 +39,7 @@ One story a day (time varies by weekday) + Doomsday Sat/Sun 11 AM, IST. Updated 
 | 2026-12-09 | 48 | The Security Guard Father's Secret Document | done | [gnpaUwUiRUA](https://youtu.be/gnpaUwUiRUA) |
 | 2026-12-09 | 32 | The Root's Silent Tear - Part 3: The Unspoken Debt | The Root's Silent Tear Part 3 | parked |  |
 | 2026-12-10 | 38 | Stitches of the Heart - Part 3 | Stitches of the Heart Part 3 | parked |  |
-| 2026-12-10 | 49 | Pushed to the Hall in Her Own House: The Bank Passbook Twist | pending |  |
+| 2026-12-10 | 49 | Pushed to the Hall in Her Own House: The Bank Passbook Twist | needs_fix |  |
 | 2026-12-10 | 33 | The Silence That Saved Us - Part 1 | The Silence That Saved Us Part 1 | parked |  |
 | 2026-12-11 | 34 | The Mystery of the Village Lantern | Malaichaaral Grandfather Stories Part 3 | parked |  |
 | 2026-12-11 | 44 | The Mystery of the Village Lantern | Malaichaaral Grandfather Stories – Full Story | pending |  |
@@ -54,4 +54,4 @@ One story a day (time varies by weekday) + Doomsday Sat/Sun 11 AM, IST. Updated 
 | 2027-01-23 | 45 | Appa's Forgotten Journal Part 2: The Ghost from the Past | Appa's Forgotten Journal Part 2 | parked |  |
 | 2027-01-24 | 46 | Appa's Forgotten Journal: The Final Verse | Appa's Forgotten Journal Part 3 | parked |  |
 
-Pending stories: **6** ⚠️ below 10, the Generate stories workflow will top this up.
+Pending stories: **5** ⚠️ below 10, the Generate stories workflow will top this up.
