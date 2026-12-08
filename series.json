@@ -873,6 +873,21 @@
       "premise_en": "Standalone emotional family stories, a new family every week.",
       "characters": [],
       "arc": []
+    },
+    {
+      "id": "golden-1",
+      "genre": "family emotional",
+      "status": "done",
+      "parts_total": 1000,
+      "parts_done": 1,
+      "so_far": [
+        "Thangam, a 62-year-old widow, is slowly pushed to the hall of her own house by her son and daughter-in-law, facing everyday disrespect. Her late husband had quietly registered the property using an old bank account and fixed deposit known only to Thangam. When the children try to legally chase her out, she produces the documents and bank passbook. The children realize their mistake, apologize tearfully, and a warm family reconciliation follows."
+      ],
+      "title_ta": "தமிழ் குடும்ப கதைகள்",
+      "title_en": "Tamil Family Stories",
+      "premise_en": "Standalone emotional family stories, a new family every week.",
+      "characters": [],
+      "arc": []
     }
   ]
 }
