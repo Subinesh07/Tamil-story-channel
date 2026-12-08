@@ -870,6 +870,12 @@
  },
  "events": [
   {
+   "at": "2026-12-08T19:49:25+00:00",
+   "row": "",
+   "level": "info",
+   "msg": "Row 29: new thumbnail tried (44 views vs average 106)"
+  },
+  {
    "at": "2026-12-08T06:17:02+00:00",
    "row": "53",
    "level": "info",
@@ -1342,12 +1348,6 @@
    "row": "23",
    "level": "info",
    "msg": "Video scheduled on YouTube (e5vyQkVhD2s)"
-  },
-  {
-   "at": "2026-11-29T00:56:51+00:00",
-   "row": "",
-   "level": "info",
-   "msg": "Row 23: 1 extra Shorts scheduled (next afternoons, 1 PM)"
   }
  ],
  "limits": {
