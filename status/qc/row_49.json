@@ -2,13 +2,11 @@
  "row": "49",
  "series": "தமிழ் குடும்ப கதைகள்",
  "part": "1",
- "overlap": 0.041,
- "score": 8,
- "block": [
-  "plot repeats 'Amma's House'"
- ],
+ "overlap": 0.033,
+ "score": 6,
+ "block": [],
  "notes": [
   "description lacks the fiction line (added at upload)",
-  "weakest point (8/10): The narrative stops abruptly at line 104 right as the major secret is about to be revealed, cutting off the climax mid-action."
+  "weakest point (6/10): The script cuts off mid-sentence at line 122 without reaching a natural cliffhanger or completing the episode's scene."
  ]
 }
