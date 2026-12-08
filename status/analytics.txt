@@ -1,36 +1,36 @@
-Updated 2026-12-07
+Updated 2026-12-08
 
-⏱️ Watch hours (all time): 106.2 / 4000  (2.7%)
-⏱️ Watch hours (last 28 days, what YouTube counts): 106.2
-👀 Views: 8910 | average view time 1:12
-👥 Subscribers gained 30, lost 2
+⏱️ Watch hours (all time): 110.4 / 4000  (2.8%)
+⏱️ Watch hours (last 28 days, what YouTube counts): 110.4
+👀 Views: 9573 | average view time 1:11
+👥 Subscribers gained 31, lost 2
 
 📺 Per video: views | watch h | avg view | % watched
-  காட்டுக்குள் மாட்டிய 4 பேரின் தவிப்பு! 400 வர | 1011 | 4.2h | 0:20 | 38%
+  காட்டுக்குள் மாட்டிய 4 பேரின் தவிப்பு! 400 வர | 1012 | 4.2h | 0:20 | 38%
   அப்பா எழுதிய அந்த ஒரு வார்த்தை | 736 | 9.3h | 3:33 | 24%
   அம்மாவை வீட்டை விட்டு வெளியேற்றிய மகன்: 4வது  | 592 | 3.0h | 0:24 | 41%
-  20 வருட ரகசியக் கடன் பத்திரம்… துரோகியின் முக | 565 | 1.0h | 0:09 | 15%
+  20 வருட ரகசியக் கடன் பத்திரம்… துரோகியின் முக | 567 | 1.0h | 0:09 | 15%
   அம்மாவை வீட்டை விட்டு வெளியேற்றிய மகன்: 4வது  | 543 | 2.6h | 0:22 | 36%
+  மாமரம் யாருக்கு? தாதா பாட்டி சொன்ன ரகசியம்… அ | 514 | 1.2h | 0:14 | 23%
   20 வயதில் ராஜாவான அலெக்சாண்டர்: 48,000 வீரர்க | 507 | 3.4h | 0:45 | 84%
   மகனும் மருமகளும் போட்ட பிளான்.. காமாட்சி பாட் | 418 | 2.3h | 0:35 | 63%
   சொத்துக்காக போலி ஆவணம்? இனியா கண்டுபிடித்த அத | 409 | 1.0h | 0:14 | 28%
-  63 வயசு அம்மாவை ஏமாற்றிய… | அம்மாவின் வீடு –  | 366 | 40.8h | 7:03 | 15%
-  டூம்ஸ்டே 😱 மலையிலிருந்து தப்பித்த மீரா! 6 நாள | 303 | 0.5h | 0:12 | 22%
+  63 வயசு அம்மாவை ஏமாற்றிய… | அம்மாவின் வீடு –  | 372 | 42.9h | 7:21 | 15%
+  டூம்ஸ்டே 😱 மலையிலிருந்து தப்பித்த மீரா! 6 நாள | 305 | 0.5h | 0:11 | 22%
+  20 வருட ரகசியக் கடன் பத்திரம்… துரோகியின் முக | 285 | 0.4h | 0:11 | 18%
   63 வயசு அம்மாவை ஏமாற்றிய மகன்.. அந்த வீட்டின் | 271 | 0.9h | 0:18 | 33%
-  20 வருட ரகசியக் கடன் பத்திரம்… துரோகியின் முக | 253 | 0.3h | 0:09 | 15%
-  அம்மாவுக்குத் தெரியாத அந்த ரகசியம் | 233 | 8.6h | 3:04 | 15%
+  அம்மாவுக்குத் தெரியாத அந்த ரகசியம் | 236 | 8.6h | 3:04 | 15%
   பாட்டி கொடுத்த பனை ஓலை ரகசியம்… மர நடுவுல மறை | 232 | 3.6h | 1:24 | 7%
-  அப்பா மறைச்சு வச்ச அந்த உயில்… இனியா கண்டுபிட | 222 | 5.0h | 2:15 | 12%
 
 📉 Viewers still watching at 10% / 25% / 50% / 75% of the video:
-  8UAOaEqCF5E: retention not available yet (<HttpError 500 when requesting https://youtubeanalytics.goog)
+  காட்டுக்குள் மாட்டிய 4 பேரின் தவிப்பு! 400 வர: 101% / 43% / 26% / 20%
   அப்பா எழுதிய அந்த ஒரு வார்த்தை: 30% / 28% / 24% / 17%
   அம்மாவை வீட்டை விட்டு வெளியேற்றிய மகன்: 4வது : 94% / 45% / 31% / 27%
 
-🚦 Where views come from (last 28 days): SHORTS 5665, SUBSCRIBER 1286, RELATED_VIDEO 1062, YT_SEARCH 488, YT_CHANNEL 235, YT_OTHER_PAGE 62
+🚦 Where views come from (last 28 days): SHORTS 6210, SUBSCRIBER 1334, RELATED_VIDEO 1079, YT_SEARCH 534, YT_CHANNEL 241, YT_OTHER_PAGE 62
 
 🧪 Experiment since 2026-11-26 (longer horror, Tamil+English titles, face thumbnails)
    long videos | avg views | avg view time | % watched | subs gained per video
-   before   9 |     181 | 1:52 |   14% | 0.3
-   after   14 |      65 | 2:12 |   18% | 0.3
-   Verdict: ➖ mixed/no clear change: better view time; worse views
+   before   9 |     182 | 1:52 |   14% | 0.3
+   after   16 |      60 | 2:06 |   18% | 0.2
+   Verdict: ❌ NOT WORKING: worse views, subs
