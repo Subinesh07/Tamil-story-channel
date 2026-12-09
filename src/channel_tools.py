@@ -417,6 +417,18 @@ if __name__ == "__main__":
             k: sn[k] for k in ("title", "description", "categoryId", "tags", "defaultLanguage") if k in sn}}).execute()
         print("FIXED", row["video_id"], next_part_line(row))
         sys.exit(0)
+    if len(sys.argv) > 2 and sys.argv[1] == "pladd":   # VID@PID,PID - add one video to given playlists (end)
+        vid, pids = sys.argv[2].split("@")
+        yt = _yt()
+        for pid in pids.split(","):
+            have = yt.playlistItems().list(part="contentDetails", playlistId=pid, maxResults=50).execute()
+            if any(i["contentDetails"]["videoId"] == vid for i in have.get("items", [])):
+                print(pid, "already has", vid)
+                continue
+            yt.playlistItems().insert(part="snippet", body={"snippet": {
+                "playlistId": pid, "resourceId": {"kind": "youtube#video", "videoId": vid}}}).execute()
+            print(pid, "added", vid)
+        sys.exit(0)
     if len(sys.argv) > 1 and sys.argv[1] == "sortplaylists":   # every series playlist in Part 1,2,3... order
         yt, known = _yt(), _load()
         skip = {"முழு கதைகள் – Tamil Full Stories", "தமிழ் குடும்ப கதைகள்", "குடும்ப கதைகள் – Tamil Family Stories"}
