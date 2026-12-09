@@ -888,6 +888,21 @@
       "premise_en": "Standalone emotional family stories, a new family every week.",
       "characters": [],
       "arc": []
+    },
+    {
+      "id": "golden-1",
+      "genre": "family emotional",
+      "status": "done",
+      "parts_total": 1000,
+      "parts_done": 1,
+      "so_far": [
+        "Vasantha, a 63-year-old widow in Velachery, is gradually disrespectfully treated by her son Bhaskar and daughter-in-law Suchitra, who eventually relegate her to sleeping in the living room and attempt to sell the home for ₹1.2 Crore. When a buyer arrives with cash, Vasantha reveals a bank passbook containing legal documents proving her late husband Sivaraman registered the house exclusively in her name along with a fixed deposit of ₹45 Lakhs. Humiliated and regretful, Bhaskar apologizes, and Vasantha reclaims her position and respect in the household."
+      ],
+      "title_ta": "தமிழ் குடும்ப கதைகள்",
+      "title_en": "Tamil Family Stories",
+      "premise_en": "Standalone emotional family stories, a new family every week.",
+      "characters": [],
+      "arc": []
     }
   ]
 }
