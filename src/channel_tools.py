@@ -540,6 +540,23 @@ if __name__ == "__main__":
         yt.videos().update(part="snippet", body={"id": vid, "snippet": body}).execute()
         print("RETITLED", vid, body["title"])
         sys.exit(0)
+    if len(sys.argv) > 2 and sys.argv[1] == "relinkin":   # VID,VID@old>new[@drop line containing this text]
+        parts = sys.argv[2].split("@")
+        vids, (a, b) = parts[0].split(","), parts[1].split(">")
+        drop = parts[2] if len(parts) > 2 else ""
+        yt = _yt()
+        for v in yt.videos().list(part="snippet", id=",".join(vids)).execute().get("items", []):
+            sn = v["snippet"]
+            d = sn.get("description", "").replace(a, b)
+            if drop:
+                d = "\n".join(x for x in d.split("\n") if drop not in x)
+            if d != sn.get("description", ""):
+                body = {k2: sn[k2] for k2 in ("title", "categoryId", "tags", "defaultLanguage", "defaultAudioLanguage")
+                        if k2 in sn}
+                body["description"] = d
+                yt.videos().update(part="snippet", body={"id": v["id"], "snippet": body}).execute()
+                print("RELINKED", v["id"])
+        sys.exit(0)
     if len(sys.argv) > 2 and sys.argv[1] == "rename":   # fix a misspelt name in titles + descriptions: old>new,old2>new
         pairs = [x.split(">") for x in sys.argv[2].split(",")]
         yt = _yt()
