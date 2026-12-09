@@ -27,15 +27,42 @@ DOOMSDAY = [
 ]
 
 
+DECENT_SAMPLES = [   # 9 Dec 2026: the real family face-thumbnail prompt + story scenes with a man and a woman
+    ("family emotional", "", "FACE:A father who avoids looking at his daughter after she gets a medical college seat; daughter Nandhini, 19, holding her admission letter",
+     {"line1": "அப்பா ஏன் இப்படி பண்றாரு…", "line2": "என் வெற்றியை வெறுக்கிறாரா?"}),
+    ("family emotional", "", "FACE:A son who sold his mother's house; mother Revathi, 62, standing outside with a bag",
+     {"line1": "62 வயசுல நடுத்தெருவில் அம்மா…", "line2": "மகன் செய்த துரோகம்!"}),
+    ("family emotional", "", "SCENE:Medium shot from the waist up, Nandhini, 19, surprised with mouth open, showing a letter to her father Selvam, 50, who looks away worried, in their small home in the morning",
+     {"line1": "அப்பாவின் ரகசியம்…", "line2": "கடைசியில் என்ன?"}),
+    ("family emotional", "", "SCENE:Medium shot, Vetri, 28, raising his hand to stop Iniya, 26, who turns back in shock, on a village street in the afternoon",
+     {"line1": "யார் அந்த ஆள்…", "line2": "இனியா கண்டுபிடித்த உண்மை!"}),
+]
+
+
 def main():
     OUT.mkdir(exist_ok=True)
     prov = get_provider()
     import os
-    samples = DOOMSDAY if os.environ.get("SAMPLE") == "doomsday" else SAMPLES
+    samples = {"doomsday": DOOMSDAY, "decent": DECENT_SAMPLES}.get(os.environ.get("SAMPLE"), SAMPLES)
     for i, (genre, part, scene, texts) in enumerate(samples):
         bg = OUT / f"bg_{i}.png"
-        bg.write_bytes(prov.generate(f"{scene}. South Indian setting. {THUMB_STYLE}", seed=4242 + i))
-        prefix = "doomsday" if samples is DOOMSDAY else "thumb"
+        if scene.startswith(("FACE:", "SCENE:")):
+            from characters import DECENT
+            from config import IMAGE_STYLE
+            kind, body = scene.split(":", 1)
+            if kind == "FACE":
+                body = ("Two people standing apart with a clear gap between them, side by side facing the camera, "
+                        "chest-up: on the left the wronged person, surprised and sad, eyes wide open, mouth slightly "
+                        "open; on the right the other person, worried or arguing with a raised hand; natural homely "
+                        "faces, no make-up, bright daylight, light clean background, cheerful colours, decent family "
+                        "TV-serial look, modest traditional clothes; " + body + ". " + THUMB_STYLE)
+            else:
+                body = f"{body}. Rules: {DECENT}. {IMAGE_STYLE}"
+            from image_provider import house_style
+            bg.write_bytes(prov.generate(house_style(body), seed=4242 + i))
+        else:
+            bg.write_bytes(prov.generate(f"{scene}. South Indian setting. {THUMB_STYLE}", seed=4242 + i))
+        prefix = "doomsday" if samples is DOOMSDAY else ("decent" if samples is DECENT_SAMPLES else "thumb")
         path, layout = thumb_v2.make(bg, texts, OUT / f"{prefix}_{i}.jpg", genre, i, part)
         bg.unlink()
         print("made", path, layout)
