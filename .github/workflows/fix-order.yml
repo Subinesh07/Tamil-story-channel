@@ -16,10 +16,6 @@ permissions:
   contents: write
   actions: read
 
-concurrency:
-  group: stories-csv
-  cancel-in-progress: false
-
 jobs:
   fix:
     runs-on: ubuntu-latest
