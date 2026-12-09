@@ -21,6 +21,31 @@ from config import HEIGHT, IMAGE_RETRIES, WIDTH
 log = logging.getLogger(__name__)
 
 
+def brighten_img(img, target=140):
+    """9 Dec 2026 (owner): pictures looked dark, 'like 18+ thumbnails'. Every picture is lifted to a bright,
+    clean daylight look: dark pictures get a gamma lift (shadows opened, highlights kept), a light contrast
+    stretch and a little warmth. Already-bright pictures are left alone."""
+    from PIL import ImageEnhance, ImageOps, ImageStat
+    img = img.convert("RGB")
+    lum = ImageStat.Stat(img.convert("L")).mean[0]
+    if lum < target:
+        # lift BRIGHTNESS only (HSV value channel) so hue stays natural; ease saturation a touch so the lift
+        # does not turn skin orange
+        H, S, V = img.convert("HSV").split()
+        g = max(0.5, min(1.0, (lum / target) ** 0.9))
+        V = ImageOps.autocontrast(V.point([min(255, round(255 * (i / 255) ** g)) for i in range(256)]), cutoff=0.5)
+        S = S.point([round(i * 0.85) for i in range(256)])
+        img = Image.merge("HSV", (H, S, V)).convert("RGB")
+    return img
+
+
+def brighten_png(raw: bytes) -> bytes:
+    img = brighten_img(Image.open(io.BytesIO(raw)))
+    buf = io.BytesIO()
+    img.save(buf, "PNG", optimize=True)
+    return buf.getvalue()
+
+
 def to_png_1280x720(raw: bytes) -> bytes:
     """Cover-fit any image to exactly WIDTHxHEIGHT (crop kept near the top) and return PNG bytes."""
     img = Image.open(io.BytesIO(raw)).convert("RGB")
@@ -29,7 +54,7 @@ def to_png_1280x720(raw: bytes) -> bytes:
     # square pictures (Cloudflare FLUX) cropped to 16:9: keep the TOP part, where heads are.
     # Centre-cropping cut off ~22% of the top and gave 'head cut off' rejections (25 Nov).
     left, top = (img.width - WIDTH) // 2, round((img.height - HEIGHT) * 0.15)
-    img = img.crop((left, top, left + WIDTH, top + HEIGHT))
+    img = brighten_img(img.crop((left, top, left + WIDTH, top + HEIGHT)))
     buf = io.BytesIO()
     img.save(buf, "PNG", optimize=True)
     return buf.getvalue()
@@ -465,7 +490,7 @@ def generate_all(provider, prompts, out_dir, check=True, base_seed=1000, cache_d
                 cached.unlink()
         if cached and cached.exists():
             loaded.add(hashlib.md5(cached.read_bytes()).hexdigest())
-            path.write_bytes(cached.read_bytes())
+            path.write_bytes(brighten_png(cached.read_bytes()))   # pictures saved before 9 Dec were darker
             paths.append(path)
             continue
         if os.environ.get("NO_NEW_ASSETS"):
@@ -544,6 +569,8 @@ def generate_all(provider, prompts, out_dir, check=True, base_seed=1000, cache_d
             else:
                 raise PictureFailed(f"scene {i}: picture could not be made; pausing instead of "
                                     "using a test pattern or a repeated picture")
+        if not isinstance(provider, PlaceholderProvider):
+            data = brighten_png(data)
         path.write_bytes(data)
         if cached and not isinstance(provider, PlaceholderProvider):
             cached.write_bytes(data)

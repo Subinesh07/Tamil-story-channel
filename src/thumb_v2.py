@@ -140,16 +140,18 @@ def badge(d, x, y):
 
 def _prep(bg, horror=False):
     img = Image.open(bg).convert("RGB").resize((WIDTH, HEIGHT))
-    img = ImageEnhance.Contrast(img).enhance(1.25)
-    img = ImageEnhance.Color(img).enhance(1.35 if not horror else 1.1)
-    img = ImageEnhance.Sharpness(img).enhance(1.4)
-    if horror:   # cold blue shadows + red rim
-        tint = Image.new("RGB", img.size, (10, 25, 70))
-        img = Image.blend(img, tint, 0.28)
+    from image_provider import brighten_img
+    img = brighten_img(img, target=150)   # 9 Dec: bright and decent, never a dark "night" look
+    img = ImageEnhance.Contrast(img).enhance(1.08)
+    img = ImageEnhance.Color(img).enhance(1.1)
+    img = ImageEnhance.Sharpness(img).enhance(1.3)
+    if horror:   # light cool tint only
+        tint = Image.new("RGB", img.size, (40, 60, 110))
+        img = Image.blend(img, tint, 0.12)
     return img
 
 
-def _shade(img, top=0.0, bottom=0.0, strength=230):
+def _shade(img, top=0.0, bottom=0.0, strength=150):   # 9 Dec: was 230 (black half), now a light band
     m = Image.new("L", (WIDTH, HEIGHT))
     md = ImageDraw.Draw(m)
     for y in range(HEIGHT):
@@ -198,7 +200,7 @@ def ribbon_top(img, t):
 
 def bottom_heavy(img, t):
     """White setup line + huge yellow reveal stacked at the bottom (classic story-channel look)."""
-    img = _shade(img, bottom=0.55)
+    img = _shade(img, bottom=0.45)
     d = ImageDraw.Draw(img)
     f1 = _fit_line(d, t["line1"], WIDTH - 120, 92, 50)
     lines, f2 = _split_lines(d, t["line2"], WIDTH - 120, 130, 2, 60)

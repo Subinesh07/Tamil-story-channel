@@ -463,7 +463,7 @@ def drama_thumbnail(row, provider, work, out_path, n):
                 "words ending ..! or ?\", \"ribbon\": \"optional 3-5 word shocking contrast or empty\", "
                 "\"title\": \"horror only: 1-3 word title else empty\", \"tagline\": \"horror only: 4-7 word clue "
                 "tagline else empty\", \"scene\": \"English: a 'how is this possible?' picture; split before/after "
-                "for family stories, dark scene with a clue for horror; characters, positions, strong emotions\"}"
+                "for family stories, a bright scene with a clue for horror; characters, positions, clear emotions; decent and family-friendly\"}"
                 "\n\n" + story, want_json=True, max_tokens=1500, rounds=1)
             texts = {k: d.get(k, "") for k in ("line1", "line2", "ribbon", "title", "tagline")}
             prompt = f"{d['scene']}. South Indian setting. {THUMB_STYLE}"
@@ -477,13 +477,14 @@ def drama_thumbnail(row, provider, work, out_path, n):
     if prompt and (row.get("publish_at") or "")[:10] >= EXPERIMENT_START:   # face thumbnails (experiment)
         if (row.get("genre") or "").startswith("family"):
             # family drama (Tamil serial / mamiyar-marumagal channels): the CONFLICT in two faces, warm light
-            prompt = ("Two faces in big close-up: on the left the wronged person, eyes wet with tears and hurt; "
-                      "on the right the person who wronged them, cold or angry, slightly smaller; warm indoor home "
-                      "light, simple dark background, bright clear colours; " + prompt)
+            prompt = ("Two faces in big close-up: on the left the wronged person, sad and hurt; on the right the "
+                      "other person, stern or worried, slightly smaller; bright daylight, light clean background, "
+                      "cheerful clear colours, decent family TV-serial look, modest traditional clothes; " + prompt)
         else:
             face = "terrified, eyes wide with fear" if row.get("genre") in ("horror", "doomsday") else "shocked"
             prompt = (f"ONE main character's face in a huge close-up filling about half the frame, {face}, "
-                      f"looking towards the viewer, background dark and simple; " + prompt)
+                      f"looking towards the viewer, bright well-lit face, light simple background, decent "
+                      f"family-friendly look; " + prompt)
         try:   # same fixed faces and clothes as inside the video
             import series as S
             from characters import fixed_cards, story_prompt
