@@ -463,7 +463,7 @@ def drama_thumbnail(row, provider, work, out_path, n):
                 "words ending ..! or ?\", \"ribbon\": \"optional 3-5 word shocking contrast or empty\", "
                 "\"title\": \"horror only: 1-3 word title else empty\", \"tagline\": \"horror only: 4-7 word clue "
                 "tagline else empty\", \"scene\": \"English: a 'how is this possible?' picture; split before/after "
-                "for family stories, dark scene with a clue for horror; characters, positions, strong emotions\"}"
+                "for family stories, a bright scene with a clue for horror; characters, positions, clear emotions; decent and family-friendly\"}"
                 "\n\n" + story, want_json=True, max_tokens=1500, rounds=1)
             texts = {k: d.get(k, "") for k in ("line1", "line2", "ribbon", "title", "tagline")}
             prompt = f"{d['scene']}. South Indian setting. {THUMB_STYLE}"
@@ -477,13 +477,18 @@ def drama_thumbnail(row, provider, work, out_path, n):
     if prompt and (row.get("publish_at") or "")[:10] >= EXPERIMENT_START:   # face thumbnails (experiment)
         if (row.get("genre") or "").startswith("family"):
             # family drama (Tamil serial / mamiyar-marumagal channels): the CONFLICT in two faces, warm light
-            prompt = ("Two faces in big close-up: on the left the wronged person, eyes wet with tears and hurt; "
-                      "on the right the person who wronged them, cold or angry, slightly smaller; warm indoor home "
-                      "light, simple dark background, bright clear colours; " + prompt)
+            # 9 Dec: never a man close behind a woman - two people stand apart, side by side, clear gap between
+            prompt = ("Two people standing apart with a clear gap between them, side by side facing the camera, "
+                      "chest-up: on the left the wronged person, surprised and sad, eyes wide open, mouth slightly "
+                      "open; on the right the other person, worried or arguing with a raised hand; natural homely "
+                      "faces, no make-up, bright daylight, light clean background, cheerful colours, decent family "
+                      "TV-serial look, modest traditional clothes; " + prompt)
         else:
-            face = "terrified, eyes wide with fear" if row.get("genre") in ("horror", "doomsday") else "shocked"
+            face = ("scared, eyes wide, hands on cheeks" if row.get("genre") in ("horror", "doomsday")
+                    else "shocked, eyes wide, mouth open")
             prompt = (f"ONE main character's face in a huge close-up filling about half the frame, {face}, "
-                      f"looking towards the viewer, background dark and simple; " + prompt)
+                      f"looking towards the viewer, bright well-lit face, light simple background, decent "
+                      f"family-friendly look; " + prompt)
         try:   # same fixed faces and clothes as inside the video
             import series as S
             from characters import fixed_cards, story_prompt
@@ -656,15 +661,24 @@ def main():
         ST.stage(row["id"], "script", "waiting", "owner approval needed")
         return 0
     # quality control before any voice or picture credit is spent (originality, names, title truth, quality)
-    if not args.test and not row.get("video_id") and not any(k in (row.get("fail_reason") or "") for k in ("qc_ok", "merged:")) \
+    if not args.test and not row.get("video_id") and "qc_ok" not in (row.get("fail_reason") or "") \
             and not any(f"merged_into:{row['id']}" in (r.get("fail_reason") or "") for r in rows) \
             and not row.get("merged_from"):
         import qc
         if not qc.gate(row):
             return 0
+    # merged full stories skip the per-part QC above, but the joined story must still play in order
+    if not args.test and not row.get("video_id") and "merged:" in (row.get("fail_reason") or "") \
+            and "order_ok" not in (row.get("fail_reason") or ""):
+        import qc
+        if not qc.order_gate(row):
+            return 0
+        from stories import update_row as _ur
+        row["fail_reason"] = (row.get("fail_reason", "") + " order_ok").strip()
+        _ur(row["id"], fail_reason=row["fail_reason"])
     keep = " needs_approval" if os.environ.get("HOLD_FOR_APPROVAL") else ""   # survives pauses / retries
     import re as _re   # merge / QC markers must survive pauses too (6 Dec: losing them re-ran QC on a merged row)
-    keep += "".join(" " + m for m in _re.findall(r"merged:[\d,]+|qc_ok|script_ok", row.get("fail_reason") or "")
+    keep += "".join(" " + m for m in _re.findall(r"merged:[\d,]+|qc_ok|script_ok|order_ok", row.get("fail_reason") or "")
                     if m not in keep)
     update_row(row["id"], status="processing", fail_reason=keep.strip())
     import status as ST

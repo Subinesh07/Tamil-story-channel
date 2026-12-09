@@ -75,7 +75,7 @@ TITLE: {row['title_ta']}
 THUMBNAIL TEXT: {row.get('thumb_text') or row.get('thumb_quote_ta', '')}
 DESCRIPTION: {row.get('description_ta', '')[:600]}
 SCRIPT (Tamil):
-{row['script_ta'][:9000]}
+{row['script_ta'][:40000]}
 
 Other series on the channel (plot summaries):
 {summaries or 'none'}
@@ -84,6 +84,8 @@ Return JSON only:
 {{"title_true": true/false (does what the title and thumbnail promise really happen in THIS script?),
   "title_problem": "short reason if false, else empty",
   "names": {{"<character>": ["only GENUINELY DIFFERENT Tamil spellings of the bare name itself (e.g. இனியா vs இன்யா). IGNORE honorifics and relations (அம்மா, சார், மாமா, ஐயா, வக்கீல்), case endings (-வுக்கு, -வின், -ட்ட), short forms and nicknames, pronouns, and English spellings. List a character only if 2+ different bare spellings occur."]}},
+  "order_ok": true/false (read the WHOLE script: does every event happen in a sensible order? false if a scene is told twice, if something is discovered/revealed and later discovered again as if new, if an effect comes before its cause, or if the story jumps back to an earlier moment without saying it is a flashback),
+  "order_problem": "if false: quote the first words of the two passages that are in the wrong order or repeated, else empty",
   "near_duplicate_of": "title of another series above whose plot this episode basically repeats, else empty",
   "score": 1-10 (natural spoken Tamil, emotional depth, clear progression, satisfying payoff or cliffhanger),
   "weakest": "the single biggest storytelling weakness, one sentence"}}"""
@@ -130,6 +132,8 @@ def check_row(row, all_rows=None, smap=None, use_llm=True):
                 bad[k] = sorted(forms)
         if bad:
             block.append("name spelt differently: " + "; ".join(f"{k}: {'/'.join(v)}" for k, v in bad.items()))
+        if rep.get("order_ok") is False:   # 9 Dec 2026: full story played 12:48-18:00 after 7:50-12:48
+            block.append(f"scenes out of order or repeated: {rep.get('order_problem', '')}")
         if rep.get("near_duplicate_of"):
             block.append(f"plot repeats '{rep['near_duplicate_of']}'")
         score = rep.get("score")
@@ -144,6 +148,41 @@ def check_row(row, all_rows=None, smap=None, use_llm=True):
     OUT.mkdir(parents=True, exist_ok=True)
     (OUT / f"row_{row['id']}.json").write_text(json.dumps(result, ensure_ascii=False, indent=1), encoding="utf-8")
     return result
+
+
+def order_problem(script):
+    """Whole-story scene-order check (used on merged full stories, whose parts were checked one by one)."""
+    from llm import complete
+    rep = complete(
+        "You check the scene ORDER of a Tamil story before it is voiced. Read ALL of it.\n"
+        "Return JSON only: {\"order_ok\": true/false, \"problem\": \"...\"}. order_ok is false if a scene "
+        "is told twice, if something is discovered or revealed and later discovered again as if new, if an "
+        "effect comes before its cause, or if the story jumps back to an earlier moment without saying it "
+        "is a flashback. problem: quote the first words of the two passages in the wrong order, else empty.\n\n"
+        + script[:60000], want_json=True, max_tokens=2000, rounds=2)
+    return "" if rep.get("order_ok", True) else (rep.get("problem") or "scenes out of order")
+
+
+def order_gate(row):
+    """Merged full story: block before voicing if two independent checks both find scenes out of order."""
+    try:
+        first = order_problem(row["script_ta"])
+        if not first or not order_problem(row["script_ta"]):
+            log.info("Scene order OK: row %s", row["id"])
+            return True
+    except Exception as e:
+        log.warning("Scene-order check could not run (%s) - continuing", str(e)[:120])
+        return True
+    from stories import update_row
+    update_row(row["id"], status="needs_fix",
+               fail_reason=(row.get("fail_reason", "") + f" QC: scenes out of order: {first}")[:500])
+    try:
+        import status as ST
+        ST.event(f"Row {row['id']} held: scenes out of order: {first[:250]}", row["id"], "warn")
+    except Exception:
+        pass
+    log.warning("ORDER BLOCKED row %s: %s", row["id"], first)
+    return False
 
 
 def gate(row):
@@ -167,7 +206,7 @@ def gate(row):
     if not res["block"]:
         log.info("QC second check passed: row %s (score %s)", row["id"], res.get("score"))
         return True
-    hard = [b for b in res["block"] if b.startswith(("template lines", "shares "))]
+    hard = [b for b in res["block"] if b.startswith(("template lines", "shares ", "scenes out of order"))]
     if not hard and "qc_rewritten" in row.get("fail_reason", ""):
         # Already rewritten once; only the editor model's opinions remain. Holding it would leave the day
         # empty with nothing left to fix it (5 Dec: rows 29/35 stalled on complaints not found in the text).

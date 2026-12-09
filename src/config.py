@@ -55,9 +55,20 @@ IMAGE_STYLE = ("photorealistic film still, South Indian people and setting, brig
                "shadows; at night a warm lamp or tube light lights the room and faces clearly; rich detail, expressive "
                "faces, natural skin, sharp focus, every person's whole head and face fully inside the frame, natural "
                "anatomy, correct number of people, no text, no letters, no logos")
+# 9 Dec 2026 (owner): still too dark / "like 18+ thumbnails" -> decent, family-friendly, daylight look
+BRIGHT_6DEC_STYLE = IMAGE_STYLE
+IMAGE_STYLE = ("photorealistic film still, South Indian family setting, bright daylight look, well-lit scene, "
+               "soft even lighting on every face, clear cheerful colours, light bright background, high-key exposure, "
+               "no heavy shadows, no dark corners; at night a warm lamp or tube light lights the whole room brightly; "
+               "decent family-friendly look like a TV family serial, everyone in modest fully covered traditional "
+               "clothes, no romance, no sensual poses, no bare skin; rich detail, expressive faces, natural skin, "
+               "sharp focus, every person's whole head and face fully inside the frame, natural anatomy, correct "
+               "number of people, no text, no letters, no logos")
 # Short style that goes FIRST in every drawn prompt: the free picture model reads only about the first
 # 250 words, so a style sentence at the end of a long description can be cut off
-STYLE_PREFIX = "bright well-lit photorealistic film still, South Indian people and setting, soft warm daylight: "
+BRIGHT_6DEC_PREFIX = "bright well-lit photorealistic film still, South Indian people and setting, soft warm daylight: "
+STYLE_PREFIX = ("bright well-lit decent family-friendly photorealistic film still, South Indian family setting, "
+                "soft warm daylight, modest clothes: ")
 # every earlier picture style: stored prompts are switched to the current style, saved pictures still match
 PREVIOUS_IMAGE_STYLES = [
     "warm watercolor illustration, South Indian home, soft natural light, no text, no logos",
@@ -66,6 +77,8 @@ PREVIOUS_IMAGE_STYLES = [
     PHOTO_IMAGE_STYLE,
     PAINTED_IMAGE_STYLE,
     DARK_STYLE_PREFIX,
+    BRIGHT_6DEC_STYLE,
+    BRIGHT_6DEC_PREFIX,
 ]
 GENRE_MIX = {  # used by generate_stories.py for each new batch of 30
     "family emotional": 12,

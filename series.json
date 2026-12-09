@@ -903,6 +903,21 @@
       "premise_en": "Standalone emotional family stories, a new family every week.",
       "characters": [],
       "arc": []
+    },
+    {
+      "id": "golden-1",
+      "genre": "family emotional",
+      "status": "done",
+      "parts_total": 1000,
+      "parts_done": 1,
+      "so_far": [
+        "64-year-old Yasodha is gradually sidelined in the Tambaram house she and her late husband built, eventually displaced to a floor mattress in the hall. When her son Dinesh demands she sign over the house so he can upgrade to an OMR luxury flat, Yasodha takes out a blue Indian Bank passbook that her husband quietly left in her name. The truth behind the home's title and monthly EMIs flips their arrogance on its head, bringing Dinesh to tears and restoring Yasodha's rightful place with profound dignity."
+      ],
+      "title_ta": "தமிழ் குடும்ப கதைகள்",
+      "title_en": "Tamil Family Stories",
+      "premise_en": "Standalone emotional family stories, a new family every week.",
+      "characters": [],
+      "arc": []
     }
   ]
 }

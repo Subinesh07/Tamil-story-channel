@@ -21,6 +21,31 @@ from config import HEIGHT, IMAGE_RETRIES, WIDTH
 log = logging.getLogger(__name__)
 
 
+def brighten_img(img, target=140):
+    """9 Dec 2026 (owner): pictures looked dark, 'like 18+ thumbnails'. Every picture is lifted to a bright,
+    clean daylight look: dark pictures get a gamma lift (shadows opened, highlights kept), a light contrast
+    stretch and a little warmth. Already-bright pictures are left alone."""
+    from PIL import ImageEnhance, ImageOps, ImageStat
+    img = img.convert("RGB")
+    lum = ImageStat.Stat(img.convert("L")).mean[0]
+    if lum < target:
+        # lift BRIGHTNESS only (HSV value channel) so hue stays natural; ease saturation a touch so the lift
+        # does not turn skin orange
+        H, S, V = img.convert("HSV").split()
+        g = max(0.5, min(1.0, (lum / target) ** 0.9))
+        V = ImageOps.autocontrast(V.point([min(255, round(255 * (i / 255) ** g)) for i in range(256)]), cutoff=0.5)
+        S = S.point([round(i * 0.85) for i in range(256)])
+        img = Image.merge("HSV", (H, S, V)).convert("RGB")
+    return img
+
+
+def brighten_png(raw: bytes) -> bytes:
+    img = brighten_img(Image.open(io.BytesIO(raw)))
+    buf = io.BytesIO()
+    img.save(buf, "PNG", optimize=True)
+    return buf.getvalue()
+
+
 def to_png_1280x720(raw: bytes) -> bytes:
     """Cover-fit any image to exactly WIDTHxHEIGHT (crop kept near the top) and return PNG bytes."""
     img = Image.open(io.BytesIO(raw)).convert("RGB")
@@ -29,7 +54,7 @@ def to_png_1280x720(raw: bytes) -> bytes:
     # square pictures (Cloudflare FLUX) cropped to 16:9: keep the TOP part, where heads are.
     # Centre-cropping cut off ~22% of the top and gave 'head cut off' rejections (25 Nov).
     left, top = (img.width - WIDTH) // 2, round((img.height - HEIGHT) * 0.15)
-    img = img.crop((left, top, left + WIDTH, top + HEIGHT))
+    img = brighten_img(img.crop((left, top, left + WIDTH, top + HEIGHT)))
     buf = io.BytesIO()
     img.save(buf, "PNG", optimize=True)
     return buf.getvalue()
@@ -344,10 +369,10 @@ def drawable_prompts(prompts, contexts=None, cards=None, genre=""):
             "2) the main person's FEELING shown on the face and body in strong plain words (e.g. 'terrified, eyes wide, "
             "mouth open, shoulders raised' / 'crying, tears on her cheeks, head bowed' / 'angry, pointing, frowning') "
             "and the ACTION from the narration\n"
-            "3) if the narration has two people touching or reacting (holding a hand, hugging, pulling, pushing, "
-            "shouting at someone), DRAW IT: name who does what to whom in one simple phrase (e.g. 'Vetri firmly holding "
-            "Iniya's wrist, pulling her back') and both of them look at each other or at the danger; other people "
-            "stay still on the left or right of the frame\n"
+            "3) if two people react to each other, show it with FACES and GESTURES at a respectful distance (e.g. "
+            "'Vetri on the left raising his hand to stop her, Iniya on the right turning back in shock'); a man and a "
+            "woman are NEVER close together, never one behind the other, never touching (9 Dec 2026: pictures "
+            "looked '18+'); only a parent may hold a child's hand; other people stay still on the left or right\n"
             + ("4) refer to each person by NAME only (exact names: " + ", ".join(cards) + "); NEVER describe their "
                "clothes, colours, hair or face - their fixed look is added automatically. Other people (doctor, "
                "villager) get age + gender + clothes in a few words; a man always 'in a shirt and veshti' or "
@@ -358,6 +383,9 @@ def drawable_prompts(prompts, contexts=None, cards=None, genre=""):
             "5) hands: one simple, natural job each, seen whole and relaxed (e.g. 'both hands pressed over her mouth', "
             "'hands resting on her lap'); a phone is held flat to the ear or lying on a table, never twisted in a hand\n"
             "6) place and time of day in a few words, then the light\n"
+            "- FAMILY-FRIENDLY: everyday emotions in plain words (smiling, surprised mouth open, worried frown, "
+            "crying with tears, shocked hands on cheeks), never 'intense stare', 'seductive', 'sultry', 'close "
+            "together', 'whispering in her ear', 'behind her'; women homely, simple, no make-up words\n"
             "- only positive words: never mention what should NOT appear; drop decoration (jewellery, sleeves, patterns)\n"
             "- for vehicles say where the camera is (e.g. 'seen through the windshield from outside the car')\n"
             "- papers and signs are seen from the back or blurred, with no readable writing\n"
@@ -465,7 +493,7 @@ def generate_all(provider, prompts, out_dir, check=True, base_seed=1000, cache_d
                 cached.unlink()
         if cached and cached.exists():
             loaded.add(hashlib.md5(cached.read_bytes()).hexdigest())
-            path.write_bytes(cached.read_bytes())
+            path.write_bytes(brighten_png(cached.read_bytes()))   # pictures saved before 9 Dec were darker
             paths.append(path)
             continue
         if os.environ.get("NO_NEW_ASSETS"):
@@ -544,6 +572,8 @@ def generate_all(provider, prompts, out_dir, check=True, base_seed=1000, cache_d
             else:
                 raise PictureFailed(f"scene {i}: picture could not be made; pausing instead of "
                                     "using a test pattern or a repeated picture")
+        if not isinstance(provider, PlaceholderProvider):
+            data = brighten_png(data)
         path.write_bytes(data)
         if cached and not isinstance(provider, PlaceholderProvider):
             cached.write_bytes(data)

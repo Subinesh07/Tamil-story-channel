@@ -1,0 +1,59 @@
+name: Fix scene order in a video
+
+# Swap two neighbouring pieces of an uploaded video (A..B and B..C), upload the fixed copy public,
+# move it into the old one's playlists, re-point its Shorts, and make the old upload private.
+on:
+  workflow_dispatch:
+    inputs:
+      row_id: {description: "Story id", required: true}
+      old_id: {description: "Video id now on YouTube", required: true}
+      cuts: {description: "A,B,C as m:ss (7:50,12:48,18:00)", required: true}
+      artifact_run: {description: "Run id whose artifact holds the timings", required: true}
+      artifact_name: {description: "Artifact name (video-112)", required: true}
+      dry: {description: "Only show where the cuts fall", required: false, default: "yes"}
+
+permissions:
+  contents: write
+  actions: read
+
+jobs:
+  fix:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v6
+        with: {python-version: "3.11", cache: pip}
+      - run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
+      - run: pip install -r requirements.txt
+      - uses: actions/download-artifact@v5
+        with:
+          name: ${{ inputs.artifact_name }}
+          run-id: ${{ inputs.artifact_run }}
+          github-token: ${{ github.token }}
+          path: art
+      - name: Swap
+        env:
+          YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
+          YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
+          YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          ls -la art
+          R=${{ inputs.row_id }}
+          V=$(ls art/story_${R}.mp4 2>/dev/null || ls art/story_${R}*.mp4 | grep -v short | head -1)
+          T=$(ls art/story_${R}_timings.json)
+          TH=$(ls art/story_${R}_thumbnail*.jpg 2>/dev/null | head -1 || true)
+          if [ -z "$TH" ]; then gh release download videos -p "story_${R}_thumbnail.jpg" -D art 2>/dev/null && TH=art/story_${R}_thumbnail.jpg || true; fi
+          D=""; [ "${{ inputs.dry }}" = "yes" ] && D="--dry"
+          python src/swap_segments.py --row $R --old ${{ inputs.old_id }} --video "$V" --timings "$T" \
+            --cuts "${{ inputs.cuts }}" --thumb "$TH" $D
+      - name: Commit stories.csv
+        if: inputs.dry != 'yes'
+        run: |
+          git config user.name "story-bot"
+          git config user.email "story-bot@users.noreply.github.com"
+          git add stories.csv
+          git diff --cached --quiet && exit 0
+          git commit -m "Row ${{ inputs.row_id }}: scene order fixed, new video [skip ci]"
+          git pull --rebase -q && git push
