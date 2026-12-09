@@ -891,9 +891,22 @@
     "note": "written; style [9, 10, 10], 4 logic problems fixed, foreign letters checked",
     "at": "2026-12-08T06:17:02+00:00"
    }
+  },
+  "54": {
+   "script": {
+    "state": "done",
+    "note": "written; style [9, 8, 10], 4 logic problems fixed, foreign letters checked",
+    "at": "2026-12-09T03:10:24+00:00"
+   }
   }
  },
  "events": [
+  {
+   "at": "2026-12-09T03:10:24+00:00",
+   "row": "54",
+   "level": "info",
+   "msg": "Story written: சொந்த வீட்டில் துரத்தப்பட்ட 63 வயது அம்மா! பாஸ்புக் திறந்ததும் அதிர்ச்சி!"
+  },
   {
    "at": "2026-12-08T19:56:40+00:00",
    "row": "49",
@@ -1367,12 +1380,6 @@
    "row": "24",
    "level": "info",
    "msg": "Video scheduled on YouTube (rA3FXTwsvw4)"
-  },
-  {
-   "at": "2026-11-29T05:50:28+00:00",
-   "row": "",
-   "level": "info",
-   "msg": "Row 24: 1 extra Shorts scheduled (next afternoons, 1 PM)"
   }
  ],
  "limits": {
