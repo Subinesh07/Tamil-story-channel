@@ -939,6 +939,12 @@
  },
  "events": [
   {
+   "at": "2026-12-09T22:47:20+00:00",
+   "row": "",
+   "level": "info",
+   "msg": "Row 35: new thumbnail tried (4 views vs average 104)"
+  },
+  {
    "at": "2026-12-09T07:10:41+00:00",
    "row": "44",
    "level": "info",
@@ -1411,12 +1417,6 @@
    "row": "",
    "level": "info",
    "msg": "Row 20: new thumbnail tried (51 views vs average 153)"
-  },
-  {
-   "at": "2026-11-29T14:48:08+00:00",
-   "row": "25",
-   "level": "warn",
-   "msg": "Paused: all free picture allowances are used up for today"
   }
  ],
  "limits": {
