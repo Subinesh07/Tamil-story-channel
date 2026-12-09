@@ -891,9 +891,48 @@
     "note": "written; style [9, 10, 10], 4 logic problems fixed, foreign letters checked",
     "at": "2026-12-08T06:17:02+00:00"
    }
+  },
+  "44": {
+   "voice": {
+    "state": "done",
+    "note": "Leda voice ready, listening check and click check passed",
+    "at": "2026-12-09T04:12:06+00:00"
+   },
+   "pictures": {
+    "state": "done",
+    "note": "84 pictures, all real and different",
+    "at": "2026-12-09T04:19:27+00:00"
+   },
+   "video": {
+    "state": "done",
+    "note": "38.8 min, quality check passed",
+    "at": "2026-12-09T04:35:44+00:00"
+   },
+   "short": {
+    "state": "done",
+    "note": "Short mDfbk5Mibg8 scheduled 30 min after the video",
+    "at": "2026-12-09T07:06:16+00:00"
+   },
+   "upload": {
+    "state": "done",
+    "note": "https://youtu.be/hzrbXCeGVmo scheduled 2026-12-11T16:00",
+    "at": "2026-12-09T07:10:41+00:00"
+   }
   }
  },
  "events": [
+  {
+   "at": "2026-12-09T07:10:41+00:00",
+   "row": "44",
+   "level": "info",
+   "msg": "Video scheduled on YouTube (hzrbXCeGVmo)"
+  },
+  {
+   "at": "2026-12-09T07:09:53+00:00",
+   "row": "",
+   "level": "info",
+   "msg": "Row 44: 1 extra Shorts scheduled (next afternoons, 1 PM)"
+  },
   {
    "at": "2026-12-08T19:56:40+00:00",
    "row": "49",
@@ -1361,23 +1400,11 @@
    "row": "25",
    "level": "warn",
    "msg": "Paused: all free picture allowances are used up for today"
-  },
-  {
-   "at": "2026-11-29T05:53:07+00:00",
-   "row": "24",
-   "level": "info",
-   "msg": "Video scheduled on YouTube (rA3FXTwsvw4)"
-  },
-  {
-   "at": "2026-11-29T05:50:28+00:00",
-   "row": "",
-   "level": "info",
-   "msg": "Row 24: 1 extra Shorts scheduled (next afternoons, 1 PM)"
   }
  ],
  "limits": {
   "cloudflare": {
-   "blocked_at": "2026-12-07T15:38:11+00:00",
+   "blocked_at": "2026-12-09T04:14:17+00:00",
    "worked_at": "2026-12-08T17:32:11+00:00",
    "note": "Cloudflare daily free allowance used up (HTTP 429: {\"errors\":[{\"message\":\"AiError: AiError: you have used up your daily free allocation of 10,000 neur",
    "last_reset_seen": "2026-12-08T17:32:11+00:00"
@@ -1387,10 +1414,10 @@
    "note": "Pollinations free allowance used up"
   },
   "leda": {
-   "worked_at": "2026-12-08T17:29:40+00:00"
+   "worked_at": "2026-12-09T04:11:08+00:00"
   },
   "cloudflare_2": {
-   "worked_at": "2026-12-07T15:38:17+00:00",
+   "worked_at": "2026-12-09T04:14:21+00:00",
    "blocked_at": "2026-12-06T04:54:41+00:00",
    "note": "Cloudflare daily free allowance used up (HTTP 429: {\"errors\":[{\"message\":\"AiError: AiError: you have used up your daily free allocation of 10,000 neur",
    "last_reset_seen": "2026-12-07T15:38:17+00:00"
@@ -1657,6 +1684,17 @@
     "அடுத்த பகுதிக்கு Waiting!"
    ],
    "at": "2026-12-08T19:56:39+00:00"
+  },
+  "44": {
+   "post": "🌙 மழைச்சாரல் தாத்தா கதைகள் – நிறைவு (பகுதி 3-6)\n\nகோவில் விளக்கை திருடுனது யாருனு தெரிஞ்சா கண்டிப்பா ஷாக் ஆயிடுவீங்க!\nஊர் கோவில் விளக்கு மாயமான மர்மத்தை பெரியண்ணன் எப்படி உடைக்கிறார்?\nஅந்த காணாம போன மண்ணச்சிற்கும் இதுக்கும் என்ன சம்பந்தம்னு கேட்டு பாருங்க!\n\n▶️ https://youtu.be/hzrbXCeGVmo\n⏰ சாயங்காலம் 4 மணிக்கு – நிலா கதைகள்\n#நிலாகதைகள் #TamilStory",
+   "poll": "🗳️ கடைசியில வந்த twist-ஐ நீங்க கொஞ்சம் கூட எதிர்பார்த்தீங்களா?",
+   "options": [
+    "சத்தியமா எதிர்பார்க்கவே இல்ல!",
+    "லேசா சந்தேகம் இருந்துச்சு",
+    "எனக்கு அப்பவே தெரியும்",
+    "ரொம்பவே எமோஷனலா இருந்துச்சு"
+   ],
+   "at": "2026-12-09T07:10:39+00:00"
   }
  }
 }
