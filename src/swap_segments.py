@@ -90,13 +90,14 @@ def main():
 
     from googleapiclient.http import MediaFileUpload
     from youtube_upload import _client, set_thumbnail
-    yt = _client()
+    from competitors import client as full_client
+    up, yt = _client(), full_client()   # upload client can only upload; the full one reads/edits
     old = yt.videos().list(part="snippet,status", id=a.old).execute()["items"][0]
     sn = {k: old["snippet"][k] for k in ("title", "description", "tags", "categoryId", "defaultLanguage",
                                           "defaultAudioLanguage") if k in old["snippet"]}
     body = {"snippet": sn, "status": {"privacyStatus": "public", "selfDeclaredMadeForKids": False,
                                       "containsSyntheticMedia": True}}
-    req = yt.videos().insert(part="snippet,status", body=body,
+    req = up.videos().insert(part="snippet,status", body=body,
                              media_body=MediaFileUpload(str(out), mimetype="video/mp4",
                                                         chunksize=16 * 1024 * 1024, resumable=True))
     resp = None

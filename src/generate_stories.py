@@ -502,33 +502,51 @@ def originality_and_ending_check(plan, sentences, must_resolve=True, true_story=
     return problems
 
 
+def _rewrite_passage(sentences, lo, hi, instruction):
+    """Rewrite sentences[lo:hi] in place. The same events stay in the same order, so the story can't
+    jump back and forth (9 Dec 2026: filler written from only the passage before it was inserted
+    mid-story and repeated/contradicted later scenes, so a full story played scenes out of order)."""
+    passage = sentences[lo:hi]
+    out = write(
+        f"{instruction}\nRULES: keep EVERY event of the passage, in EXACTLY the same order. Do not add any "
+        "new event, discovery, twist or scene, and nothing that happens later in the story. Only add or "
+        "remove detail, feelings and dialogue inside these same moments. Same characters, same names, "
+        f"same spoken Tamil style, one sentence per line, every sentence under {MAX_WORDS_PER_SENTENCE} words.\n\n"
+        "STORY SO FAR (context only, do not rewrite):\n" + "\n".join(sentences[max(0, lo - 12):lo]) +
+        "\n\nPASSAGE TO REWRITE:\n" + "\n".join(passage) +
+        "\n\nWHAT COMES RIGHT AFTER (context only, must still follow naturally):\n" +
+        "\n".join(sentences[hi:hi + 8]), max_tokens=16000)
+    new = fix_long_sentences(to_sentences(out))
+    return sentences[:lo] + new + sentences[hi:] if len(new) >= 3 else sentences
+
+
 def _expand(plan, sentences, need):
-    cut = int(len(sentences) * 0.55)
-    extra = write(
-        f"This Tamil story needs about {need} more words. Write about {need} Tamil words of new "
-        "scene detail, feelings and dialogue that fit naturally right after the passage below "
-        "(before the turning point). Same characters, same style, one sentence per line, "
-        f"every sentence under {MAX_WORDS_PER_SENTENCE} words. Do not end the story.\n\n"
-        + "\n".join(sentences[max(0, cut - 30):cut]), max_tokens=16000)
-    new = fix_long_sentences(to_sentences(extra))
-    # never let one expansion overshoot wildly
-    budget, kept = need + 300, []
-    for x in new:
-        if sum(word_count(k) for k in kept) + word_count(x) > budget:
-            break
-        kept.append(x)
-    return sentences[:cut] + kept + sentences[cut:]
+    """Make the middle passage longer by enriching the scenes already there (no inserted filler)."""
+    lo, hi = int(len(sentences) * 0.30), int(len(sentences) * 0.70)
+    have = sum(word_count(x) for x in sentences[lo:hi])
+    return _rewrite_passage(sentences, lo, hi,
+                            f"Rewrite this passage of a Tamil story at about {have + need} words "
+                            f"(it is {have} words now) by enriching the moments already in it.")
 
 
 def _trim(sentences, max_words=MAX_WORDS):
-    """Drop whole sentences from the middle, never the hook (first 10%) or the ending (last 25%)."""
+    """Shorten the middle by tightening its scenes in place (never the hook or the ending)."""
+    words = sum(word_count(x) for x in sentences)
+    if words <= max_words - 50:
+        return sentences
     lo, hi = int(len(sentences) * 0.10), int(len(sentences) * 0.75)
-    step = 0
+    have = sum(word_count(x) for x in sentences[lo:hi])
+    try:
+        short = _rewrite_passage(sentences, lo, hi,
+                                 f"Rewrite this passage of a Tamil story at about {have - (words - max_words + 100)} "
+                                 f"words (it is {have} words now) by tightening the moments already in it.")
+        if sum(word_count(x) for x in short) <= max_words:
+            return short
+    except Exception as e:
+        log.warning("Passage tightening failed: %s", str(e)[:120])
     while sum(word_count(x) for x in sentences) > max_words - 50 and hi - lo > 5:
-        idx = lo + (step * 7) % (hi - lo)   # spread the cuts out instead of one big hole
-        del sentences[idx]
+        del sentences[hi - 1]   # last resort: drop from the end of the middle, one block, no scattered holes
         hi -= 1
-        step += 1
     return sentences
 
 

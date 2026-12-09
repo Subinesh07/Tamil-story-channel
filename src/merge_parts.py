@@ -70,7 +70,7 @@ def merge(ids, at, drop_hook=()):
         "thumb_quote_ta": first["thumb_quote_ta"], "thumb_hook_ta": first["thumb_hook_ta"],
         "thumb_prompt": first["thumb_prompt"], "thumb_text": json.dumps(thumb, ensure_ascii=False),
         "end_lines": final["end_lines"], "quiz_q": first["quiz_q"], "quiz_a": first["quiz_a"],
-        "fail_reason": "merged:" + ",".join(ids) + " qc_ok script_ok",
+        "fail_reason": "merged:" + ",".join(ids) + " qc_ok script_ok"   # make_video still checks scene order of the joined story,
     })
     for p in parts:
         p["status"] = "parked"
