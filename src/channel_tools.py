@@ -540,6 +540,24 @@ if __name__ == "__main__":
         yt.videos().update(part="snippet", body={"id": vid, "snippet": body}).execute()
         print("RETITLED", vid, body["title"])
         sys.exit(0)
+    if len(sys.argv) > 2 and sys.argv[1] == "relinkcomments":   # VID,VID@old>new - our own comments only
+        parts = sys.argv[2].split("@")
+        vids, (a, b) = parts[0].split(","), parts[1].split(">")
+        yt = _yt()
+        me = yt.channels().list(part="id", mine=True).execute()["items"][0]["id"]
+        for vid in vids:
+            try:
+                th = yt.commentThreads().list(part="snippet", videoId=vid, maxResults=100).execute().get("items", [])
+            except Exception as e:
+                print("skip", vid, str(e)[:80]); continue
+            for t in th:
+                c = t["snippet"]["topLevelComment"]
+                sn = c["snippet"]
+                if sn.get("authorChannelId", {}).get("value") == me and a in sn.get("textOriginal", ""):
+                    yt.comments().update(part="snippet", body={"id": c["id"], "snippet": {
+                        "textOriginal": sn["textOriginal"].replace(a, b)}}).execute()
+                    print("COMMENT FIXED", vid, c["id"])
+        sys.exit(0)
     if len(sys.argv) > 2 and sys.argv[1] == "relinkin":   # VID,VID@old>new[@drop line containing this text]
         parts = sys.argv[2].split("@")
         vids, (a, b) = parts[0].split(","), parts[1].split(">")
