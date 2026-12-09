@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08",
+ "updated": "2026-12-09",
  "daily": [
   {
    "date": "2026-11-18",
@@ -126,19 +126,62 @@
    "watch_min": 255,
    "avg_sec": 45,
    "subs": 1
+  },
+  {
+   "date": "2026-12-06",
+   "views": 1098,
+   "watch_min": 384,
+   "avg_sec": 32,
+   "subs": 4
   }
  ],
  "videos": [
+  {
+   "id": "KEhQRK7kOgA",
+   "title": "ஜெயிலுக்கு போன மகள்… 1 கடிதம் மாற்றிய தலைவிதி! கடைசியில் அதிர்ச்சி! #shorts | Tamil Family Story",
+   "published": "2026-12-06",
+   "length_sec": 65,
+   "views": 828,
+   "avg_sec": 15,
+   "pct": 23.5,
+   "subs": 3,
+   "likes": 7,
+   "comments": 3
+  },
+  {
+   "id": "b7d6EYAE8o4",
+   "title": "வீட்டை இடிக்க வந்த பெரியப்பா... கைது செய்யப்பட்ட இனியா!… – கடைசில என்ன ஆச்சு?… | Tamil Family Story",
+   "published": "2026-12-06",
+   "length_sec": 65,
+   "views": 86,
+   "avg_sec": 19,
+   "pct": 30.2,
+   "subs": 1,
+   "likes": 3,
+   "comments": 1
+  },
+  {
+   "id": "rBgTCbwZG0U",
+   "title": "ஜெயிலுக்கு போன மகள்… 1 கடிதம் மாற்றிய தலைவிதி!… | நிழல் நிஜமானால் - பகுதி 8 | Tamil Family Story",
+   "published": "2026-12-06",
+   "length_sec": 615,
+   "views": 30,
+   "avg_sec": 131,
+   "pct": 21.3,
+   "subs": 0,
+   "likes": 1,
+   "comments": 3
+  },
   {
    "id": "sphc_2K5NWY",
    "title": "மாமரம் யாருக்கு? தாதா பாட்டி சொன்ன ரகசியம்… அந்த மர்மமான… – கடைசில என்ன… | Tamil Family Story",
    "published": "2026-12-05",
    "length_sec": 64,
-   "views": 514,
+   "views": 568,
    "avg_sec": 14,
-   "pct": 23.0,
+   "pct": 22.3,
    "subs": 0,
-   "likes": 1,
+   "likes": 2,
    "comments": 0
   },
   {
@@ -146,9 +189,9 @@
    "title": "வீட்டை இடிக்க வந்த பெரியப்பா... கைது செய்யப்பட்ட இனியா! கடைசியில்… #shorts | Tamil Family Story",
    "published": "2026-12-05",
    "length_sec": 61,
-   "views": 30,
-   "avg_sec": 18,
-   "pct": 30.2,
+   "views": 45,
+   "avg_sec": 19,
+   "pct": 31.8,
    "subs": 0,
    "likes": 1,
    "comments": 1
@@ -158,7 +201,7 @@
    "title": "20 வருட ரகசியக் கடன் பத்திரம்… துரோகியின் முகத்திரை கிழிந்த… – கடைசில என்ன… | Tamil Family Story",
    "published": "2026-12-04",
    "length_sec": 64,
-   "views": 285,
+   "views": 291,
    "avg_sec": 11,
    "pct": 17.8,
    "subs": 0,
@@ -170,31 +213,19 @@
    "title": "மாமரம் யாருக்கு? தாதா பாட்டி சொன்ன… | மழைச்சாரல் தாத்தா கதைகள் - பகுதி 2 | Tamil Family Story",
    "published": "2026-12-04",
    "length_sec": 589,
-   "views": 64,
-   "avg_sec": 90,
-   "pct": 15.3,
+   "views": 102,
+   "avg_sec": 110,
+   "pct": 18.7,
    "subs": 0,
-   "likes": 1,
+   "likes": 2,
    "comments": 2
-  },
-  {
-   "id": "nXTfm1UAluw",
-   "title": "மாமரம் யாருக்கு? தாதா பாட்டி சொன்ன ரகசியம்… அந்த மர்மமான… #shorts | Tamil Family Story",
-   "published": "2026-12-04",
-   "length_sec": 62,
-   "views": 9,
-   "avg_sec": 343,
-   "pct": 553.9,
-   "subs": 0,
-   "likes": 1,
-   "comments": 1
   },
   {
    "id": "9SAkbMxLqhk",
    "title": "20 வருட ரகசியக் கடன் பத்திரம்… துரோகியின் முகத்திரை கிழிந்த தருணம்! #shorts | Tamil Family Story",
    "published": "2026-12-03",
    "length_sec": 62,
-   "views": 567,
+   "views": 566,
    "avg_sec": 9,
    "pct": 15.4,
    "subs": 0,
@@ -206,9 +237,9 @@
    "title": "20 வருட ரகசியக் கடன் பத்திரம்… துரோகியின்… | நிழல் நிஜமானால் - பகுதி 6 | Tamil Family Story",
    "published": "2026-12-03",
    "length_sec": 597,
-   "views": 59,
-   "avg_sec": 122,
-   "pct": 20.5,
+   "views": 65,
+   "avg_sec": 130,
+   "pct": 21.9,
    "subs": 0,
    "likes": 3,
    "comments": 3
@@ -218,7 +249,7 @@
    "title": "அம்மாவின் வீடு: 63 வயசு அம்மாவை ஏமாற்றிய மகன்..… – எல்லா பகுதிகளும் ஒரே… | Tamil Family Story",
    "published": "2026-12-03",
    "length_sec": 63,
-   "views": 48,
+   "views": 50,
    "avg_sec": 27,
    "pct": 43.0,
    "subs": 0,
@@ -230,7 +261,7 @@
    "title": "போன பகுதியில என்ன ஆச்சு? இனியாவை மிரட்டிய கதிர்வேல்… அடுத்த… – கடைசில என்ன… | Tamil Family Story",
    "published": "2026-12-03",
    "length_sec": 64,
-   "views": 36,
+   "views": 37,
    "avg_sec": 22,
    "pct": 35.8,
    "subs": 1,
@@ -266,9 +297,9 @@
    "title": "அம்மாவின் வீடு: 63 வயசு அம்மாவை ஏமாற்றிய மகன்.. அந்த… – முழு கதை ஒரே… | Tamil Family Story",
    "published": "2026-12-02",
    "length_sec": 65,
-   "views": 36,
-   "avg_sec": 31,
-   "pct": 48.4,
+   "views": 39,
+   "avg_sec": 28,
+   "pct": 43.6,
    "subs": 0,
    "likes": 2,
    "comments": 2
@@ -290,8 +321,8 @@
    "title": "63 வயசு அம்மாவை ஏமாற்றிய… | அம்மாவின் வீடு – முழு கதை (எல்லா 5 பகுதிகளும்) | Tamil Family Story",
    "published": "2026-12-01",
    "length_sec": 2916,
-   "views": 372,
-   "avg_sec": 441,
+   "views": 374,
+   "avg_sec": 439,
    "pct": 15.1,
    "subs": 2,
    "likes": 3,
@@ -302,9 +333,9 @@
    "title": "அம்மா வீட்டை பறித்த மருமகள்.. கடைசியில் நடந்த அதிசயம் என்ன? -… –… | Tamil Family Story",
    "published": "2026-12-01",
    "length_sec": 65,
-   "views": 106,
-   "avg_sec": 33,
-   "pct": 51.2,
+   "views": 108,
+   "avg_sec": 31,
+   "pct": 48.6,
    "subs": 0,
    "likes": 3,
    "comments": 2
@@ -314,9 +345,9 @@
    "title": "சித்தப்பாவின் சதி... நடுத்தெருவில் நின்ற இனியா! 26 வயதில் இப்படியொரு… #shorts | Tamil Family Story",
    "published": "2026-12-01",
    "length_sec": 64,
-   "views": 54,
+   "views": 55,
    "avg_sec": 20,
-   "pct": 32.6,
+   "pct": 31.9,
    "subs": 0,
    "likes": 3,
    "comments": 4
@@ -326,9 +357,9 @@
    "title": "விசேஷ மண்டபத்தில் 'மனநலம் சரியில்லை' என்ற அவமானம்… உயிலின் கடைசி வரியில் திருப்பம்!",
    "published": "2026-12-01",
    "length_sec": 634,
-   "views": 51,
-   "avg_sec": 77,
-   "pct": 12.2,
+   "views": 54,
+   "avg_sec": 74,
+   "pct": 11.7,
    "subs": 0,
    "likes": 1,
    "comments": 2
@@ -338,7 +369,7 @@
    "title": "அம்மாவை வீட்டை விட்டு வெளியேற்றிய மகன்: 4வது நாளில் வக்கீல்… – கடைசில என்ன… | Tamil Family Story",
    "published": "2026-11-30",
    "length_sec": 63,
-   "views": 543,
+   "views": 544,
    "avg_sec": 22,
    "pct": 36.3,
    "subs": 4,
@@ -362,7 +393,7 @@
    "title": "அம்மா வீட்டை பறித்த மருமகள்.. கடைசியில் நடந்த… | அம்மாவின் வீடு - பகுதி 5 | Tamil Family Story",
    "published": "2026-11-30",
    "length_sec": 650,
-   "views": 60,
+   "views": 61,
    "avg_sec": 78,
    "pct": 12.0,
    "subs": 0,
@@ -374,7 +405,7 @@
    "title": "அம்மா வீட்டை பறித்த மருமகள்.. கடைசியில் நடந்த அதிசயம் என்ன? - அம்மாவின்…… | Tamil Family Story",
    "published": "2026-11-30",
    "length_sec": 64,
-   "views": 32,
+   "views": 34,
    "avg_sec": 25,
    "pct": 39.7,
    "subs": 0,
@@ -434,24 +465,12 @@
    "title": "அம்மாவை வீட்டை விட்டு வெளியேற்றிய மகன்: 4வது… | அம்மாவின் வீடு - பகுதி 4 | Tamil Family Story",
    "published": "2026-11-29",
    "length_sec": 566,
-   "views": 20,
-   "avg_sec": 104,
-   "pct": 18.5,
+   "views": 21,
+   "avg_sec": 131,
+   "pct": 23.3,
    "subs": 0,
    "likes": 1,
    "comments": 3
-  },
-  {
-   "id": "GVK5nfdhBBU",
-   "title": "அவசரத்தில் உடைந்த களிமண் பறவை… காணாமல் போன பித்தளை அச்சு!",
-   "published": "2026-11-29",
-   "length_sec": 658,
-   "views": 7,
-   "avg_sec": 57,
-   "pct": 8.8,
-   "subs": 0,
-   "likes": 1,
-   "comments": 2
   },
   {
    "id": "7jSAE9ignNE",
@@ -482,12 +501,24 @@
    "title": "வீட்டை விற்க துடித்த மருமகள்… கோர்ட் உத்தரவால் வந்த திருப்பம்!",
    "published": "2026-11-28",
    "length_sec": 584,
-   "views": 23,
-   "avg_sec": 139,
-   "pct": 24.0,
+   "views": 25,
+   "avg_sec": 167,
+   "pct": 28.7,
    "subs": 0,
    "likes": 2,
    "comments": 3
+  },
+  {
+   "id": "4POhBmuELSI",
+   "title": "சொத்துக்காக போலி ஆவணம்? இனியா கண்டுபிடித்த… | நிழல் நிஜமானால் - பகுதி 3 | Tamil Family Story",
+   "published": "2026-11-28",
+   "length_sec": 605,
+   "views": 20,
+   "avg_sec": 280,
+   "pct": 46.4,
+   "subs": 0,
+   "likes": 3,
+   "comments": 2
   },
   {
    "id": "bsMPzAf9FEI",
@@ -500,18 +531,6 @@
    "subs": 0,
    "likes": 1,
    "comments": 1
-  },
-  {
-   "id": "4POhBmuELSI",
-   "title": "சொத்துக்காக போலி ஆவணம்? இனியா கண்டுபிடித்த… | நிழல் நிஜமானால் - பகுதி 3 | Tamil Family Story",
-   "published": "2026-11-28",
-   "length_sec": 605,
-   "views": 16,
-   "avg_sec": 282,
-   "pct": 46.7,
-   "subs": 0,
-   "likes": 3,
-   "comments": 2
   },
   {
    "id": "JPADb-FfRSo",
@@ -602,9 +621,9 @@
    "title": "63 வயசு அம்மாவை ஏமாற்றிய மகன்.. அந்த வீட்டின்… | அம்மாவின் வீடு - பகுதி 1 | Tamil Family Story",
    "published": "2026-11-26",
    "length_sec": 606,
-   "views": 43,
-   "avg_sec": 90,
-   "pct": 14.9,
+   "views": 46,
+   "avg_sec": 99,
+   "pct": 16.3,
    "subs": 2,
    "likes": 3,
    "comments": 4
@@ -650,9 +669,9 @@
    "title": "அப்பாவோட சொத்துக்காக சொந்த சித்தப்பா செஞ்ச சதி… 26 வயசு பொண்ணுக்கு… | நிழல் நிஜமானால் - பகுதி 2",
    "published": "2026-11-25",
    "length_sec": 605,
-   "views": 23,
-   "avg_sec": 133,
-   "pct": 22.1,
+   "views": 25,
+   "avg_sec": 160,
+   "pct": 26.6,
    "subs": 0,
    "likes": 2,
    "comments": 1
@@ -754,23 +773,11 @@
    "comments": 0
   },
   {
-   "id": "kTW5TclyCUM",
-   "title": "பாட்டி கொடுத்த பனை ஓலை ரகசியம்… மர நடுவுல மறைஞ்சிருந்த… #shorts",
-   "published": "2026-11-22",
-   "length_sec": 52,
-   "views": 10,
-   "avg_sec": 19,
-   "pct": 38.1,
-   "subs": 0,
-   "likes": 0,
-   "comments": 0
-  },
-  {
    "id": "lq1zJYm8sVc",
    "title": "அப்பா மறைச்சு வச்ச அந்த உயில்… இனியா கண்டுபிடிச்சது என்ன? | நிழல் நிஜமானால் - பகுதி 1",
    "published": "2026-11-21",
    "length_sec": 1138,
-   "views": 222,
+   "views": 223,
    "avg_sec": 135,
    "pct": 11.9,
    "subs": 1,
@@ -818,9 +825,9 @@
    "title": "அப்பா எழுதிய அந்த ஒரு வார்த்தை",
    "published": "2026-11-20",
    "length_sec": 895,
-   "views": 736,
-   "avg_sec": 213,
-   "pct": 23.9,
+   "views": 741,
+   "avg_sec": 227,
+   "pct": 25.4,
    "subs": 1,
    "likes": 2,
    "comments": 0
@@ -830,9 +837,9 @@
    "title": "அம்மாவுக்குத் தெரியாத அந்த ரகசியம்",
    "published": "2026-11-19",
    "length_sec": 1254,
-   "views": 236,
-   "avg_sec": 184,
-   "pct": 14.7,
+   "views": 237,
+   "avg_sec": 183,
+   "pct": 14.6,
    "subs": 1,
    "likes": 3,
    "comments": 0
@@ -853,33 +860,33 @@
  "traffic": [
   {
    "source": "SHORTS",
-   "views": 6210,
-   "avg_sec": 21
+   "views": 7171,
+   "avg_sec": 20
   },
   {
    "source": "SUBSCRIBER",
-   "views": 1334,
-   "avg_sec": 186
+   "views": 1384,
+   "avg_sec": 181
   },
   {
    "source": "RELATED_VIDEO",
-   "views": 1079,
+   "views": 1128,
    "avg_sec": 207
   },
   {
    "source": "YT_SEARCH",
-   "views": 534,
+   "views": 564,
    "avg_sec": 15
   },
   {
    "source": "YT_CHANNEL",
-   "views": 241,
+   "views": 242,
    "avg_sec": 75
   },
   {
    "source": "YT_OTHER_PAGE",
-   "views": 62,
-   "avg_sec": 390
+   "views": 65,
+   "avg_sec": 373
   },
   {
    "source": "EXT_URL",
@@ -888,13 +895,13 @@
   },
   {
    "source": "NOTIFICATION",
-   "views": 30,
-   "avg_sec": 43
+   "views": 31,
+   "avg_sec": 42
   },
   {
    "source": "SHORTS_CONTENT_LINKS",
-   "views": 8,
-   "avg_sec": 179
+   "views": 10,
+   "avg_sec": 190
   },
   {
    "source": "NO_LINK_OTHER",
@@ -926,69 +933,69 @@
   {
    "age": "age18-24",
    "gender": "female",
-   "pct": 0.3
+   "pct": 0.6
   },
   {
    "age": "age18-24",
    "gender": "male",
-   "pct": 2.2
+   "pct": 2.3
   },
   {
    "age": "age25-34",
    "gender": "female",
-   "pct": 5.9
+   "pct": 6.2
   },
   {
    "age": "age25-34",
    "gender": "male",
-   "pct": 7.1
+   "pct": 7.2
   },
   {
    "age": "age35-44",
    "gender": "female",
-   "pct": 6.0
+   "pct": 6.3
   },
   {
    "age": "age35-44",
    "gender": "male",
-   "pct": 7.3
+   "pct": 7.8
   },
   {
    "age": "age45-54",
    "gender": "female",
-   "pct": 7.4
+   "pct": 7.6
   },
   {
    "age": "age45-54",
    "gender": "male",
-   "pct": 7.9
+   "pct": 8.1
   },
   {
    "age": "age55-64",
    "gender": "female",
-   "pct": 10.4
+   "pct": 10.3
   },
   {
    "age": "age55-64",
    "gender": "male",
-   "pct": 12.8
+   "pct": 12.5
   },
   {
    "age": "age65-",
    "gender": "female",
-   "pct": 13.7
+   "pct": 12.9
   },
   {
    "age": "age65-",
    "gender": "male",
-   "pct": 18.9
+   "pct": 18.1
   }
  ],
  "retention": {
-  "date": "2026-12-08",
-  "at_10": 0.7509666666666667,
-  "at_25": 0.3847333333333333,
-  "at_50": 0.2725666666666667,
-  "at_75": 0.2142333333333333
+  "date": "2026-12-09",
+  "at_10": 0.6948333333333333,
+  "at_25": 0.31403333333333333,
+  "at_50": 0.21399999999999997,
+  "at_75": 0.1594
  }
 }
