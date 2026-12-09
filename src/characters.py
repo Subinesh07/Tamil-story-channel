@@ -158,6 +158,10 @@ def fixed_cards(chars):
     return cards
 
 
+DECENT = ("men and women stand apart with a clear gap, never close together or one behind the other; homely natural "
+          "faces, no make-up, eyes open, everyday TV-serial emotions")   # 9 Dec 2026: pictures felt "18+"; short because the picture model reads ~250 words
+
+
 def story_prompt(scene, cards, genre=""):
     """What Cloudflare gets: who the characters are and the rules FIRST, then the scene.
     Only characters named in the scene are listed (FLUX reads ~250 words)."""
@@ -174,5 +178,5 @@ def story_prompt(scene, cards, genre=""):
     rules = ("Rules: only the named people, every man and boy dressed in men's clothes (shirt with trousers, "
              "veshti or lungi), every head fully inside the frame with space above, "
              "faces clearly show the emotion of the scene, anatomically correct hands with five fingers and "
-             "natural wrists, natural bodies, no text or letters. ")
+             "natural wrists, natural bodies, no text or letters, " + DECENT + ". ")
     return head + rules + "Scene: " + scene

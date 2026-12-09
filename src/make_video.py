@@ -477,11 +477,15 @@ def drama_thumbnail(row, provider, work, out_path, n):
     if prompt and (row.get("publish_at") or "")[:10] >= EXPERIMENT_START:   # face thumbnails (experiment)
         if (row.get("genre") or "").startswith("family"):
             # family drama (Tamil serial / mamiyar-marumagal channels): the CONFLICT in two faces, warm light
-            prompt = ("Two faces in big close-up: on the left the wronged person, sad and hurt; on the right the "
-                      "other person, stern or worried, slightly smaller; bright daylight, light clean background, "
-                      "cheerful clear colours, decent family TV-serial look, modest traditional clothes; " + prompt)
+            # 9 Dec: never a man close behind a woman - two people stand apart, side by side, clear gap between
+            prompt = ("Two people standing apart with a clear gap between them, side by side facing the camera, "
+                      "chest-up: on the left the wronged person, surprised and sad, eyes wide open, mouth slightly "
+                      "open; on the right the other person, worried or arguing with a raised hand; natural homely "
+                      "faces, no make-up, bright daylight, light clean background, cheerful colours, decent family "
+                      "TV-serial look, modest traditional clothes; " + prompt)
         else:
-            face = "terrified, eyes wide with fear" if row.get("genre") in ("horror", "doomsday") else "shocked"
+            face = ("scared, eyes wide, hands on cheeks" if row.get("genre") in ("horror", "doomsday")
+                    else "shocked, eyes wide, mouth open")
             prompt = (f"ONE main character's face in a huge close-up filling about half the frame, {face}, "
                       f"looking towards the viewer, bright well-lit face, light simple background, decent "
                       f"family-friendly look; " + prompt)

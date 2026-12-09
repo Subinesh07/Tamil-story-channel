@@ -17,7 +17,7 @@ import requests
 
 log = logging.getLogger(__name__)
 
-CHECK_VERSION = "v7"   # bump when the rules change: saved pictures checked under older rules are checked again
+CHECK_VERSION = "v8"   # bump when the rules change: saved pictures checked under older rules are checked again
 
 RULES = """Reject a picture (ok=false) if ANY of these is true:
 - STYLE: it must look like a photorealistic cinematic film still. Reject cartoons, paintings, drawings,
@@ -39,6 +39,11 @@ RULES = """Reject a picture (ok=false) if ANY of these is true:
   minor clothing details, a slightly different expression or background detail.)
 - CLOTHES vs GENDER: a man or boy wearing a saree, sari, half-saree, blouse, dupatta or any women's
   clothing (2 Dec 2026: a bearded man in a saree reached a video)
+- NOT FAMILY-FRIENDLY (9 Dec 2026, owner: pictures felt like "18+ thumbnails"): a man standing close
+  behind or over a woman, a man and a woman with bodies or faces close together or touching (only a parent
+  holding a child's hand is fine), a woman with a sultry, seductive or intense half-closed stare, dark or
+  glossy lipstick, heavy eye make-up, revealing or tight clothes, bare shoulders, or any romantic or
+  suggestive pose or mood; also a very dark, shadowy, night-club look
 - deformed objects (merged wheels, melted furniture, broken weapons)
 - visible text, letters, watermarks or logos
 - the picture does not show the described moment, or contradicts what the narrator says: places,

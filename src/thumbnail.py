@@ -128,7 +128,7 @@ def make_thumbnail(scene_png, title, out_path, variant=0):
 # Realistic emotional scene + quoted shocking dialogue on top + curiosity hook at the bottom.
 from config import IMAGE_STYLE as _HOUSE
 # ONE style for every picture: the thumbnail adds only what to show, never its own look (2 Dec 2026)
-THUMB_STYLE = ("surprising moment, large well-lit faces with clear emotion, decent family-friendly, the surprise comes from faces, a secret "
+THUMB_STYLE = ("surprising moment, well-lit faces with plain everyday emotion (surprised, worried, crying, smiling), people standing apart, decent family-friendly, a secret "
                "or a surprising situation that really happens in the story, no blood, no injuries, no weapons "
                "pointed at people. " + _HOUSE)
 BANDS = [((200, 20, 20), (255, 255, 255), (255, 214, 0)),     # red band, white quote, yellow hook
