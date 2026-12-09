@@ -86,9 +86,59 @@ def add_to_playlist(row, video_id):
                 time.sleep(15)
         PLAYLIST_FILE.write_text(json.dumps(known, ensure_ascii=False, indent=1), encoding="utf-8")
         log.info("Added %s to playlist %s", video_id, name)
+        if row.get("series_id"):
+            sort_playlist(yt, pid)   # 9 Dec: remade parts were appended at the end, so "Play all" went 2,3,1
         return pid
     except Exception as e:
         log.warning("Playlist add failed: %s", str(e)[:200])
+
+
+def _part_map():
+    """video id -> part number, from stories.csv (titles of remade parts don't always say பகுதி N)."""
+    import csv
+    out = {}
+    try:
+        for r in csv.DictReader(open(ROOT / "stories.csv", encoding="utf-8")):
+            if r.get("video_id") and (r.get("part") or "").isdigit() and r.get("series_id"):
+                out[r["video_id"]] = int(r["part"])
+    except OSError:
+        pass
+    return out
+
+
+def sort_playlist(yt, pid):
+    """Put a series playlist in story order: Part 1, 2, 3 ... then the full story at the end."""
+    import re
+    try:
+        items, tok = [], None
+        while True:
+            r = yt.playlistItems().list(part="snippet", playlistId=pid, maxResults=50, pageToken=tok).execute()
+            items += r.get("items", [])
+            tok = r.get("nextPageToken")
+            if not tok:
+                break
+        parts = _part_map()
+
+        def key(it):
+            vid = it["snippet"]["resourceId"]["videoId"]
+            title = it["snippet"].get("title", "")
+            if vid in parts:
+                return (0, parts[vid])
+            m = re.search(r"பகுதி\s*(\d+)", title)
+            if m and "முழு கதை" not in title:
+                return (0, int(m.group(1)))
+            return (1, 0)   # full story / anything else: after the parts
+        want = sorted(items, key=key)
+        if [i["id"] for i in want] == [i["id"] for i in items]:
+            return False
+        for pos, it in enumerate(want):
+            yt.playlistItems().update(part="snippet", body={"id": it["id"], "snippet": {
+                "playlistId": pid, "resourceId": it["snippet"]["resourceId"], "position": pos}}).execute()
+        log.info("Playlist %s put in part order (%d videos)", pid, len(want))
+        return True
+    except Exception as e:
+        log.warning("Playlist sort failed for %s: %s", pid, str(e)[:200])
+        return False
 
 
 def next_part_line(row):
@@ -366,6 +416,13 @@ if __name__ == "__main__":
         yt.videos().update(part="snippet", body={"id": row["video_id"], "snippet": {
             k: sn[k] for k in ("title", "description", "categoryId", "tags", "defaultLanguage") if k in sn}}).execute()
         print("FIXED", row["video_id"], next_part_line(row))
+        sys.exit(0)
+    if len(sys.argv) > 1 and sys.argv[1] == "sortplaylists":   # every series playlist in Part 1,2,3... order
+        yt, known = _yt(), _load()
+        skip = {"முழு கதைகள் – Tamil Full Stories", "தமிழ் குடும்ப கதைகள்", "குடும்ப கதைகள் – Tamil Family Stories"}
+        for name, pid in known.items():
+            if name not in skip:
+                print(name, "re-ordered" if sort_playlist(yt, pid) else "already in order")
         sys.exit(0)
     if len(sys.argv) > 2 and sys.argv[1] == "public":   # publish videos (comma list) right now
         for vid in sys.argv[2].split(","):
