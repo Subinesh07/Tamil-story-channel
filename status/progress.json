@@ -867,8 +867,8 @@
   "50": {
    "script": {
     "state": "done",
-    "note": "written; style [8, 9, 9], 3 logic problems fixed, foreign letters checked",
-    "at": "2026-12-06T23:48:30+00:00"
+    "note": "written; style [7, 8, 9], 5 logic problems fixed, foreign letters checked",
+    "at": "2026-12-10T12:03:31+00:00"
    }
   },
   "51": {
@@ -938,6 +938,12 @@
   }
  },
  "events": [
+  {
+   "at": "2026-12-10T12:03:31+00:00",
+   "row": "50",
+   "level": "info",
+   "msg": "Story written: 62 வயது அம்மாவை வீட்டை விட்டு விரட்ட நினைத்த மகன்… வங்கிக் கணக்கு புத்தகத்தில் ஒ"
+  },
   {
    "at": "2026-12-10T05:52:56+00:00",
    "row": "50",
@@ -1411,12 +1417,6 @@
    "row": "25",
    "level": "info",
    "msg": "Video scheduled on YouTube (dc-R-0C4otg)"
-  },
-  {
-   "at": "2026-11-29T22:57:46+00:00",
-   "row": "",
-   "level": "info",
-   "msg": "Row 25: 1 extra Shorts scheduled (next afternoons, 1 PM)"
   }
  ],
  "limits": {
