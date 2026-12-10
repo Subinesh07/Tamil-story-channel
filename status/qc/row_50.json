@@ -1,0 +1,15 @@
+{
+ "row": "50",
+ "series": "தமிழ் குடும்ப கதைகள்",
+ "part": "1",
+ "overlap": 0.031,
+ "score": 2,
+ "block": [
+  "title promises something the story does not show: The mother never sells her son's shop, nor does she become a billionaire mother-in-law.",
+  "scenes out of order or repeated: 56. பிரகாஷ் உடனே அம்மா காலில் விழுந்து vs 431. பிரகாஷ் முகத்துல பயம் தெரிஞ்சது, அவன் அம்மா கிட்ட மன்னிப்பு கேட்டான்",
+  "storytelling score 2/10: Over 300 lines of repetitive filler describing family harmony are wedged between two separate apology and revelation scenes that contradict each other."
+ ],
+ "notes": [
+  "description lacks the fiction line (added at upload)"
+ ]
+}
