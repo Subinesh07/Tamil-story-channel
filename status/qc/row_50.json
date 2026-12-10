@@ -2,12 +2,11 @@
  "row": "50",
  "series": "தமிழ் குடும்ப கதைகள்",
  "part": "1",
- "overlap": 0.031,
- "score": 2,
+ "overlap": 0.028,
+ "score": 4,
  "block": [
-  "title promises something the story does not show: The mother never sells her son's shop, nor does she become a billionaire mother-in-law.",
-  "scenes out of order or repeated: 56. பிரகாஷ் உடனே அம்மா காலில் விழுந்து vs 431. பிரகாஷ் முகத்துல பயம் தெரிஞ்சது, அவன் அம்மா கிட்ட மன்னிப்பு கேட்டான்",
-  "storytelling score 2/10: Over 300 lines of repetitive filler describing family harmony are wedged between two separate apology and revelation scenes that contradict each other."
+  "scenes out of order or repeated: 32. சுமதிக்கு மூணு மாசத்துக்கு முன்னாடி சமையலறைல நடந்த முதல் அவமானம் vs 49. மூன்று மாசத்துக்கு முன்னாடி தான் அந்த முதல் அவமானம் சமையலறையில் நடந்துச்சு",
+  "storytelling score 4/10: The narrative is plagued by structural confusion and clumsy scene loops, repeating the kitchen coffee flashback twice and abruptly jumping between the present courier reveal and past memories."
  ],
  "notes": [
   "description lacks the fiction line (added at upload)"
