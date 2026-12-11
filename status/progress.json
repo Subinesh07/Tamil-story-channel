@@ -869,6 +869,31 @@
     "state": "done",
     "note": "written; style [9, 7, 9], 4 logic problems fixed, foreign letters checked",
     "at": "2026-12-11T05:24:40+00:00"
+   },
+   "voice": {
+    "state": "done",
+    "note": "Leda voice ready, listening check and click check passed",
+    "at": "2026-12-11T13:49:03+00:00"
+   },
+   "pictures": {
+    "state": "done",
+    "note": "60 pictures, all real and different",
+    "at": "2026-12-11T13:57:32+00:00"
+   },
+   "video": {
+    "state": "done",
+    "note": "25.8 min, quality check passed",
+    "at": "2026-12-11T14:11:37+00:00"
+   },
+   "short": {
+    "state": "done",
+    "note": "Short ZI_fwBNC_yQ scheduled 30 min after the video",
+    "at": "2026-12-11T16:16:25+00:00"
+   },
+   "upload": {
+    "state": "done",
+    "note": "https://youtu.be/G4n12gLAxgc scheduled 2026-12-13T11:00",
+    "at": "2026-12-11T16:18:11+00:00"
    }
   },
   "51": {
@@ -945,6 +970,18 @@
   }
  },
  "events": [
+  {
+   "at": "2026-12-11T16:18:11+00:00",
+   "row": "50",
+   "level": "info",
+   "msg": "Video scheduled on YouTube (G4n12gLAxgc)"
+  },
+  {
+   "at": "2026-12-11T16:17:56+00:00",
+   "row": "",
+   "level": "info",
+   "msg": "Row 50: 1 extra Shorts scheduled (next afternoons, 1 PM)"
+  },
   {
    "at": "2026-12-11T05:32:05+00:00",
    "row": "56",
@@ -1412,24 +1449,12 @@
    "row": "",
    "level": "info",
    "msg": "Row 14: new thumbnail tried (7 views vs average 137)"
-  },
-  {
-   "at": "2026-11-30T16:04:39+00:00",
-   "row": "26",
-   "level": "warn",
-   "msg": "Paused: voice check could not run (gemini-3.5-flash HTTP 503); will retry next run"
-  },
-  {
-   "at": "2026-11-30T13:39:09+00:00",
-   "row": "",
-   "level": "info",
-   "msg": "Full-story compilation of Amma's House uploaded: _cbJjecYb0c (public 01 Dec 03:00 PM)"
   }
  ],
  "limits": {
   "cloudflare": {
    "blocked_at": "2026-12-09T04:14:17+00:00",
-   "worked_at": "2026-12-09T18:11:24+00:00",
+   "worked_at": "2026-12-11T13:50:09+00:00",
    "note": "Cloudflare daily free allowance used up (HTTP 429: {\"errors\":[{\"message\":\"AiError: AiError: you have used up your daily free allocation of 10,000 neur",
    "last_reset_seen": "2026-12-09T18:11:24+00:00"
   },
@@ -1438,7 +1463,7 @@
    "note": "Pollinations free allowance used up"
   },
   "leda": {
-   "worked_at": "2026-12-09T18:06:39+00:00"
+   "worked_at": "2026-12-11T13:48:13+00:00"
   },
   "cloudflare_2": {
    "worked_at": "2026-12-09T04:14:21+00:00",
@@ -1719,6 +1744,17 @@
     "ரொம்பவே எமோஷனலா இருந்துச்சு"
    ],
    "at": "2026-12-09T07:10:39+00:00"
+  },
+  "50": {
+   "post": "🌙 ஊட்டி ரூம் 13-ல் கணவன் மாயம்: 2 நாள் கழித்து வந்த போன் கால்!\n\n20 வருஷமா பூட்டப்பட்ட ரூம் 13-ல் கணவனுக்கு என்ன ஆச்சு?\nஊட்டி போன கணவன் 2 நாளா ஆளையே காணோம்...\nநள்ளிரவுல வந்த அந்த Mysterious போன் கால் யாரோடது?\n\n▶️ https://youtu.be/G4n12gLAxgc\n⏰ காலை 11 மணிக்கு – நிலா கதைகள்\n#நிலாகதைகள் #TamilStory",
+   "poll": "🗳️ கணவன் ரூம் 13-க்குள்ள போக என்ன காரணமா இருக்கும்?",
+   "options": [
+    "பழைய பழிவாங்கல் சம்பவம்",
+    "பயங்கரமான பேய் சதி",
+    "கடத்தல்காரங்க பண்ணின வேலை",
+    "தவறுதலா உள்ள மாட்டிக்கிட்டான்"
+   ],
+   "at": "2026-12-11T16:18:09+00:00"
   }
  }
 }

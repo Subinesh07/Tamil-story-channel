@@ -2,13 +2,11 @@
  "row": "50",
  "series": "தமிழ் குடும்ப கதைகள்",
  "part": "1",
- "overlap": 0.028,
- "score": 4,
- "block": [
-  "scenes out of order or repeated: 32. சுமதிக்கு மூணு மாசத்துக்கு முன்னாடி சமையலறைல நடந்த முதல் அவமானம் vs 49. மூன்று மாசத்துக்கு முன்னாடி தான் அந்த முதல் அவமானம் சமையலறையில் நடந்துச்சு",
-  "storytelling score 4/10: The narrative is plagued by structural confusion and clumsy scene loops, repeating the kitchen coffee flashback twice and abruptly jumping between the present courier reveal and past memories."
- ],
+ "overlap": 0.038,
+ "score": 7,
+ "block": [],
  "notes": [
-  "description lacks the fiction line (added at upload)"
+  "description lacks the fiction line (added at upload)",
+  "weakest point (7/10): The plot relies on overly convenient contrivances, such as finding a secret underground tunnel map drawn on an old bank passbook left inside a car glovebox."
  ]
 }

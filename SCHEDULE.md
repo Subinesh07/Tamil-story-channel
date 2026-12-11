@@ -45,7 +45,7 @@ One story a day (time varies by weekday) + Doomsday Sat/Sun 11 AM, IST. Updated 
 | 2026-12-11 | 44 | The Mystery of the Village Lantern | Malaichaaral Grandfather Stories – Full Story | done | [hzrbXCeGVmo](https://youtu.be/hzrbXCeGVmo) |
 | 2026-12-12 | 39 | Appa's Forgotten Journal | Appa's Forgotten Journal Part 1 | parked |  |
 | 2026-12-12 | 47 | Appa's Forgotten Journal | Appa's Forgotten Journal – Full Story | processing |  |
-| 2026-12-13 | 50 | Ooty Room 13 Mystery: The Frantic Call and Dark Secrets of Hilltop Resort | pending |  |
+| 2026-12-13 | 50 | Ooty Room 13 Mystery: The Frantic Call and Dark Secrets of Hilltop Resort | done | [G4n12gLAxgc](https://youtu.be/G4n12gLAxgc) |
 | 2026-12-14 | 51 | The Golden Passbook | pending |  |
 | 2026-12-15 | 52 | The Hallway Chair | pending |  |
 | 2026-12-16 | 53 | The Mother's Safe Deposit | pending |  |
@@ -58,4 +58,4 @@ One story a day (time varies by weekday) + Doomsday Sat/Sun 11 AM, IST. Updated 
 | 2027-01-23 | 45 | Appa's Forgotten Journal Part 2: The Ghost from the Past | Appa's Forgotten Journal Part 2 | parked |  |
 | 2027-01-24 | 46 | Appa's Forgotten Journal: The Final Verse | Appa's Forgotten Journal Part 3 | parked |  |
 
-Pending stories: **7** ⚠️ below 10, the Generate stories workflow will top this up.
+Pending stories: **6** ⚠️ below 10, the Generate stories workflow will top this up.
