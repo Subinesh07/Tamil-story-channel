@@ -45,16 +45,17 @@ One story a day (time varies by weekday) + Doomsday Sat/Sun 11 AM, IST. Updated 
 | 2026-12-11 | 44 | The Mystery of the Village Lantern | Malaichaaral Grandfather Stories – Full Story | done | [hzrbXCeGVmo](https://youtu.be/hzrbXCeGVmo) |
 | 2026-12-12 | 39 | Appa's Forgotten Journal | Appa's Forgotten Journal Part 1 | parked |  |
 | 2026-12-12 | 47 | Appa's Forgotten Journal | Appa's Forgotten Journal – Full Story | processing |  |
-| 2026-12-13 | 50 | The Disrespected Mother's Bank Passbook Secret | needs_fix |  |
+| 2026-12-13 | 50 | Ooty Room 13 Mystery: The Frantic Call and Dark Secrets of Hilltop Resort | pending |  |
 | 2026-12-14 | 51 | The Golden Passbook | pending |  |
 | 2026-12-15 | 52 | The Hallway Chair | pending |  |
 | 2026-12-16 | 53 | The Mother's Safe Deposit | pending |  |
 | 2026-12-17 | 54 | The Secret in the Bank Passbook: A Mother's Dignity | pending |  |
 | 2026-12-18 | 55 | Pushed to the Living Room Floor: The Bank Passbook Twist | pending |  |
+| 2026-12-19 | 56 | The Hallway Mother and the Passbook Secret | pending |  |
 | 2027-01-20 | 41 | The Mystery in the Vegetable Patch: Healing an Old Feud | Malaichaaral Grandfather Stories Part 4 | parked |  |
 | 2027-01-21 | 42 | Malaichaaral Grandpa Stories: The Weaver's Secret | Malaichaaral Grandfather Stories Part 5 | parked |  |
 | 2027-01-22 | 43 | The Kiln's Secret: The Final Lesson | Malaichaaral Grandfather Stories Part 6 | parked |  |
 | 2027-01-23 | 45 | Appa's Forgotten Journal Part 2: The Ghost from the Past | Appa's Forgotten Journal Part 2 | parked |  |
 | 2027-01-24 | 46 | Appa's Forgotten Journal: The Final Verse | Appa's Forgotten Journal Part 3 | parked |  |
 
-Pending stories: **5** ⚠️ below 10, the Generate stories workflow will top this up.
+Pending stories: **7** ⚠️ below 10, the Generate stories workflow will top this up.

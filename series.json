@@ -918,6 +918,21 @@
       "premise_en": "Standalone emotional family stories, a new family every week.",
       "characters": [],
       "arc": []
+    },
+    {
+      "id": "golden-1",
+      "genre": "family emotional",
+      "status": "done",
+      "parts_total": 1000,
+      "parts_done": 1,
+      "so_far": [
+        "Leelavathi, a 62-year-old widow, is slowly marginalized in her own home by her son Mahesh and daughter-in-law Gayathri. They move her to the hall, stop giving her tea, and eventually try to force her to sign papers to sell the house. However, Leelavathi reveals a secret bank passbook that proves she has been quietly paying the property taxes and that the house title is tied to a life-interest clause her late husband arranged. Facing the reality that they cannot sell the house without her and that she has been their silent benefactor, Mahesh and Gayathri realize their greed and beg for forgiveness. The story ends with Leelavathi reclaiming her space and dignity."
+      ],
+      "title_ta": "தமிழ் குடும்ப கதைகள்",
+      "title_en": "Tamil Family Stories",
+      "premise_en": "Standalone emotional family stories, a new family every week.",
+      "characters": [],
+      "arc": []
     }
   ]
 }
