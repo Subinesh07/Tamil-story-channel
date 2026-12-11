@@ -1,16 +1,16 @@
-Updated 2026-12-10
+Updated 2026-12-11
 
-⏱️ Watch hours (all time): 137.1 / 4000  (3.4%)
-⏱️ Watch hours (last 28 days, what YouTube counts): 137.1
-👀 Views: 10890 | average view time 1:16
+⏱️ Watch hours (all time): 140.1 / 4000  (3.5%)
+⏱️ Watch hours (last 28 days, what YouTube counts): 140.1
+👀 Views: 11117 | average view time 1:17
 👥 Subscribers gained 36, lost 2
 
 📺 Per video: views | watch h | avg view | % watched
   காட்டுக்குள் மாட்டிய 4 பேரின் தவிப்பு! 400 வர | 1012 | 4.2h | 0:20 | 38%
-  ஜெயிலுக்கு போன மகள்… 1 கடிதம் மாற்றிய தலைவிதி | 828 | 2.4h | 0:15 | 23%
+  ஜெயிலுக்கு போன மகள்… 1 கடிதம் மாற்றிய தலைவிதி | 829 | 2.4h | 0:15 | 23%
   அப்பா எழுதிய அந்த ஒரு வார்த்தை | 742 | 10.4h | 3:53 | 26%
   அம்மாவை வீட்டை விட்டு வெளியேற்றிய மகன்: 4வது  | 592 | 3.0h | 0:24 | 41%
-  மாமரம் யாருக்கு? தாதா பாட்டி சொன்ன ரகசியம்… அ | 568 | 1.3h | 0:14 | 22%
+  மாமரம் யாருக்கு? தாதா பாட்டி சொன்ன ரகசியம்… அ | 569 | 1.3h | 0:14 | 22%
   20 வருட ரகசியக் கடன் பத்திரம்… துரோகியின் முக | 566 | 1.0h | 0:09 | 15%
   அம்மாவை வீட்டை விட்டு வெளியேற்றிய மகன்: 4வது  | 546 | 2.6h | 0:22 | 36%
   20 வயதில் ராஜாவான அலெக்சாண்டர்: 48,000 வீரர்க | 507 | 3.4h | 0:45 | 84%
@@ -27,10 +27,10 @@ Updated 2026-12-10
   ஜெயிலுக்கு போன மகள்… 1 கடிதம் மாற்றிய தலைவிதி: 76% / 23% / 12% / 9%
   அப்பா எழுதிய அந்த ஒரு வார்த்தை: 32% / 29% / 26% / 20%
 
-🚦 Where views come from (last 28 days): SHORTS 7195, SUBSCRIBER 1420, RELATED_VIDEO 1249, YT_SEARCH 592, YT_CHANNEL 243, YT_OTHER_PAGE 70
+🚦 Where views come from (last 28 days): SHORTS 7323, SUBSCRIBER 1432, RELATED_VIDEO 1273, YT_SEARCH 638, YT_CHANNEL 250, YT_OTHER_PAGE 74
 
 🧪 Experiment since 2026-11-26 (longer horror, Tamil+English titles, face thumbnails)
    long videos | avg views | avg view time | % watched | subs gained per video
-   before   9 |     183 | 1:57 |   14% | 0.3
-   after   17 |      71 | 2:39 |   18% | 0.3
-   Verdict: ➖ mixed/no clear change: better view time; worse views
+   before   9 |     183 | 1:55 |   14% | 0.3
+   after   18 |      69 | 2:34 |   17% | 0.3
+   Verdict: ➖ mixed/no clear change: better view time; worse views, subs
