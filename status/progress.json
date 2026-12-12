@@ -971,6 +971,12 @@
  },
  "events": [
   {
+   "at": "2026-12-12T06:02:17+00:00",
+   "row": "51",
+   "level": "warn",
+   "msg": "Row 51 held by quality control: title promises something the story does not show: The script does not mention a ₹50,000 pension or its loss anywhere. | scenes out of order or repeated: 301. ஜன்னல் ஓரத்துல இருந்த கயிறு அசைஞ்சுட்டு இருந்தது.."
+  },
+  {
    "at": "2026-12-12T00:51:57+00:00",
    "row": "",
    "level": "info",
@@ -1443,12 +1449,6 @@
    "row": "",
    "level": "info",
    "msg": "Row 26: 1 extra Shorts scheduled (next afternoons, 1 PM)"
-  },
-  {
-   "at": "2026-11-30T20:32:36+00:00",
-   "row": "",
-   "level": "info",
-   "msg": "Row 21: new thumbnail tried (7 views vs average 137)"
   }
  ],
  "limits": {
