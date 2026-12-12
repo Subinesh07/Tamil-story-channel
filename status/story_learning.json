@@ -1,8 +1,22 @@
 {
- "updated": "2026-12-11",
- "videos": 0,
- "by_type": {},
- "by_narration": {},
+ "updated": "2026-12-12",
+ "videos": 1,
+ "by_type": {
+  "5": {
+   "videos": 1,
+   "pct": 17.0,
+   "avg_sec": 220,
+   "views": 26
+  }
+ },
+ "by_narration": {
+  "friend": {
+   "videos": 1,
+   "pct": 17.0,
+   "avg_sec": 220,
+   "views": 26
+  }
+ },
  "best_types": [],
  "best_narration": ""
 }
