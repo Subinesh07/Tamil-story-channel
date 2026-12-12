@@ -6,9 +6,9 @@
 
 **Story dimensions:** ? / ? / ? / ? / ? / ? / ?
 
-**Quality control:** score -, blocks: none, notes: -
+**Quality control:** score 3, blocks: ['title promises something the story does not show: The script does not mention a ₹50,000 pension or its loss anywhere.', 'scenes out of order or repeated: 301. ஜன்னல் ஓரத்துல இருந்த கயிறு அசைஞ்சுட்டு இருந்தது... vs 329. கனகவள்ளி அவங்களை பார்த்து ஒரு சின்ன புன்னகை செஞ்சாங்க.', "plot repeats 'Amma's House'", 'storytelling score 3/10: The script has a chaotic narrative structure with contradictory plot loops (escaping through a window, magically reappearing, reconciling, and then suddenly evicting the family) alongside a missing title hook.'], notes: ['description lacks the fiction line (added at upload)']
 
-**Status:** pending 
+**Status:** needs_fix QC: title promises something the story does not show: The script does not mention a ₹50,000 pension or its loss anywhere. | scenes out of order or repeated: 301. ஜன்னல் ஓரத்துல இருந்த கயிறு அசைஞ்சுட்டு இருந்தது... vs 329. கனகவள்ளி அவங்களை பார்த்து ஒரு சின்ன புன்னகை செஞ்சாங்க. | plot repeats 'Amma's House' | storytelling score 3/10: The script has a chaotic narrative structure with contradictory plot l
 
 ---
 
