@@ -971,6 +971,12 @@
  },
  "events": [
   {
+   "at": "2026-12-12T22:35:45+00:00",
+   "row": "52",
+   "level": "warn",
+   "msg": "Row 52 held by quality control: title promises something the story does not show: The script mentions forty-five thousand rupees and three and a half lakhs, but never mentions the 45 lakhs promised in the title. | scenes out of order or rep"
+  },
+  {
    "at": "2026-12-12T06:02:17+00:00",
    "row": "51",
    "level": "warn",
@@ -1443,12 +1449,6 @@
    "row": "26",
    "level": "info",
    "msg": "Video scheduled on YouTube (H5TaSNvENuE)"
-  },
-  {
-   "at": "2026-12-01T08:12:36+00:00",
-   "row": "",
-   "level": "info",
-   "msg": "Row 26: 1 extra Shorts scheduled (next afternoons, 1 PM)"
   }
  ],
  "limits": {
