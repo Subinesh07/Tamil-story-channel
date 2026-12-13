@@ -971,6 +971,12 @@
  },
  "events": [
   {
+   "at": "2026-12-13T11:45:51+00:00",
+   "row": "47",
+   "level": "warn",
+   "msg": "Row 47 held: scenes out of order: \"அந்த மர்ம மனிதர் இப்போ ஒரு பெரிய உண்மையை உடைக்கப் போறாரு!\" / \"இயல் காலையில எழுந்து பார்த்தப்போ அவளோட சோஷியல் மீடியா பேஜே திணறிப் போயிருந்தது\""
+  },
+  {
    "at": "2026-12-13T11:27:23+00:00",
    "row": "47",
    "level": "warn",
@@ -1443,12 +1449,6 @@
    "row": "",
    "level": "info",
    "msg": "Row 27: 1 extra Shorts scheduled (next afternoons, 1 PM)"
-  },
-  {
-   "at": "2026-12-01T10:44:21+00:00",
-   "row": "",
-   "level": "info",
-   "msg": "Full-story compilation of Amma's House uploaded: 5BHbC6T-V6c (public 01 Dec 05:13 PM)"
   }
  ],
  "limits": {
