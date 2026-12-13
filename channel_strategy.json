@@ -8,14 +8,14 @@
     "friendship or romance": 3
   },
   "trending_themes": [
+    "மனைவி",
     "முன்னாள்",
+    "கணவன்",
+    "விளக்கம்",
     "குழந்தையைக்",
     "கொலைகார",
     "பேய்களை",
-    "கண்டுபிடிக்கும்",
-    "விளக்கம்",
-    "மனைவி",
-    "வீட்டில்"
+    "கண்டுபிடிக்கும்"
   ],
   "engagement_push": false,
   "history": [
@@ -93,6 +93,12 @@
       "date": "2026-12-10",
       "changes": [
         "Story writer will lean towards these popular themes (ideas only): முன்னாள், குழந்தையைக், கொலைகார, பேய்களை, கண்டுபிடிக்கும், விளக்கம், மனைவி, வீட்டில்"
+      ]
+    },
+    {
+      "date": "2026-12-13",
+      "changes": [
+        "Story writer will lean towards these popular themes (ideas only): மனைவி, முன்னாள், கணவன், விளக்கம், குழந்தையைக், கொலைகார, பேய்களை, கண்டுபிடிக்கும்"
       ]
     }
   ]
