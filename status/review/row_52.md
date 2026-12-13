@@ -6,9 +6,9 @@
 
 **Story dimensions:** ? / ? / ? / ? / ? / ? / ?
 
-**Quality control:** score -, blocks: none, notes: -
+**Quality control:** score 3, blocks: ['title promises something the story does not show: The script mentions forty-five thousand rupees and three and a half lakhs, but never mentions the 45 lakhs promised in the title.', 'scenes out of order or repeated: 88. நாகம்மா ரொம்ப அமைதியா அந்த ஸ்டீல் டிரங்க்பெட்டியின் பக்கத்துல போய் நின்னுக்கிட்டாங்க vs 249. அவங்க பெட்டியை திறக்குறதை பாத்துட்டு ஜீவா முகம் ஒரு மாதிரி மாறிப்போச்சு', 'storytelling score 3/10: The narrative restarts its climax after line 247, repeating the opening of the trunk box and the passbook reveal that had already resolved earlier.'], notes: ['description lacks the fiction line (added at upload)']
 
-**Status:** pending 
+**Status:** needs_fix QC: title promises something the story does not show: The script mentions forty-five thousand rupees and three and a half lakhs, but never mentions the 45 lakhs promised in the title. | scenes out of order or repeated: 88. நாகம்மா ரொம்ப அமைதியா அந்த ஸ்டீல் டிரங்க்பெட்டியின் பக்கத்துல போய் நின்னுக்கிட்டாங்க vs 249. அவங்க பெட்டியை திறக்குறதை பாத்துட்டு ஜீவா முகம் ஒரு மாதிரி மாறிப்போச்சு | storytelling s
 
 ---
 
