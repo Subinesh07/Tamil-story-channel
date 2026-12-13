@@ -899,8 +899,8 @@
   "51": {
    "script": {
     "state": "done",
-    "note": "written; style [9, 8, 9], 5 logic problems fixed, foreign letters checked",
-    "at": "2026-12-07T05:24:41+00:00"
+    "note": "written; style [9, 8, 10], 6 logic problems fixed, foreign letters checked",
+    "at": "2026-12-13T11:52:36+00:00"
    }
   },
   "52": {
@@ -970,6 +970,12 @@
   }
  },
  "events": [
+  {
+   "at": "2026-12-13T11:52:36+00:00",
+   "row": "51",
+   "level": "info",
+   "msg": "Story written: ஊட்டி ரிசார்ட் அறை 13 ரகசியம்: 2 நாள் காணாமல் போன கணவர்!"
+  },
   {
    "at": "2026-12-12T22:35:45+00:00",
    "row": "52",
@@ -1443,12 +1449,6 @@
    "row": "",
    "level": "info",
    "msg": "Full-story compilation of Amma's House uploaded: 5BHbC6T-V6c (public 01 Dec 05:13 PM)"
-  },
-  {
-   "at": "2026-12-01T08:12:43+00:00",
-   "row": "26",
-   "level": "info",
-   "msg": "Video scheduled on YouTube (H5TaSNvENuE)"
   }
  ],
  "limits": {
