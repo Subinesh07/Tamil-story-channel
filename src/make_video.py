@@ -17,7 +17,7 @@ import re
 
 from config import (ROOT, CHANNEL_NAME_EN, CHANNEL_NAME_TA, IMAGE_STYLE, INTRO_LINES, OUTPUT_DIR,
                     OUTRO_LINES, TTS_ENGINE, WORK_DIR)
-from ffutil import run
+from ffutil import ffprobe_duration, run
 from image_provider import generate_all, get_provider, make_card, make_outro_card
 from quality import quality_gate
 from render import render_video
@@ -271,8 +271,11 @@ def produce(row, upload=True, check_duration=True):
         # 29 Nov: listen to the full voice track (same timeline as the video). Music and sound effects are our
         # own files with no speech; checking without them avoids false alarms from soft background music.
         heard = narration if narration.exists() else out / video.name
+        # 13 Dec: on a 31-min full story the 1-second listening pass ran >1 h and the run hit its 6-h limit, leaving
+        # row 47 stuck in "processing". Long videos keep the 5-second pass + the full transcript, not the 1-s pass.
+        long_video = ffprobe_duration(heard) > 900
         bad = (english_windows(heard, skip_start=10, skip_end=25)
-               + english_strict(heard, skip_start=3, skip_end=25))
+               + english_strict(heard, skip_start=3, skip_end=25, windows=not long_video))
         if bad:
             where = ", ".join(f"{s // 60}:{s % 60:02d}" for s, _ in bad[:8])
             update_row(row["id"], fail_reason=f"recheck_voice - Whisper heard English in the finished video at {where}")
@@ -593,6 +596,14 @@ def main():
             return 0
         make_and_upload_short(row, row["video_id"])
         return 0
+    # 13 Dec: a run that hit the 6-h limit left row 47 "processing" for 4 days. Runs never overlap (one queue),
+    # so a row still "processing" at the start of a run is left over from a killed run: put it back in line.
+    if not args.test:
+        for r in rows:
+            if r["status"] == "processing" and not r.get("video_id"):
+                log.warning("Row %s was left 'processing' by a killed run - back to pending", r["id"])
+                update_row(r["id"], status="pending")
+                r["status"] = "pending"
     if not args.row_id and not any(r["status"] == "pending" for r in rows):
         log.info("No pending stories yet - nothing to produce today.")
         return 0
