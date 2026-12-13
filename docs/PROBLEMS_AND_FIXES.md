@@ -59,3 +59,4 @@ matching Tamil script. **Whisper** (plain speech recognition, `src/langcheck.py`
 at 76-90%; Leda was reading our own style instructions ("…as written, never translate…"). Whisper now checks every
 Leda passage in 5-second steps and the finished video before upload; English anywhere = re-voice / no upload.
 Manual check of any video: Actions → "Language check" → file `story_<id>.mp4` (optional zoom "start end").
+| 13 Dec | Full story row 47 held by the order check: Part 3 of அப்பாவின் பழைய டயரி restarts the story from the beginning, so joining it made scenes go backwards. | Rebuilt row 47 from Parts 1+2 only (Part 2's 6 teaser lines dropped; Part 2 already ends the story). merge_parts.py now has `--cut ID:N` (exact lines to drop) and `--into ROW` (rewrite an existing merged row). The order check still runs again before voicing. |

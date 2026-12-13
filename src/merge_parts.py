@@ -31,7 +31,10 @@ def hook_len(sents):
     return 0
 
 
-def merge(ids, at, drop_hook=()):
+def merge(ids, at, drop_hook=(), cuts=None, into=None):
+    """cuts: {row_id: n} drops the first n lines of that part (exact; overrides drop_hook).
+    into: rewrite this existing row instead of adding a new one."""
+    cuts = cuts or {}
     rows = list(csv.DictReader(open(CSV, encoding="utf-8")))
     fields = list(rows[0].keys())
     parts = [next(r for r in rows if r["id"] == i) for i in ids]
@@ -39,7 +42,7 @@ def merge(ids, at, drop_hook=()):
     for p in parts:
         sents = split_sentences(p["script_ta"])
         marks = prompt_marks(p["scene_prompts"])
-        cut = hook_len(sents) if p["id"] in drop_hook else 0
+        cut = cuts.get(p["id"], hook_len(sents) if p["id"] in drop_hook else 0)
         base = len(sents_all)
         for k, (start, prompt) in enumerate(marks):
             start = 0 if start is None else start
@@ -56,7 +59,7 @@ def merge(ids, at, drop_hook=()):
     series_title = re.split(r"\|", first["title_ta"])[-1].strip()
     series_title = re.sub(r"\s*-\s*பகுதி\s*\d+\s*", "", series_title)
     head = first["title_ta"].split("|")[0].strip()
-    new_id = str(max(int(r["id"]) for r in rows) + 1)
+    new_id = into or str(max(int(r["id"]) for r in rows) + 1)
     thumb = json.loads(first["thumb_text"] or "{}")
     thumb["ribbon"] = "முழு கதை – ஒரே வீடியோவில்!"
     new = {k: "" for k in fields}
@@ -75,7 +78,12 @@ def merge(ids, at, drop_hook=()):
     for p in parts:
         p["status"] = "parked"
         p["fail_reason"] = (p["fail_reason"] + f" merged_into:{new_id}").strip()
-    rows.append(new)
+    if into:
+        old = next(r for r in rows if r["id"] == into)
+        new["publish_at"] = at or old["publish_at"]
+        old.update(new)
+    else:
+        rows.append(new)
     w = csv.DictWriter(open(CSV, "w", encoding="utf-8", newline=""), fieldnames=fields)
     w.writeheader()
     w.writerows(rows)
@@ -88,5 +96,8 @@ if __name__ == "__main__":
     ap.add_argument("--rows", required=True)
     ap.add_argument("--at", required=True)
     ap.add_argument("--drop-hook", default="")
+    ap.add_argument("--cut", default="", help="exact lines to drop per part, e.g. 45:6,46:4")
+    ap.add_argument("--into", default="", help="rewrite this existing merged row")
     a = ap.parse_args()
-    merge(a.rows.split(","), a.at, set(filter(None, a.drop_hook.split(","))))
+    cuts = {k: int(v) for k, v in (c.split(":") for c in filter(None, a.cut.split(",")))}
+    merge(a.rows.split(","), a.at, set(filter(None, a.drop_hook.split(","))), cuts, a.into or None)
