@@ -69,7 +69,7 @@ def produce(row, upload=True, check_duration=True):
 
     # intro + story + outro; the wording rotates by story id so videos don't sound templated
     title = re.sub(r"\s*\(.*?\)\s*$", "", row["title_ta"].split("|")[0]).strip() or row["title_ta"]
-    part = row.get("part") or ""
+    part = "" if row.get("genre") == "family emotional" else (row.get("part") or "")   # complete stories have no part
     if part:
         title = f"{title}, பகுதி {part}"
     n = int(rid) if rid.isdigit() else 0
@@ -432,7 +432,7 @@ def opening_montage(scenes, images, story_imgs, first_pic=None, secs=30.0, cut=3
 
 def previous_part_link(row):
     """Link to the previous part of the same series (keeps viewers watching the whole series)."""
-    if not row.get("series_id") or not (row.get("part") or "").isdigit():
+    if not row.get("series_id") or not (row.get("part") or "").isdigit() or row.get("genre") == "family emotional":
         return ""
     want = str(int(row["part"]) - 1)
     for r in load_rows():
@@ -517,14 +517,14 @@ def drama_thumbnail(row, provider, work, out_path, n):
         bg.write_bytes(pics[min(len(pics) - 1, max(0, len(pics) // 2))].read_bytes())
     sname = series_name_for_thumb(row)
     path, layout = thumb_v2.make(bg, texts, out_path, genre=row.get("genre", ""), variant=n,
-                                 part=row.get("part") or "", series=sname)
+                                 part="" if row.get("genre") == "family emotional" else (row.get("part") or ""), series=sname)
     log.info("Thumbnail layout: %s", layout)
     # two more layouts of the same picture (no extra credits) for YouTube Studio "Test & compare"
     for k, tag in ((1, "B"), (2, "C")):
         try:
             alt = out_path.with_name(out_path.name.replace("_thumbnail.jpg", f"_thumbnail{tag}.jpg"))
             _, lay = thumb_v2.make(bg, texts, alt, genre=row.get("genre", ""), variant=n + k,
-                                   part=row.get("part") or "", series=sname)
+                                   part="" if row.get("genre") == "family emotional" else (row.get("part") or ""), series=sname)
             log.info("Test & compare thumbnail %s: %s", tag, lay)
         except Exception as e:
             log.info("Extra thumbnail %s skipped: %s", tag, str(e)[:80])

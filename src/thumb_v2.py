@@ -283,6 +283,8 @@ GENRE_LAYOUTS = {
 
 
 def make(bg, texts, out_path, genre="", variant=0, part="", series=""):
+    if genre == "family emotional":   # complete standalone story: a "பகுதி 1" badge told viewers it was unfinished
+        part, series = "", ""
     choices = GENRE_LAYOUTS.get(genre, list(LAYOUTS))
     name = choices[variant % len(choices)]
     texts = {k: (v or "").strip() for k, v in texts.items()}

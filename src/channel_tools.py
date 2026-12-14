@@ -145,7 +145,7 @@ def next_part_line(row):
     """'Next part tomorrow 8:30 PM' when it is already planned; never 'coming soon' for a finished story."""
     import csv
     from datetime import datetime
-    if not row.get("series_id"):
+    if not row.get("series_id") or row.get("genre") == "family emotional":   # complete story: no "part" promise
         return "தினமும் ஒரு புது கதை – Subscribe பண்ணி 🔔 அழுத்துங்க!"
     try:
         rows = list(csv.DictReader(open(ROOT / "stories.csv", encoding="utf-8")))
