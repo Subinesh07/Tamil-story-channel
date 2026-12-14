@@ -2,15 +2,18 @@
  "row": "20",
  "series": "அம்மாவின் வீடு",
  "part": "2",
- "overlap": 0.044,
- "score": 5,
+ "overlap": 0.048,
+ "score": 7,
  "block": [
+  "title promises something the story does not show: The title promises to reveal a 'mysterious end' for Kamakshi Paati, but the script ends on a cliffhanger with her still alive and confronting her daughter-in-law.",
   "name spelt differently: காமாட்சி: காமட்சி/காமாட்சி",
-  "storytelling score 5/10: The script drags heavily with repetitive dramatic fluff during the letter discovery, contains a continuity error (mentioning a landline phone and then switching to a tablet), and abruptly cuts off mid-sentence at the end."
+  "scenes out of order or repeated: 67. பாட்டி கைகளை நடுங்க அந்த கடிதத்தை மெதுவாக வெளியில் எடுத்தார்கள் vs 97. கையில் நடுங்க, பாட்டி அந்த லெட்டரை மெதுவா வெளியே எடுத்தாங்க",
+  "plot repeats 'If The Shadow Becomes Real'"
  ],
  "notes": [
   "template lines: இதெல்லாம் எப்படி ஆரம்பிச்சது, கொஞ்சம் பின்னாடி போவோம்",
   "description lacks the fiction line (added at upload)",
+  "weakest point (7/10): The narrative unnecessarily repeats the action of taking the letter out of the box twice and has a continuity error where the character plans to use a landline but suddenly finds a tablet instead.",
   "central conflict: property or inheritance"
  ]
 }

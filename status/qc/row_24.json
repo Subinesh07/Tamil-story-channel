@@ -2,14 +2,16 @@
  "row": "24",
  "series": "நிழல் நிஜமானால்",
  "part": "4",
- "overlap": 0.048,
- "score": 3,
+ "overlap": 0.049,
+ "score": 6,
  "block": [
-  "storytelling score 3/10: The narrative illogicality of repeating the confrontation loop after Iniya already exposed the villains with the video proof, coupled with the script abruptly cutting off mid-sentence at line 112."
+  "scenes out of order or repeated: In lines 47-50, Iniya and her mother are already at the hall and facing the crowd, but in lines 51-54, the scene resets as if she is just beginning to face the humiliation after the fake report narrative is established.",
+  "plot repeats 'The Silence That Saved Us'"
  ],
  "notes": [
   "template lines: கொஞ்சம் பின்னாடி போவோம்",
   "description lacks the fiction line (added at upload)",
+  "weakest point (6/10): The narrative rhythm is disjointed, featuring repetitive confrontation scenes where the same accusations and defensive reactions occur multiple times within the same setting.",
   "central conflict: property or inheritance"
  ]
 }

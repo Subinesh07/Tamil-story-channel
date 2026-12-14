@@ -2,14 +2,13 @@
  "row": "26",
  "series": "நிழல் நிஜமானால்",
  "part": "6",
- "overlap": 0.034,
- "score": 5,
- "block": [
-  "storytelling score 5/10: The episode script abruptly cuts off mid-sentence at line 118 without completing Vetri's reaction or reaching a proper conclusion/cliffhanger."
- ],
+ "overlap": 0.036,
+ "score": 8,
+ "block": [],
  "notes": [
   "template lines: இதெல்லாம் எப்படி ஆரம்பிச்சது",
   "description lacks the fiction line (added at upload)",
+  "weakest point (8/10): The opening flash-forward hook slightly weakens the dramatic tension of Vetri's eventual realization later in the scene.",
   "central conflict: property or inheritance"
  ]
 }

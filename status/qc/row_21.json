@@ -2,15 +2,17 @@
  "row": "21",
  "series": "அம்மாவின் வீடு",
  "part": "3",
- "overlap": 0.052,
- "score": 7,
+ "overlap": 0.059,
+ "score": 5,
  "block": [
-  "name spelt differently: Kamakshi: காமாகட்சி/காமாக்ஷி"
+  "name spelt differently: காமாகட்சி: காமாகட்சி/காமாகுமாரி",
+  "scenes out of order or repeated: 1. இந்த வீட்டை இன்னைக்கே விக்கணும்... 4. இதெல்லாம் எப்படி ஆரம்பிச்சது? (The script starts in the middle of a confrontation, then abruptly jumps to a backstory/memory, creating a disjointed narrative flow).",
+  "plot repeats 'If The Shadow Becomes Real'",
+  "storytelling score 5/10: The transition into the flashback is clunky and the confrontation scenes feel repetitive and overly melodramatic, lacking realistic tension."
  ],
  "notes": [
   "template lines: இதெல்லாம் எப்படி ஆரம்பிச்சது, கொஞ்சம் பின்னாடி போவோம்",
   "description lacks the fiction line (added at upload)",
-  "weakest point (7/10): The script cuts off abruptly mid-sentence at line 132 right at the climax cliffhanger.",
   "central conflict: property or inheritance"
  ]
 }

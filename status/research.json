@@ -1,17 +1,17 @@
 {
- "updated": "2026-12-07",
+ "updated": "2026-12-14",
  "videos": [
   {
    "id": "8UAOaEqCF5E",
    "title": "காட்டுக்குள் மாட்டிய 4 பேரின் தவிப்பு! 400 வருஷ இரகசியம்...… – கடைசில என்ன ஆச்சு? 🔥 #shorts",
    "published": "2026-11-25T07:30",
    "len": 55,
-   "views": 1011,
+   "views": 1013,
    "watch_min": 250,
    "avg_sec": 20,
    "avg_pct": 37.7,
    "subs": 1,
-   "likes": 6,
+   "likes": 7,
    "comments": 0,
    "shares": 0,
    "short": true,
@@ -19,10 +19,35 @@
    "ctr": null,
    "traffic": {
     "NO_LINK_OTHER": 0,
-    "YT_CHANNEL": 8,
+    "YT_CHANNEL": 9,
     "YT_SEARCH": 6,
     "NOTIFICATION": 2,
-    "SHORTS": 995
+    "SHORTS": 996
+   }
+  },
+  {
+   "id": "KEhQRK7kOgA",
+   "title": "ஜெயிலுக்கு போன மகள்… 1 கடிதம் மாற்றிய தலைவிதி! கடைசியில் அதிர்ச்சி! #shorts | Tamil Family Story",
+   "published": "2026-12-06T14:00",
+   "len": 65,
+   "views": 832,
+   "watch_min": 143,
+   "avg_sec": 15,
+   "avg_pct": 23.4,
+   "subs": 3,
+   "likes": 7,
+   "comments": 3,
+   "shares": 0,
+   "short": true,
+   "impressions": null,
+   "ctr": null,
+   "traffic": {
+    "NO_LINK_OTHER": 0,
+    "SUBSCRIBER": 4,
+    "YT_CHANNEL": 3,
+    "YT_SEARCH": 8,
+    "NOTIFICATION": 3,
+    "SHORTS": 814
    }
   },
   {
@@ -30,10 +55,10 @@
    "title": "அப்பா எழுதிய அந்த ஒரு வார்த்தை",
    "published": "2026-11-20T13:30",
    "len": 895,
-   "views": 736,
-   "watch_min": 557,
-   "avg_sec": 213,
-   "avg_pct": 23.9,
+   "views": 742,
+   "watch_min": 624,
+   "avg_sec": 233,
+   "avg_pct": 26.1,
    "subs": 1,
    "likes": 2,
    "comments": 0,
@@ -43,17 +68,17 @@
    "ctr": null,
    "kept": {
     "10s": 95,
-    "20s": 77,
-    "30s": 52,
-    "45s": 38,
-    "60s": 31,
-    "90s": 30,
-    "120s": 28,
-    "180s": 26,
-    "300s": 25,
-    "end": 13
+    "20s": 79,
+    "30s": 55,
+    "45s": 40,
+    "60s": 34,
+    "90s": 32,
+    "120s": 31,
+    "180s": 29,
+    "300s": 27,
+    "end": 16
    },
-   "vs_similar": 0.35,
+   "vs_similar": 0.41,
    "biggest_drops_at_sec": [
     27,
     18,
@@ -61,10 +86,10 @@
    ],
    "traffic": {
     "NO_LINK_OTHER": 0,
-    "SUBSCRIBER": 683,
+    "SUBSCRIBER": 684,
     "YT_CHANNEL": 16,
     "YT_SEARCH": 1,
-    "RELATED_VIDEO": 24,
+    "RELATED_VIDEO": 29,
     "YT_OTHER_PAGE": 4,
     "EXT_URL": 8
    }
@@ -96,11 +121,34 @@
    }
   },
   {
+   "id": "sphc_2K5NWY",
+   "title": "மாமரம் யாருக்கு? தாதா பாட்டி சொன்ன ரகசியம்… அந்த மர்மமான… – கடைசில என்ன… | Tamil Family Story",
+   "published": "2026-12-05T07:30",
+   "len": 64,
+   "views": 571,
+   "watch_min": 77,
+   "avg_sec": 14,
+   "avg_pct": 22.3,
+   "subs": 0,
+   "likes": 2,
+   "comments": 0,
+   "shares": 0,
+   "short": true,
+   "impressions": null,
+   "ctr": null,
+   "traffic": {
+    "NO_LINK_OTHER": 0,
+    "YT_CHANNEL": 1,
+    "YT_SEARCH": 13,
+    "SHORTS": 557
+   }
+  },
+  {
    "id": "9SAkbMxLqhk",
    "title": "20 வருட ரகசியக் கடன் பத்திரம்… துரோகியின் முகத்திரை கிழிந்த தருணம்! #shorts | Tamil Family Story",
    "published": "2026-12-03T14:00",
    "len": 62,
-   "views": 565,
+   "views": 567,
    "watch_min": 59,
    "avg_sec": 9,
    "avg_pct": 15.4,
@@ -114,10 +162,10 @@
    "traffic": {
     "NO_LINK_OTHER": 0,
     "SUBSCRIBER": 2,
-    "YT_CHANNEL": 1,
+    "YT_CHANNEL": 2,
     "YT_SEARCH": 3,
     "NOTIFICATION": 1,
-    "SHORTS": 557
+    "SHORTS": 559
    }
   },
   {
@@ -125,7 +173,7 @@
    "title": "அம்மாவை வீட்டை விட்டு வெளியேற்றிய மகன்: 4வது நாளில் வக்கீல்… – கடைசில என்ன… | Tamil Family Story",
    "published": "2026-11-30T07:30",
    "len": 63,
-   "views": 543,
+   "views": 546,
    "watch_min": 156,
    "avg_sec": 22,
    "avg_pct": 36.3,
@@ -140,7 +188,7 @@
     "NO_LINK_OTHER": 0,
     "SUBSCRIBER": 1,
     "YT_CHANNEL": 2,
-    "YT_SEARCH": 26,
+    "YT_SEARCH": 29,
     "YT_OTHER_PAGE": 1,
     "NOTIFICATION": 1,
     "SHORTS": 511,
@@ -222,13 +270,13 @@
   },
   {
    "id": "5BHbC6T-V6c",
-   "title": "63 வயசு அம்மாவை ஏமாற்றிய… | அம்மாவின் வீடு – முழு கதை (எல்லா 5 பகுதிகளும்) | Tamil Family Story",
+   "title": "கணவன் இறந்த பின் வீட்டை விட்டு துரத்தப்பட்ட 63 வயது அம்மா – அதே வீட்டுக்கு அவள் திரும்பி வந்த விதம்",
    "published": "2026-12-01T11:44",
    "len": 2916,
-   "views": 366,
-   "watch_min": 2445,
-   "avg_sec": 423,
-   "avg_pct": 14.5,
+   "views": 385,
+   "watch_min": 2578,
+   "avg_sec": 430,
+   "avg_pct": 14.8,
    "subs": 2,
    "likes": 3,
    "comments": 5,
@@ -240,8 +288,8 @@
     "10s": 97,
     "20s": 97,
     "30s": 97,
-    "45s": 49,
-    "60s": 49,
+    "45s": 48,
+    "60s": 48,
     "90s": 38,
     "120s": 32,
     "180s": 28,
@@ -256,12 +304,36 @@
    ],
    "traffic": {
     "NO_LINK_OTHER": 2,
-    "SUBSCRIBER": 21,
-    "YT_CHANNEL": 7,
+    "SUBSCRIBER": 27,
+    "YT_CHANNEL": 8,
     "YT_SEARCH": 3,
-    "RELATED_VIDEO": 308,
-    "YT_OTHER_PAGE": 21,
+    "RELATED_VIDEO": 319,
+    "YT_OTHER_PAGE": 22,
     "EXT_URL": 4
+   }
+  },
+  {
+   "id": "q-6YIu_OyJM",
+   "title": "62 வயசுல நடுத்தெருவில் நின்ற ரேவதி... ரூம் நம்பர் 13-ல்… – இதுக்கப்புறம்… | Tamil Family Story",
+   "published": "2026-12-11T07:30",
+   "len": 63,
+   "views": 333,
+   "watch_min": 58,
+   "avg_sec": 15,
+   "avg_pct": 24.9,
+   "subs": 0,
+   "likes": 2,
+   "comments": 2,
+   "shares": 0,
+   "short": true,
+   "impressions": null,
+   "ctr": null,
+   "traffic": {
+    "NO_LINK_OTHER": 0,
+    "SUBSCRIBER": 1,
+    "YT_CHANNEL": 1,
+    "YT_SEARCH": 20,
+    "SHORTS": 311
    }
   },
   {
@@ -269,10 +341,10 @@
    "title": "டூம்ஸ்டே 😱 மலையிலிருந்து தப்பித்த மீரா! 6 நாளில் அழியும்… #shorts",
    "published": "2026-11-22T06:00",
    "len": 54,
-   "views": 303,
+   "views": 305,
    "watch_min": 31,
-   "avg_sec": 12,
-   "avg_pct": 22.4,
+   "avg_sec": 11,
+   "avg_pct": 22.1,
    "subs": 0,
    "likes": 0,
    "comments": 0,
@@ -283,8 +355,33 @@
    "traffic": {
     "NO_LINK_OTHER": 0,
     "YT_CHANNEL": 3,
-    "YT_SEARCH": 13,
+    "YT_SEARCH": 15,
     "SHORTS": 287
+   }
+  },
+  {
+   "id": "oCsETTXSydc",
+   "title": "20 வருட ரகசியக் கடன் பத்திரம்… துரோகியின் முகத்திரை கிழிந்த… – கடைசில என்ன… | Tamil Family Story",
+   "published": "2026-12-04T07:30",
+   "len": 64,
+   "views": 293,
+   "watch_min": 23,
+   "avg_sec": 11,
+   "avg_pct": 17.8,
+   "subs": 0,
+   "likes": 3,
+   "comments": 0,
+   "shares": 0,
+   "short": true,
+   "impressions": null,
+   "ctr": null,
+   "traffic": {
+    "NO_LINK_OTHER": 0,
+    "SUBSCRIBER": 2,
+    "YT_CHANNEL": 1,
+    "YT_SEARCH": 43,
+    "NOTIFICATION": 1,
+    "SHORTS": 246
    }
   },
   {
@@ -313,38 +410,14 @@
    }
   },
   {
-   "id": "oCsETTXSydc",
-   "title": "20 வருட ரகசியக் கடன் பத்திரம்… துரோகியின் முகத்திரை கிழிந்த… – கடைசில என்ன… | Tamil Family Story",
-   "published": "2026-12-04T07:30",
-   "len": 64,
-   "views": 253,
-   "watch_min": 19,
-   "avg_sec": 9,
-   "avg_pct": 15.4,
-   "subs": 0,
-   "likes": 2,
-   "comments": 0,
-   "shares": 0,
-   "short": true,
-   "impressions": null,
-   "ctr": null,
-   "traffic": {
-    "NO_LINK_OTHER": 0,
-    "SUBSCRIBER": 2,
-    "YT_CHANNEL": 0,
-    "YT_SEARCH": 14,
-    "SHORTS": 237
-   }
-  },
-  {
    "id": "d606fCaZt70",
    "title": "அம்மாவுக்குத் தெரியாத அந்த ரகசியம்",
    "published": "2026-11-19T13:30",
    "len": 1254,
-   "views": 233,
-   "watch_min": 518,
-   "avg_sec": 184,
-   "avg_pct": 14.7,
+   "views": 242,
+   "watch_min": 556,
+   "avg_sec": 186,
+   "avg_pct": 14.8,
    "subs": 1,
    "likes": 3,
    "comments": 0,
@@ -354,17 +427,17 @@
    "ctr": null,
    "kept": {
     "10s": 98,
-    "20s": 66,
-    "30s": 66,
+    "20s": 67,
+    "30s": 67,
     "45s": 43,
     "60s": 38,
     "90s": 30,
-    "120s": 27,
+    "120s": 26,
     "180s": 26,
     "300s": 16,
-    "end": 10
+    "end": 9
    },
-   "vs_similar": 0.35,
+   "vs_similar": 0.34,
    "biggest_drops_at_sec": [
     25,
     38,
@@ -372,12 +445,37 @@
    ],
    "traffic": {
     "NO_LINK_OTHER": 2,
-    "SUBSCRIBER": 74,
+    "SUBSCRIBER": 77,
     "YT_CHANNEL": 11,
     "YT_SEARCH": 2,
-    "RELATED_VIDEO": 139,
+    "RELATED_VIDEO": 145,
     "YT_OTHER_PAGE": 3,
     "EXT_URL": 2
+   }
+  },
+  {
+   "id": "wiezQBXp_rU",
+   "title": "62 வயசுல நடுத்தெருவில் நின்ற ரேவதி... ரூம் நம்பர் 13-ல் ஒளிந்திருந்த பாஸ்புக்… | Tamil Family Story",
+   "published": "2026-12-10T14:00",
+   "len": 63,
+   "views": 239,
+   "watch_min": 86,
+   "avg_sec": 31,
+   "avg_pct": 49.7,
+   "subs": 2,
+   "likes": 3,
+   "comments": 1,
+   "shares": 0,
+   "short": true,
+   "impressions": null,
+   "ctr": null,
+   "traffic": {
+    "NO_LINK_OTHER": 0,
+    "SUBSCRIBER": 1,
+    "YT_CHANNEL": 4,
+    "YT_SEARCH": 33,
+    "NOTIFICATION": 2,
+    "SHORTS": 199
    }
   },
   {
@@ -429,10 +527,10 @@
    "title": "அப்பா மறைச்சு வச்ச அந்த உயில்… இனியா கண்டுபிடிச்சது என்ன? | நிழல் நிஜமானால் - பகுதி 1",
    "published": "2026-11-21T13:30",
    "len": 1138,
-   "views": 222,
-   "watch_min": 298,
-   "avg_sec": 135,
-   "avg_pct": 11.9,
+   "views": 227,
+   "watch_min": 357,
+   "avg_sec": 156,
+   "avg_pct": 13.8,
    "subs": 1,
    "likes": 3,
    "comments": 1,
@@ -441,18 +539,18 @@
    "impressions": null,
    "ctr": null,
    "kept": {
-    "10s": 98,
+    "10s": 99,
     "20s": 71,
-    "30s": 51,
-    "45s": 42,
-    "60s": 33,
-    "90s": 24,
-    "120s": 22,
-    "180s": 15,
-    "300s": 15,
-    "end": 5
+    "30s": 52,
+    "45s": 43,
+    "60s": 35,
+    "90s": 26,
+    "120s": 24,
+    "180s": 17,
+    "300s": 16,
+    "end": 7
    },
-   "vs_similar": 0.23,
+   "vs_similar": 0.26,
    "biggest_drops_at_sec": [
     23,
     34,
@@ -462,7 +560,7 @@
     "NO_LINK_OTHER": 0,
     "SUBSCRIBER": 100,
     "YT_CHANNEL": 12,
-    "RELATED_VIDEO": 109,
+    "RELATED_VIDEO": 114,
     "YT_OTHER_PAGE": 1
    }
   },
@@ -471,8 +569,8 @@
    "title": "சித்தப்பாவின் சதி... நடுத்தெருவில் நின்ற இனியா! 26 வயதில்… – கடைசில என்ன… | Tamil Family Story",
    "published": "2026-12-02T07:30",
    "len": 64,
-   "views": 213,
-   "watch_min": 15,
+   "views": 218,
+   "watch_min": 16,
    "avg_sec": 9,
    "avg_pct": 14.8,
    "subs": 1,
@@ -484,9 +582,9 @@
    "ctr": null,
    "traffic": {
     "NO_LINK_OTHER": 0,
-    "SUBSCRIBER": 1,
-    "YT_CHANNEL": 0,
-    "YT_SEARCH": 24,
+    "SUBSCRIBER": 3,
+    "YT_CHANNEL": 1,
+    "YT_SEARCH": 26,
     "NOTIFICATION": 2,
     "SHORTS": 186
    }
@@ -496,10 +594,10 @@
    "title": "20 வயதில் ராஜாவான அலெக்சாண்டர்: 48,000… | அலெட்சாண்டர்: ஒரு மாமனிதன் - பகுதி 1 | Tamil Real Story",
    "published": "2026-11-26T12:30",
    "len": 584,
-   "views": 160,
+   "views": 163,
    "watch_min": 59,
-   "avg_sec": 110,
-   "avg_pct": 18.9,
+   "avg_sec": 107,
+   "avg_pct": 18.4,
    "subs": 0,
    "likes": 2,
    "comments": 3,
@@ -508,30 +606,54 @@
    "impressions": null,
    "ctr": null,
    "kept": {
-    "10s": 76,
-    "20s": 72,
-    "30s": 48,
-    "45s": 34,
-    "60s": 34,
-    "90s": 24,
-    "120s": 28,
-    "180s": 24,
+    "10s": 77,
+    "20s": 73,
+    "30s": 50,
+    "45s": 33,
+    "60s": 33,
+    "90s": 23,
+    "120s": 27,
+    "180s": 23,
     "300s": 17,
     "end": 10
    },
-   "vs_similar": 0.4,
+   "vs_similar": 0.39,
    "biggest_drops_at_sec": [
-    29,
     35,
-    12
+    29,
+    23
    ],
    "traffic": {
     "NO_LINK_OTHER": 0,
     "SUBSCRIBER": 140,
     "YT_CHANNEL": 3,
-    "YT_SEARCH": 7,
-    "RELATED_VIDEO": 9,
+    "YT_SEARCH": 9,
+    "RELATED_VIDEO": 10,
     "YT_OTHER_PAGE": 1
+   }
+  },
+  {
+   "id": "sszY1bYTd6M",
+   "title": "அப்பா ஏன் என் கண்ணைப் பார்க்கல? – இதுக்கப்புறம் என்ன? 😱 #shorts | Tamil Family Story",
+   "published": "2026-12-09T07:30",
+   "len": 63,
+   "views": 152,
+   "watch_min": 20,
+   "avg_sec": 15,
+   "avg_pct": 23.9,
+   "subs": 0,
+   "likes": 2,
+   "comments": 1,
+   "shares": 0,
+   "short": true,
+   "impressions": null,
+   "ctr": null,
+   "traffic": {
+    "NO_LINK_OTHER": 0,
+    "SUBSCRIBER": 2,
+    "YT_CHANNEL": 4,
+    "YT_SEARCH": 11,
+    "SHORTS": 135
    }
   },
   {
@@ -556,6 +678,74 @@
     "YT_CHANNEL": 1,
     "YT_SEARCH": 3,
     "SHORTS": 135
+   }
+  },
+  {
+   "id": "dkhpdEC1UHM",
+   "title": "அப்பா மறைத்து வைத்த உயிலை கண்டுபிடித்த மகள் – சொத்துக்காக சொந்த சித்தப்பா போட்ட சதி என்ன?",
+   "published": "2026-12-07T06:30",
+   "len": 5113,
+   "views": 137,
+   "watch_min": 1569,
+   "avg_sec": 747,
+   "avg_pct": 14.6,
+   "subs": 1,
+   "likes": 4,
+   "comments": 3,
+   "shares": 0,
+   "short": false,
+   "impressions": null,
+   "ctr": null,
+   "kept": {
+    "10s": 99,
+    "20s": 99,
+    "30s": 99,
+    "45s": 99,
+    "60s": 99,
+    "90s": 44,
+    "120s": 44,
+    "180s": 32,
+    "300s": 29,
+    "end": 8
+   },
+   "vs_similar": 0.43,
+   "biggest_drops_at_sec": [
+    102,
+    153,
+    205
+   ],
+   "traffic": {
+    "NO_LINK_OTHER": 0,
+    "SUBSCRIBER": 17,
+    "YT_CHANNEL": 2,
+    "YT_SEARCH": 2,
+    "RELATED_VIDEO": 108,
+    "YT_OTHER_PAGE": 7,
+    "EXT_URL": 1
+   }
+  },
+  {
+   "id": "mRcYhyPlTGk",
+   "title": "அப்பா ஏன் என் கண்ணைப் பார்க்கல? – கடைசில என்ன ஆச்சு? 🔥 #shorts | Tamil Family Story",
+   "published": "2026-12-08T07:30",
+   "len": 65,
+   "views": 136,
+   "watch_min": 39,
+   "avg_sec": 40,
+   "avg_pct": 62.3,
+   "subs": 0,
+   "likes": 1,
+   "comments": 1,
+   "shares": 0,
+   "short": true,
+   "impressions": null,
+   "ctr": null,
+   "traffic": {
+    "NO_LINK_OTHER": 0,
+    "SUBSCRIBER": 1,
+    "YT_CHANNEL": 5,
+    "YT_SEARCH": 6,
+    "SHORTS": 124
    }
   },
   {
@@ -586,10 +776,10 @@
    "title": "மண்ணில் செய்த பறவை உடைந்தது… ஊரே தேடும் அந்த பழைய அச்சு எங்கே… – கடைசில என்ன… | Tamil Family Story",
    "published": "2026-11-30T07:30",
    "len": 55,
-   "views": 109,
-   "watch_min": 22,
-   "avg_sec": 25,
-   "avg_pct": 45.8,
+   "views": 112,
+   "watch_min": 23,
+   "avg_sec": 24,
+   "avg_pct": 44.9,
    "subs": 0,
    "likes": 1,
    "comments": 1,
@@ -599,9 +789,52 @@
    "ctr": null,
    "traffic": {
     "NO_LINK_OTHER": 0,
-    "YT_SEARCH": 44,
+    "YT_CHANNEL": 0,
+    "YT_SEARCH": 47,
     "NOTIFICATION": 2,
     "SHORTS": 63
+   }
+  },
+  {
+   "id": "YTo-dppN9Nw",
+   "title": "மாமரம் யாருக்கு? தாதா பாட்டி சொன்ன… | மழைச்சாரல் தாத்தா கதைகள் - பகுதி 2 | Tamil Family Story",
+   "published": "2026-12-04T11:30",
+   "len": 589,
+   "views": 110,
+   "watch_min": 75,
+   "avg_sec": 108,
+   "avg_pct": 18.4,
+   "subs": 0,
+   "likes": 2,
+   "comments": 2,
+   "shares": 0,
+   "short": false,
+   "impressions": null,
+   "ctr": null,
+   "kept": {
+    "10s": 79,
+    "20s": 68,
+    "30s": 55,
+    "45s": 45,
+    "60s": 37,
+    "90s": 29,
+    "120s": 26,
+    "180s": 18,
+    "300s": 13,
+    "end": 5
+   },
+   "vs_similar": 0.42,
+   "biggest_drops_at_sec": [
+    12,
+    18,
+    24
+   ],
+   "traffic": {
+    "NO_LINK_OTHER": 1,
+    "SUBSCRIBER": 80,
+    "YT_SEARCH": 1,
+    "RELATED_VIDEO": 25,
+    "YT_OTHER_PAGE": 3
    }
   },
   {
@@ -609,10 +842,10 @@
    "title": "அம்மா வீட்டை பறித்த மருமகள்.. கடைசியில் நடந்த அதிசயம் என்ன? -… –… | Tamil Family Story",
    "published": "2026-12-01T07:30",
    "len": 65,
-   "views": 106,
+   "views": 108,
    "watch_min": 19,
-   "avg_sec": 33,
-   "avg_pct": 51.2,
+   "avg_sec": 31,
+   "avg_pct": 48.6,
    "subs": 0,
    "likes": 3,
    "comments": 2,
@@ -624,9 +857,51 @@
     "NO_LINK_OTHER": 0,
     "SUBSCRIBER": 2,
     "YT_CHANNEL": 3,
-    "YT_SEARCH": 75,
+    "YT_SEARCH": 77,
     "NOTIFICATION": 2,
     "SHORTS": 24
+   }
+  },
+  {
+   "id": "epbXPHGouCY",
+   "title": "62 வயசுல நடுத்தெருவில் நின்ற ரேவதி... ரூம் நம்பர் 13-ல் ஒளிந்திருந்த பாஸ்புக்… | Tamil Family Story",
+   "published": "2026-12-10T10:30",
+   "len": 1499,
+   "views": 100,
+   "watch_min": 185,
+   "avg_sec": 143,
+   "avg_pct": 9.6,
+   "subs": 0,
+   "likes": 1,
+   "comments": 0,
+   "shares": 0,
+   "short": false,
+   "impressions": null,
+   "ctr": null,
+   "kept": {
+    "10s": 101,
+    "20s": 101,
+    "30s": 52,
+    "45s": 39,
+    "60s": 32,
+    "90s": 14,
+    "120s": 10,
+    "180s": 10,
+    "300s": 10,
+    "end": 6
+   },
+   "vs_similar": 0.31,
+   "biggest_drops_at_sec": [
+    30,
+    45,
+    90
+   ],
+   "traffic": {
+    "NO_LINK_OTHER": 0,
+    "SUBSCRIBER": 30,
+    "YT_SEARCH": 1,
+    "RELATED_VIDEO": 66,
+    "YT_OTHER_PAGE": 3
    }
   },
   {
@@ -652,6 +927,116 @@
     "YT_SEARCH": 3,
     "SHORTS": 91,
     "SOUND_PAGE": 1
+   }
+  },
+  {
+   "id": "hzrbXCeGVmo",
+   "title": "கிராமத்து விளக்கு காணோம்... திருடன் இவனா? கடைசியில் நடந்த… | மழைச்சாரல் தாத்தா கதைகள் – நிறைவு (பகுத",
+   "published": "2026-12-11T10:30",
+   "len": 2328,
+   "views": 96,
+   "watch_min": 411,
+   "avg_sec": 270,
+   "avg_pct": 11.6,
+   "subs": 0,
+   "likes": 1,
+   "comments": 1,
+   "shares": 0,
+   "short": false,
+   "impressions": null,
+   "ctr": null,
+   "kept": {
+    "10s": 100,
+    "20s": 100,
+    "30s": 100,
+    "45s": 40,
+    "60s": 27,
+    "90s": 22,
+    "120s": 21,
+    "180s": 18,
+    "300s": 17,
+    "end": 9
+   },
+   "vs_similar": 0.31,
+   "biggest_drops_at_sec": [
+    47,
+    70,
+    93
+   ],
+   "traffic": {
+    "NO_LINK_OTHER": 0,
+    "SUBSCRIBER": 7,
+    "YT_CHANNEL": 1,
+    "RELATED_VIDEO": 87,
+    "YT_OTHER_PAGE": 1
+   }
+  },
+  {
+   "id": "b7d6EYAE8o4",
+   "title": "வீட்டை இடிக்க வந்த பெரியப்பா... கைது செய்யப்பட்ட இனியா!… – கடைசில என்ன ஆச்சு?… | Tamil Family Story",
+   "published": "2026-12-06T07:30",
+   "len": 65,
+   "views": 94,
+   "watch_min": 18,
+   "avg_sec": 19,
+   "avg_pct": 30.2,
+   "subs": 1,
+   "likes": 3,
+   "comments": 1,
+   "shares": 0,
+   "short": true,
+   "impressions": null,
+   "ctr": null,
+   "traffic": {
+    "NO_LINK_OTHER": 0,
+    "SUBSCRIBER": 2,
+    "YT_CHANNEL": 2,
+    "YT_SEARCH": 8,
+    "NOTIFICATION": 2,
+    "SHORTS": 80
+   }
+  },
+  {
+   "id": "wgrxmMUqo5c",
+   "title": "20 வருட ரகசியக் கடன் பத்திரம்… துரோகியின்… | நிழல் நிஜமானால் - பகுதி 6 | Tamil Family Story",
+   "published": "2026-12-03T11:30",
+   "len": 597,
+   "views": 78,
+   "watch_min": 159,
+   "avg_sec": 127,
+   "avg_pct": 21.3,
+   "subs": 0,
+   "likes": 3,
+   "comments": 3,
+   "shares": 0,
+   "short": false,
+   "impressions": null,
+   "ctr": null,
+   "kept": {
+    "10s": 80,
+    "20s": 64,
+    "30s": 55,
+    "45s": 36,
+    "60s": 35,
+    "90s": 23,
+    "120s": 20,
+    "180s": 19,
+    "300s": 17,
+    "end": 19
+   },
+   "vs_similar": 0.45,
+   "biggest_drops_at_sec": [
+    12,
+    18,
+    36
+   ],
+   "traffic": {
+    "NO_LINK_OTHER": 0,
+    "SUBSCRIBER": 4,
+    "YT_SEARCH": 1,
+    "RELATED_VIDEO": 70,
+    "YT_OTHER_PAGE": 2,
+    "NOTIFICATION": 1
    }
   },
   {
@@ -726,6 +1111,75 @@
    }
   },
   {
+   "id": "ysWSnnnTehU",
+   "title": "ஜெயிலுக்கு போன மகள்… 1 கடிதம் மாற்றிய தலைவிதி! கடைசியில்… – இதுக்கப்புறம்… | Tamil Family Story",
+   "published": "2026-12-07T07:30",
+   "len": 65,
+   "views": 68,
+   "watch_min": 7,
+   "avg_sec": 14,
+   "avg_pct": 21.8,
+   "subs": 0,
+   "likes": 2,
+   "comments": 1,
+   "shares": 0,
+   "short": true,
+   "impressions": null,
+   "ctr": null,
+   "traffic": {
+    "NO_LINK_OTHER": 0,
+    "SUBSCRIBER": 4,
+    "YT_CHANNEL": 2,
+    "YT_SEARCH": 39,
+    "NOTIFICATION": 2,
+    "SHORTS": 21
+   }
+  },
+  {
+   "id": "e5vyQkVhD2s",
+   "title": "அம்மா வீட்டை பறித்த மருமகள்.. கடைசியில் நடந்த… | அம்மாவின் வீடு - பகுதி 5 | Tamil Family Story",
+   "published": "2026-11-30T11:30",
+   "len": 650,
+   "views": 65,
+   "watch_min": 86,
+   "avg_sec": 86,
+   "avg_pct": 13.3,
+   "subs": 0,
+   "likes": 3,
+   "comments": 3,
+   "shares": 1,
+   "short": false,
+   "impressions": null,
+   "ctr": null,
+   "kept": {
+    "10s": 73,
+    "20s": 52,
+    "30s": 32,
+    "45s": 23,
+    "60s": 22,
+    "90s": 17,
+    "120s": 17,
+    "180s": 17,
+    "300s": 8,
+    "end": 8
+   },
+   "vs_similar": 0.32,
+   "biggest_drops_at_sec": [
+    13,
+    20,
+    26
+   ],
+   "traffic": {
+    "NO_LINK_OTHER": 0,
+    "SUBSCRIBER": 5,
+    "YT_CHANNEL": 2,
+    "RELATED_VIDEO": 54,
+    "YT_OTHER_PAGE": 1,
+    "EXT_URL": 2,
+    "SHORTS_CONTENT_LINKS": 1
+   }
+  },
+  {
    "id": "ywEOgXnuU-s",
    "title": "டூம்ஸ்டே 😱 7 நாள்ல உலகமே இருட்டாகும்! மீரா கண்டுபிடிச்ச ரகசியம் #shorts",
    "published": "2026-11-21T06:00",
@@ -791,11 +1245,77 @@
    }
   },
   {
+   "id": "rA3FXTwsvw4",
+   "title": "விசேஷ மண்டபத்தில் 'மனநலம் சரியில்லை' என்ற அவமானம்… உயிலின் கடைசி வரியில் திருப்பம்!",
+   "published": "2026-12-01T11:30",
+   "len": 634,
+   "views": 62,
+   "watch_min": 67,
+   "avg_sec": 70,
+   "avg_pct": 11.1,
+   "subs": 0,
+   "likes": 1,
+   "comments": 2,
+   "shares": 0,
+   "short": false,
+   "impressions": null,
+   "ctr": null,
+   "kept": {
+    "10s": 72,
+    "20s": 50,
+    "30s": 35,
+    "45s": 30,
+    "60s": 24,
+    "90s": 15,
+    "120s": 11,
+    "180s": 9,
+    "300s": 7,
+    "end": 7
+   },
+   "vs_similar": 0.28,
+   "biggest_drops_at_sec": [
+    13,
+    19,
+    25
+   ],
+   "traffic": {
+    "NO_LINK_OTHER": 0,
+    "SUBSCRIBER": 7,
+    "YT_CHANNEL": 2,
+    "RELATED_VIDEO": 52,
+    "YT_OTHER_PAGE": 1
+   }
+  },
+  {
+   "id": "zDewI-tNAHw",
+   "title": "₹12 கோடி பத்திரம் வைத்திருந்த வாட்ச்மேன் அப்பா! அதிர்ச்சி உண்மை! –… | Tamil Family Story",
+   "published": "2026-12-10T07:30",
+   "len": 63,
+   "views": 62,
+   "watch_min": 19,
+   "avg_sec": 32,
+   "avg_pct": 51.0,
+   "subs": 0,
+   "likes": 3,
+   "comments": 2,
+   "shares": 0,
+   "short": true,
+   "impressions": null,
+   "ctr": null,
+   "traffic": {
+    "NO_LINK_OTHER": 0,
+    "SUBSCRIBER": 4,
+    "YT_CHANNEL": 4,
+    "YT_SEARCH": 14,
+    "SHORTS": 40
+   }
+  },
+  {
    "id": "hKfQK45bNIc",
    "title": "அம்மாவின் சொத்தை விற்க திட்டம் போட்ட மருமகள்! அதிர்ச்சி கொடுத்த… – கடைசில… | Tamil Family Story",
    "published": "2026-11-29T07:30",
    "len": 55,
-   "views": 60,
+   "views": 61,
    "watch_min": 11,
    "avg_sec": 19,
    "avg_pct": 35.7,
@@ -810,95 +1330,52 @@
     "NO_LINK_OTHER": 0,
     "SUBSCRIBER": 5,
     "YT_CHANNEL": 6,
-    "YT_SEARCH": 7,
+    "YT_SEARCH": 8,
     "SHORTS": 42
    }
   },
   {
-   "id": "e5vyQkVhD2s",
-   "title": "அம்மா வீட்டை பறித்த மருமகள்.. கடைசியில் நடந்த… | அம்மாவின் வீடு - பகுதி 5 | Tamil Family Story",
-   "published": "2026-11-30T11:30",
-   "len": 650,
+   "id": "VbIdo7nTar0",
+   "title": "மகனும் மருமகளும் போட்ட பிளான்.. காமாட்சி… | அம்மாவின் வீடு - பகுதி 2 | Tamil Family Story",
+   "published": "2026-11-27T14:49",
+   "len": 596,
    "views": 58,
-   "watch_min": 70,
-   "avg_sec": 76,
-   "avg_pct": 11.7,
+   "watch_min": 94,
+   "avg_sec": 104,
+   "avg_pct": 17.5,
    "subs": 0,
-   "likes": 3,
-   "comments": 3,
-   "shares": 1,
-   "short": false,
-   "impressions": null,
-   "ctr": null,
-   "kept": {
-    "10s": 73,
-    "20s": 51,
-    "30s": 29,
-    "45s": 20,
-    "60s": 18,
-    "90s": 15,
-    "120s": 15,
-    "180s": 15,
-    "300s": 7,
-    "end": 7
-   },
-   "vs_similar": 0.32,
-   "biggest_drops_at_sec": [
-    13,
-    20,
-    26
-   ],
-   "traffic": {
-    "NO_LINK_OTHER": 0,
-    "SUBSCRIBER": 3,
-    "YT_CHANNEL": 2,
-    "RELATED_VIDEO": 49,
-    "YT_OTHER_PAGE": 1,
-    "EXT_URL": 2,
-    "SHORTS_CONTENT_LINKS": 1
-   }
-  },
-  {
-   "id": "wgrxmMUqo5c",
-   "title": "20 வருட ரகசியக் கடன் பத்திரம்… துரோகியின்… | நிழல் நிஜமானால் - பகுதி 6 | Tamil Family Story",
-   "published": "2026-12-03T11:30",
-   "len": 597,
-   "views": 54,
-   "watch_min": 112,
-   "avg_sec": 127,
-   "avg_pct": 21.3,
-   "subs": 0,
-   "likes": 3,
-   "comments": 3,
+   "likes": 1,
+   "comments": 4,
    "shares": 0,
    "short": false,
    "impressions": null,
    "ctr": null,
    "kept": {
-    "10s": 77,
-    "20s": 62,
-    "30s": 55,
-    "45s": 40,
-    "60s": 38,
-    "90s": 25,
-    "120s": 21,
-    "180s": 19,
+    "10s": 74,
+    "20s": 56,
+    "30s": 33,
+    "45s": 24,
+    "60s": 19,
+    "90s": 19,
+    "120s": 19,
+    "180s": 15,
     "300s": 17,
-    "end": 19
+    "end": 9
    },
    "vs_similar": 0.46,
    "biggest_drops_at_sec": [
     12,
     18,
-    36
+    24
    ],
    "traffic": {
     "NO_LINK_OTHER": 0,
-    "SUBSCRIBER": 1,
+    "SUBSCRIBER": 6,
+    "YT_CHANNEL": 6,
     "YT_SEARCH": 1,
-    "RELATED_VIDEO": 50,
-    "YT_OTHER_PAGE": 1,
-    "NOTIFICATION": 1
+    "RELATED_VIDEO": 42,
+    "YT_OTHER_PAGE": 2,
+    "SHORTS_CONTENT_LINKS": 1
    }
   },
   {
@@ -906,10 +1383,10 @@
    "title": "சித்தப்பாவின் சதி... நடுத்தெருவில் நின்ற இனியா! 26 வயதில் இப்படியொரு… #shorts | Tamil Family Story",
    "published": "2026-12-01T14:00",
    "len": 64,
-   "views": 53,
+   "views": 55,
    "watch_min": 11,
    "avg_sec": 20,
-   "avg_pct": 32.6,
+   "avg_pct": 31.9,
    "subs": 0,
    "likes": 3,
    "comments": 4,
@@ -919,54 +1396,37 @@
    "ctr": null,
    "traffic": {
     "NO_LINK_OTHER": 0,
-    "SUBSCRIBER": 6,
-    "YT_SEARCH": 1,
+    "SUBSCRIBER": 7,
+    "YT_CHANNEL": 0,
+    "YT_SEARCH": 2,
     "NOTIFICATION": 1,
     "SHORTS": 40,
     "SOUND_PAGE": 5
    }
   },
   {
-   "id": "VbIdo7nTar0",
-   "title": "மகனும் மருமகளும் போட்ட பிளான்.. காமாட்சி… | அம்மாவின் வீடு - பகுதி 2 | Tamil Family Story",
-   "published": "2026-11-27T14:49",
-   "len": 596,
-   "views": 53,
-   "watch_min": 81,
-   "avg_sec": 93,
-   "avg_pct": 15.8,
+   "id": "9e2YAPjIZSY",
+   "title": "அம்மாவின் வீடு: 63 வயசு அம்மாவை ஏமாற்றிய மகன்..… – எல்லா பகுதிகளும் ஒரே… | Tamil Family Story",
+   "published": "2026-12-03T07:31",
+   "len": 63,
+   "views": 54,
+   "watch_min": 8,
+   "avg_sec": 25,
+   "avg_pct": 41.0,
    "subs": 0,
-   "likes": 1,
-   "comments": 4,
+   "likes": 2,
+   "comments": 2,
    "shares": 0,
-   "short": false,
+   "short": true,
    "impressions": null,
    "ctr": null,
-   "kept": {
-    "10s": 75,
-    "20s": 56,
-    "30s": 33,
-    "45s": 23,
-    "60s": 17,
-    "90s": 17,
-    "120s": 17,
-    "180s": 13,
-    "300s": 13,
-    "end": 8
-   },
-   "vs_similar": 0.35,
-   "biggest_drops_at_sec": [
-    12,
-    18,
-    24
-   ],
    "traffic": {
     "NO_LINK_OTHER": 0,
     "SUBSCRIBER": 3,
-    "YT_CHANNEL": 6,
-    "RELATED_VIDEO": 41,
-    "YT_OTHER_PAGE": 2,
-    "SHORTS_CONTENT_LINKS": 1
+    "YT_CHANNEL": 1,
+    "YT_SEARCH": 26,
+    "YT_OTHER_PAGE": 1,
+    "SHORTS": 23
    }
   },
   {
@@ -974,7 +1434,7 @@
    "title": "மகனும் மருமகளும் போட்ட பிளான்.. காமாட்சி பாட்டியின் மர்மமான… – கடைசில என்ன… | Tamil Family Story",
    "published": "2026-11-28T07:30",
    "len": 53,
-   "views": 51,
+   "views": 52,
    "watch_min": 9,
    "avg_sec": 29,
    "avg_pct": 55.4,
@@ -988,64 +1448,22 @@
    "traffic": {
     "NO_LINK_OTHER": 0,
     "YT_CHANNEL": 4,
-    "YT_SEARCH": 27,
+    "YT_SEARCH": 28,
     "SHORTS": 20
    }
   },
   {
-   "id": "rA3FXTwsvw4",
-   "title": "விசேஷ மண்டபத்தில் 'மனநலம் சரியில்லை' என்ற அவமானம்… உயிலின் கடைசி வரியில் திருப்பம்!",
-   "published": "2026-12-01T11:30",
-   "len": 634,
+   "id": "Og4eZu-CVBk",
+   "title": "வீட்டை இடிக்க வந்த பெரியப்பா... கைது செய்யப்பட்ட இனியா! கடைசியில்… #shorts | Tamil Family Story",
+   "published": "2026-12-05T14:00",
+   "len": 61,
    "views": 49,
-   "watch_min": 64,
-   "avg_sec": 79,
-   "avg_pct": 12.6,
+   "watch_min": 11,
+   "avg_sec": 18,
+   "avg_pct": 30.5,
    "subs": 0,
    "likes": 1,
-   "comments": 2,
-   "shares": 0,
-   "short": false,
-   "impressions": null,
-   "ctr": null,
-   "kept": {
-    "10s": 76,
-    "20s": 51,
-    "30s": 36,
-    "45s": 31,
-    "60s": 24,
-    "90s": 18,
-    "120s": 13,
-    "180s": 11,
-    "300s": 9,
-    "end": 9
-   },
-   "vs_similar": 0.28,
-   "biggest_drops_at_sec": [
-    13,
-    19,
-    25
-   ],
-   "traffic": {
-    "NO_LINK_OTHER": 0,
-    "SUBSCRIBER": 2,
-    "YT_CHANNEL": 2,
-    "RELATED_VIDEO": 44,
-    "YT_OTHER_PAGE": 1
-   }
-  },
-  {
-   "id": "9e2YAPjIZSY",
-   "title": "அம்மாவின் வீடு: 63 வயசு அம்மாவை ஏமாற்றிய மகன்..… – எல்லா பகுதிகளும் ஒரே… | Tamil Family Story",
-   "published": "2026-12-03T07:31",
-   "len": 63,
-   "views": 48,
-   "watch_min": 8,
-   "avg_sec": 27,
-   "avg_pct": 43.0,
-   "subs": 0,
-   "likes": 2,
-   "comments": 2,
+   "comments": 1,
    "shares": 0,
    "short": true,
    "impressions": null,
@@ -1053,10 +1471,53 @@
    "traffic": {
     "NO_LINK_OTHER": 0,
     "SUBSCRIBER": 3,
-    "YT_CHANNEL": 0,
-    "YT_SEARCH": 21,
-    "YT_OTHER_PAGE": 1,
-    "SHORTS": 23
+    "YT_CHANNEL": 3,
+    "YT_SEARCH": 1,
+    "SHORTS": 42
+   }
+  },
+  {
+   "id": "Zl3uoVDovj4",
+   "title": "63 வயசு அம்மாவை ஏமாற்றிய மகன்.. அந்த வீட்டின்… | அம்மாவின் வீடு - பகுதி 1 | Tamil Family Story",
+   "published": "2026-11-26T15:00",
+   "len": 606,
+   "views": 49,
+   "watch_min": 71,
+   "avg_sec": 96,
+   "avg_pct": 16.0,
+   "subs": 2,
+   "likes": 3,
+   "comments": 4,
+   "shares": 3,
+   "short": false,
+   "impressions": null,
+   "ctr": null,
+   "kept": {
+    "10s": 90,
+    "20s": 83,
+    "30s": 67,
+    "45s": 48,
+    "60s": 36,
+    "90s": 17,
+    "120s": 14,
+    "180s": 14,
+    "300s": 17,
+    "end": 7
+   },
+   "vs_similar": 0.44,
+   "biggest_drops_at_sec": [
+    36,
+    24,
+    61
+   ],
+   "traffic": {
+    "NO_LINK_OTHER": 2,
+    "SUBSCRIBER": 7,
+    "YT_CHANNEL": 3,
+    "RELATED_VIDEO": 14,
+    "YT_OTHER_PAGE": 2,
+    "EXT_URL": 20,
+    "END_SCREEN": 1
    }
   },
   {
@@ -1084,47 +1545,71 @@
    }
   },
   {
-   "id": "Zl3uoVDovj4",
-   "title": "63 வயசு அம்மாவை ஏமாற்றிய மகன்.. அந்த வீட்டின்… | அம்மாவின் வீடு - பகுதி 1 | Tamil Family Story",
-   "published": "2026-11-26T15:00",
-   "len": 606,
-   "views": 43,
-   "watch_min": 58,
-   "avg_sec": 89,
-   "avg_pct": 14.8,
-   "subs": 2,
-   "likes": 3,
-   "comments": 4,
-   "shares": 3,
+   "id": "eIpA08Tvh7w",
+   "title": "அம்மாவின் வீடு: 63 வயசு அம்மாவை ஏமாற்றிய மகன்.. அந்த… – முழு கதை ஒரே… | Tamil Family Story",
+   "published": "2026-12-02T02:36",
+   "len": 65,
+   "views": 47,
+   "watch_min": 4,
+   "avg_sec": 28,
+   "avg_pct": 43.6,
+   "subs": 0,
+   "likes": 2,
+   "comments": 2,
+   "shares": 0,
+   "short": true,
+   "impressions": null,
+   "ctr": null,
+   "traffic": {
+    "NO_LINK_OTHER": 0,
+    "SUBSCRIBER": 3,
+    "YT_CHANNEL": 0,
+    "YT_SEARCH": 38,
+    "NOTIFICATION": 1,
+    "SHORTS": 5
+   }
+  },
+  {
+   "id": "rBgTCbwZG0U",
+   "title": "ஜெயிலுக்கு போன மகள்… 1 கடிதம் மாற்றிய தலைவிதி!… | நிழல் நிஜமானால் - பகுதி 8 | Tamil Family Story",
+   "published": "2026-12-06T05:30",
+   "len": 615,
+   "views": 47,
+   "watch_min": 84,
+   "avg_sec": 112,
+   "avg_pct": 18.2,
+   "subs": 0,
+   "likes": 1,
+   "comments": 3,
+   "shares": 0,
    "short": false,
    "impressions": null,
    "ctr": null,
    "kept": {
-    "10s": 89,
-    "20s": 84,
-    "30s": 68,
-    "45s": 47,
-    "60s": 34,
-    "90s": 13,
-    "120s": 13,
-    "180s": 13,
-    "300s": 16,
-    "end": 3
+    "10s": 75,
+    "20s": 59,
+    "30s": 36,
+    "45s": 30,
+    "60s": 30,
+    "90s": 30,
+    "120s": 27,
+    "180s": 23,
+    "300s": 20,
+    "end": 11
    },
-   "vs_similar": 0.43,
+   "vs_similar": 0.36,
    "biggest_drops_at_sec": [
-    36,
-    24,
-    67
+    12,
+    25,
+    18
    ],
    "traffic": {
-    "NO_LINK_OTHER": 2,
-    "SUBSCRIBER": 5,
-    "YT_CHANNEL": 3,
-    "RELATED_VIDEO": 10,
-    "YT_OTHER_PAGE": 2,
-    "EXT_URL": 20,
-    "END_SCREEN": 1
+    "NO_LINK_OTHER": 0,
+    "SUBSCRIBER": 4,
+    "YT_CHANNEL": 2,
+    "RELATED_VIDEO": 36,
+    "YT_OTHER_PAGE": 3,
+    "SHORTS_CONTENT_LINKS": 2
    }
   },
   {
@@ -1132,7 +1617,7 @@
    "title": "போன பகுதியில என்ன ஆச்சு? இனியாவை மிரட்டிய கதிர்வேல்… அடுத்த அதிர்ச்சி… #shorts | Tamil Family Story",
    "published": "2026-12-02T14:00",
    "len": 64,
-   "views": 42,
+   "views": 43,
    "watch_min": 3,
    "avg_sec": 7,
    "avg_pct": 12.0,
@@ -1146,24 +1631,24 @@
    "traffic": {
     "NO_LINK_OTHER": 0,
     "SUBSCRIBER": 1,
-    "YT_CHANNEL": 0,
+    "YT_CHANNEL": 1,
     "YT_SEARCH": 6,
     "NOTIFICATION": 0,
     "SHORTS": 35
    }
   },
   {
-   "id": "RILRiA-pZHE",
-   "title": "போன பகுதியில என்ன ஆச்சு? இனியாவை மிரட்டிய கதிர்வேல்… அடுத்த… – கடைசில என்ன… | Tamil Family Story",
-   "published": "2026-12-03T07:30",
-   "len": 64,
-   "views": 35,
-   "watch_min": 6,
-   "avg_sec": 22,
-   "avg_pct": 35.8,
-   "subs": 1,
-   "likes": 3,
-   "comments": 2,
+   "id": "KmvNIajTI2E",
+   "title": "நிழல் நிஜமானால்: அப்பா மறைச்சு வச்ச அந்த உயில்…… – எல்லா பகுதிகளும் ஒரே… | Tamil Family Story",
+   "published": "2026-12-08T07:30",
+   "len": 63,
+   "views": 43,
+   "watch_min": 2,
+   "avg_sec": 16,
+   "avg_pct": 26.2,
+   "subs": 0,
+   "likes": 0,
+   "comments": 0,
    "shares": 0,
    "short": true,
    "impressions": null,
@@ -1171,8 +1656,120 @@
    "traffic": {
     "NO_LINK_OTHER": 0,
     "SUBSCRIBER": 1,
-    "YT_SEARCH": 15,
-    "SHORTS": 20
+    "YT_CHANNEL": 6,
+    "YT_SEARCH": 31,
+    "SHORTS": 5
+   }
+  },
+  {
+   "id": "RILRiA-pZHE",
+   "title": "போன பகுதியில என்ன ஆச்சு? இனியாவை மிரட்டிய கதிர்வேல்… அடுத்த… – கடைசில என்ன… | Tamil Family Story",
+   "published": "2026-12-03T07:30",
+   "len": 64,
+   "views": 42,
+   "watch_min": 7,
+   "avg_sec": 24,
+   "avg_pct": 38.7,
+   "subs": 1,
+   "likes": 4,
+   "comments": 2,
+   "shares": 0,
+   "short": true,
+   "impressions": null,
+   "ctr": null,
+   "traffic": {
+    "NO_LINK_OTHER": 0,
+    "SUBSCRIBER": 3,
+    "YT_CHANNEL": 2,
+    "YT_SEARCH": 17,
+    "NOTIFICATION": 1,
+    "SHORTS": 19
+   }
+  },
+  {
+   "id": "dc-R-0C4otg",
+   "title": "போன பகுதியில என்ன ஆச்சு? இனியாவை மிரட்டிய… | நிழல் நிஜமானால் - பகுதி 5 | Tamil Family Story",
+   "published": "2026-12-02T11:30",
+   "len": 597,
+   "views": 35,
+   "watch_min": 28,
+   "avg_sec": 53,
+   "avg_pct": 9.0,
+   "subs": 0,
+   "likes": 2,
+   "comments": 3,
+   "shares": 0,
+   "short": false,
+   "impressions": null,
+   "ctr": null,
+   "kept": {
+    "10s": 81,
+    "20s": 62,
+    "30s": 31,
+    "45s": 22,
+    "60s": 16,
+    "90s": 12,
+    "120s": 9,
+    "180s": 6,
+    "300s": 3,
+    "end": 12
+   },
+   "vs_similar": 0.29,
+   "biggest_drops_at_sec": [
+    18,
+    12,
+    30
+   ],
+   "traffic": {
+    "NO_LINK_OTHER": 0,
+    "SUBSCRIBER": 6,
+    "YT_CHANNEL": 2,
+    "RELATED_VIDEO": 25,
+    "YT_OTHER_PAGE": 1,
+    "NOTIFICATION": 1
+   }
+  },
+  {
+   "id": "gnpaUwUiRUA",
+   "title": "₹12 கோடி பத்திரம் வைத்திருந்த வாட்ச்மேன் அப்பா! அதிர்ச்சி உண்மை! | Tamil Family Story",
+   "published": "2026-12-09T10:30",
+   "len": 1299,
+   "views": 35,
+   "watch_min": 105,
+   "avg_sec": 197,
+   "avg_pct": 15.2,
+   "subs": 0,
+   "likes": 2,
+   "comments": 2,
+   "shares": 0,
+   "short": false,
+   "impressions": null,
+   "ctr": null,
+   "kept": {
+    "10s": 94,
+    "20s": 52,
+    "30s": 52,
+    "45s": 45,
+    "60s": 35,
+    "90s": 29,
+    "120s": 26,
+    "180s": 26,
+    "300s": 16,
+    "end": 6
+   },
+   "vs_similar": 0.3,
+   "biggest_drops_at_sec": [
+    26,
+    39,
+    468
+   ],
+   "traffic": {
+    "NO_LINK_OTHER": 0,
+    "SUBSCRIBER": 5,
+    "YT_CHANNEL": 2,
+    "RELATED_VIDEO": 26,
+    "YT_OTHER_PAGE": 1,
+    "PLAYLIST": 1
    }
   },
   {
@@ -1180,7 +1777,7 @@
    "title": "அம்மா வீட்டை பறித்த மருமகள்.. கடைசியில் நடந்த அதிசயம் என்ன? - அம்மாவின்…… | Tamil Family Story",
    "published": "2026-11-30T14:00",
    "len": 64,
-   "views": 32,
+   "views": 35,
    "watch_min": 5,
    "avg_sec": 25,
    "avg_pct": 39.7,
@@ -1194,52 +1791,137 @@
    "traffic": {
     "NO_LINK_OTHER": 0,
     "SUBSCRIBER": 4,
-    "YT_SEARCH": 11,
+    "YT_CHANNEL": 0,
+    "YT_SEARCH": 14,
     "YT_OTHER_PAGE": 1,
     "SHORTS": 16
    }
   },
   {
-   "id": "dc-R-0C4otg",
-   "title": "போன பகுதியில என்ன ஆச்சு? இனியாவை மிரட்டிய… | நிழல் நிஜமானால் - பகுதி 5 | Tamil Family Story",
-   "published": "2026-12-02T11:30",
-   "len": 597,
-   "views": 30,
-   "watch_min": 25,
-   "avg_sec": 55,
-   "avg_pct": 9.3,
+   "id": "SrpwF8m5eqo",
+   "title": "வீட்டை விற்க துடித்த மருமகள்… கோர்ட் உத்தரவால் வந்த திருப்பம்!",
+   "published": "2026-11-28T05:30",
+   "len": 584,
+   "views": 33,
+   "watch_min": 54,
+   "avg_sec": 163,
+   "avg_pct": 28.1,
    "subs": 0,
    "likes": 2,
    "comments": 3,
+   "shares": 2,
+   "short": false,
+   "impressions": null,
+   "ctr": null,
+   "kept": {
+    "10s": 65,
+    "20s": 50,
+    "30s": 45,
+    "45s": 30,
+    "60s": 30,
+    "90s": 30,
+    "120s": 35,
+    "180s": 35,
+    "300s": 25,
+    "end": 25
+   },
+   "vs_similar": 0.41,
+   "biggest_drops_at_sec": [
+    12,
+    18,
+    35
+   ],
+   "traffic": {
+    "NO_LINK_OTHER": 0,
+    "SUBSCRIBER": 14,
+    "YT_CHANNEL": 2,
+    "RELATED_VIDEO": 15,
+    "YT_OTHER_PAGE": 1,
+    "EXT_URL": 1
+   }
+  },
+  {
+   "id": "4POhBmuELSI",
+   "title": "சொத்துக்காக போலி ஆவணம்? இனியா கண்டுபிடித்த… | நிழல் நிஜமானால் - பகுதி 3 | Tamil Family Story",
+   "published": "2026-11-28T13:30",
+   "len": 605,
+   "views": 30,
+   "watch_min": 91,
+   "avg_sec": 288,
+   "avg_pct": 47.8,
+   "subs": 0,
+   "likes": 3,
+   "comments": 2,
    "shares": 0,
    "short": false,
    "impressions": null,
    "ctr": null,
    "kept": {
-    "10s": 81,
-    "20s": 63,
-    "30s": 30,
-    "45s": 22,
-    "60s": 15,
-    "90s": 11,
-    "120s": 7,
-    "180s": 7,
-    "300s": 4,
-    "end": 15
+    "10s": 105,
+    "20s": 89,
+    "30s": 79,
+    "45s": 68,
+    "60s": 63,
+    "90s": 58,
+    "120s": 53,
+    "180s": 47,
+    "300s": 53,
+    "end": 37
    },
-   "vs_similar": 0.3,
+   "vs_similar": 0.43,
    "biggest_drops_at_sec": [
     18,
-    30,
+    236,
+    115
+   ],
+   "traffic": {
+    "NO_LINK_OTHER": 0,
+    "SUBSCRIBER": 14,
+    "YT_CHANNEL": 1,
+    "RELATED_VIDEO": 15
+   }
+  },
+  {
+   "id": "H0oFO6ZW3vM",
+   "title": "அப்பாவோட சொத்துக்காக சொந்த சித்தப்பா செஞ்ச சதி… 26 வயசு பொண்ணுக்கு… | நிழல் நிஜமானால் - பகுதி 2",
+   "published": "2026-11-25T12:30",
+   "len": 605,
+   "views": 30,
+   "watch_min": 47,
+   "avg_sec": 129,
+   "avg_pct": 21.5,
+   "subs": 0,
+   "likes": 2,
+   "comments": 1,
+   "shares": 0,
+   "short": false,
+   "impressions": null,
+   "ctr": null,
+   "kept": {
+    "10s": 82,
+    "20s": 68,
+    "30s": 55,
+    "45s": 36,
+    "60s": 23,
+    "90s": 23,
+    "120s": 23,
+    "180s": 18,
+    "300s": 18,
+    "end": 18
+   },
+   "vs_similar": 0.43,
+   "biggest_drops_at_sec": [
+    36,
+    18,
     12
    ],
    "traffic": {
     "NO_LINK_OTHER": 0,
-    "SUBSCRIBER": 6,
-    "YT_CHANNEL": 1,
-    "RELATED_VIDEO": 21,
-    "YT_OTHER_PAGE": 1,
-    "NOTIFICATION": 1
+    "SUBSCRIBER": 9,
+    "YT_CHANNEL": 6,
+    "YT_SEARCH": 1,
+    "RELATED_VIDEO": 13,
+    "END_SCREEN": 1
    }
   },
   {
@@ -1264,47 +1946,6 @@
     "YT_CHANNEL": 4,
     "YT_SEARCH": 20,
     "SHORTS": 4
-   }
-  },
-  {
-   "id": "YTo-dppN9Nw",
-   "title": "மாமரம் யாருக்கு? தாதா பாட்டி சொன்ன… | மழைச்சாரல் தாத்தா கதைகள் - பகுதி 2 | Tamil Family Story",
-   "published": "2026-12-04T11:30",
-   "len": 589,
-   "views": 29,
-   "watch_min": 33,
-   "avg_sec": 95,
-   "avg_pct": 16.2,
-   "subs": 0,
-   "likes": 1,
-   "comments": 2,
-   "shares": 0,
-   "short": false,
-   "impressions": null,
-   "ctr": null,
-   "kept": {
-    "10s": 84,
-    "20s": 74,
-    "30s": 63,
-    "45s": 53,
-    "60s": 42,
-    "90s": 37,
-    "120s": 32,
-    "180s": 21,
-    "300s": 5,
-    "end": 5
-   },
-   "vs_similar": 0.25,
-   "biggest_drops_at_sec": [
-    12,
-    18,
-    24
-   ],
-   "traffic": {
-    "NO_LINK_OTHER": 0,
-    "SUBSCRIBER": 10,
-    "RELATED_VIDEO": 16,
-    "YT_OTHER_PAGE": 3
    }
   },
   {
@@ -1375,27 +2016,45 @@
    }
   },
   {
-   "id": "eIpA08Tvh7w",
-   "title": "அம்மாவின் வீடு: 63 வயசு அம்மாவை ஏமாற்றிய மகன்.. அந்த… – முழு கதை ஒரே… | Tamil Family Story",
-   "published": "2026-12-02T02:36",
-   "len": 65,
-   "views": 28,
-   "watch_min": 4,
-   "avg_sec": 36,
-   "avg_pct": 55.7,
+   "id": "xln37CPu7U4",
+   "title": "அம்மாவை வீட்டை விட்டு வெளியேற்றிய மகன்: 4வது… | அம்மாவின் வீடு - பகுதி 4 | Tamil Family Story",
+   "published": "2026-11-29T05:30",
+   "len": 566,
+   "views": 27,
+   "watch_min": 38,
+   "avg_sec": 104,
+   "avg_pct": 18.5,
    "subs": 0,
-   "likes": 2,
-   "comments": 2,
+   "likes": 1,
+   "comments": 3,
    "shares": 0,
-   "short": true,
+   "short": false,
    "impressions": null,
    "ctr": null,
+   "kept": {
+    "10s": 77,
+    "20s": 23,
+    "30s": 23,
+    "45s": 18,
+    "60s": 18,
+    "90s": 18,
+    "120s": 18,
+    "180s": 14,
+    "300s": 18,
+    "end": 5
+   },
+   "vs_similar": 0.55,
+   "biggest_drops_at_sec": [
+    17,
+    11,
+    23
+   ],
    "traffic": {
     "NO_LINK_OTHER": 0,
-    "SUBSCRIBER": 2,
-    "YT_SEARCH": 20,
-    "NOTIFICATION": 1,
-    "SHORTS": 5
+    "SUBSCRIBER": 10,
+    "YT_CHANNEL": 2,
+    "RELATED_VIDEO": 12,
+    "SHORTS_CONTENT_LINKS": 3
    }
   },
   {
@@ -1410,7 +2069,7 @@
    "subs": 0,
    "likes": 2,
    "comments": 2,
-   "shares": 1,
+   "shares": 2,
    "short": true,
    "impressions": null,
    "ctr": null,
@@ -1420,91 +2079,6 @@
     "YT_SEARCH": 1,
     "EXT_URL": 1,
     "SHORTS": 19
-   }
-  },
-  {
-   "id": "SrpwF8m5eqo",
-   "title": "வீட்டை விற்க துடித்த மருமகள்… கோர்ட் உத்தரவால் வந்த திருப்பம்!",
-   "published": "2026-11-28T05:30",
-   "len": 584,
-   "views": 22,
-   "watch_min": 35,
-   "avg_sec": 139,
-   "avg_pct": 24.0,
-   "subs": 0,
-   "likes": 2,
-   "comments": 3,
-   "shares": 2,
-   "short": false,
-   "impressions": null,
-   "ctr": null,
-   "kept": {
-    "10s": 67,
-    "20s": 53,
-    "30s": 47,
-    "45s": 27,
-    "60s": 27,
-    "90s": 27,
-    "120s": 33,
-    "180s": 33,
-    "300s": 20,
-    "end": 20
-   },
-   "vs_similar": 0.37,
-   "biggest_drops_at_sec": [
-    12,
-    18,
-    35
-   ],
-   "traffic": {
-    "NO_LINK_OTHER": 0,
-    "SUBSCRIBER": 8,
-    "YT_CHANNEL": 2,
-    "RELATED_VIDEO": 10,
-    "YT_OTHER_PAGE": 1,
-    "EXT_URL": 1
-   }
-  },
-  {
-   "id": "H0oFO6ZW3vM",
-   "title": "அப்பாவோட சொத்துக்காக சொந்த சித்தப்பா செஞ்ச சதி… 26 வயசு பொண்ணுக்கு… | நிழல் நிஜமானால் - பகுதி 2",
-   "published": "2026-11-25T12:30",
-   "len": 605,
-   "views": 21,
-   "watch_min": 33,
-   "avg_sec": 133,
-   "avg_pct": 22.1,
-   "subs": 0,
-   "likes": 2,
-   "comments": 1,
-   "shares": 0,
-   "short": false,
-   "impressions": null,
-   "ctr": null,
-   "kept": {
-    "10s": 67,
-    "20s": 53,
-    "30s": 53,
-    "45s": 33,
-    "60s": 20,
-    "90s": 20,
-    "120s": 20,
-    "180s": 20,
-    "300s": 20,
-    "end": 20
-   },
-   "vs_similar": 0.44,
-   "biggest_drops_at_sec": [
-    12,
-    18,
-    599
-   ],
-   "traffic": {
-    "NO_LINK_OTHER": 0,
-    "SUBSCRIBER": 7,
-    "YT_CHANNEL": 6,
-    "YT_SEARCH": 1,
-    "RELATED_VIDEO": 7
    }
   },
   {
@@ -1552,6 +2126,31 @@
    }
   },
   {
+   "id": "pHunhEmVoHg",
+   "title": "அப்பா ஏன் என் கண்ணைப் பார்க்கல? #shorts | Tamil Family Story",
+   "published": "2026-12-08T14:00",
+   "len": 62,
+   "views": 18,
+   "watch_min": 5,
+   "avg_sec": 29,
+   "avg_pct": 47.8,
+   "subs": 0,
+   "likes": 2,
+   "comments": 2,
+   "shares": 0,
+   "short": true,
+   "impressions": null,
+   "ctr": null,
+   "traffic": {
+    "NO_LINK_OTHER": 0,
+    "SUBSCRIBER": 4,
+    "YT_CHANNEL": 6,
+    "YT_SEARCH": 1,
+    "NOTIFICATION": 2,
+    "SHORTS": 5
+   }
+  },
+  {
    "id": "bsMPzAf9FEI",
    "title": "அம்மாவின் சொத்தை விற்க திட்டம் போட்ட மருமகள்! அதிர்ச்சி கொடுத்த… #shorts | Tamil Family Story",
    "published": "2026-11-28T14:00",
@@ -1574,85 +2173,27 @@
    }
   },
   {
-   "id": "xln37CPu7U4",
-   "title": "அம்மாவை வீட்டை விட்டு வெளியேற்றிய மகன்: 4வது… | அம்மாவின் வீடு - பகுதி 4 | Tamil Family Story",
-   "published": "2026-11-29T05:30",
-   "len": 566,
-   "views": 17,
-   "watch_min": 27,
-   "avg_sec": 117,
-   "avg_pct": 20.7,
+   "id": "g1im_g7OSgE",
+   "title": "அப்பா ஏன் என் கண்ணைப் பார்க்கல? #shorts | Tamil Family Story",
+   "published": "2026-12-07T14:00",
+   "len": 61,
+   "views": 15,
+   "watch_min": 1,
+   "avg_sec": 12,
+   "avg_pct": 20.3,
    "subs": 0,
    "likes": 1,
-   "comments": 3,
+   "comments": 1,
    "shares": 0,
-   "short": false,
+   "short": true,
    "impressions": null,
    "ctr": null,
-   "kept": {
-    "10s": 64,
-    "20s": 21,
-    "30s": 21,
-    "45s": 21,
-    "60s": 21,
-    "90s": 21,
-    "120s": 21,
-    "180s": 14,
-    "300s": 21,
-    "end": 7
-   },
-   "vs_similar": 0.53,
-   "biggest_drops_at_sec": [
-    17,
-    11,
-    560
-   ],
    "traffic": {
     "NO_LINK_OTHER": 0,
-    "SUBSCRIBER": 7,
-    "RELATED_VIDEO": 7,
-    "SHORTS_CONTENT_LINKS": 3
-   }
-  },
-  {
-   "id": "4POhBmuELSI",
-   "title": "சொத்துக்காக போலி ஆவணம்? இனியா கண்டுபிடித்த… | நிழல் நிஜமானால் - பகுதி 3 | Tamil Family Story",
-   "published": "2026-11-28T13:30",
-   "len": 605,
-   "views": 15,
-   "watch_min": 56,
-   "avg_sec": 305,
-   "avg_pct": 50.5,
-   "subs": 0,
-   "likes": 3,
-   "comments": 2,
-   "shares": 0,
-   "short": false,
-   "impressions": null,
-   "ctr": null,
-   "kept": {
-    "10s": 109,
-    "20s": 91,
-    "30s": 73,
-    "45s": 64,
-    "60s": 55,
-    "90s": 55,
-    "120s": 55,
-    "180s": 55,
-    "300s": 64,
-    "end": 45
-   },
-   "vs_similar": 0.49,
-   "biggest_drops_at_sec": [
-    236,
-    18,
-    478
-   ],
-   "traffic": {
-    "NO_LINK_OTHER": 0,
-    "SUBSCRIBER": 6,
-    "YT_CHANNEL": 1,
-    "RELATED_VIDEO": 8
+    "SUBSCRIBER": 2,
+    "YT_CHANNEL": 4,
+    "YT_SEARCH": 3,
+    "SHORTS": 6
    }
   },
   {
@@ -1677,6 +2218,50 @@
     "YT_CHANNEL": 2,
     "YT_SEARCH": 2,
     "SHORTS": 4
+   }
+  },
+  {
+   "id": "2tAG77SNQqc",
+   "title": "மருத்துவக் கல்லூரியில் சேர்ந்த மகளின் வெற்றியைக் கண்டுகொள்ளாத அப்பா – அவர் மறைத்த உண்மை என்ன?",
+   "published": "2026-12-09T17:11",
+   "len": 1717,
+   "views": 14,
+   "watch_min": 5,
+   "avg_sec": 27,
+   "avg_pct": 1.6,
+   "subs": 0,
+   "likes": 1,
+   "comments": 2,
+   "shares": 0,
+   "short": false,
+   "impressions": null,
+   "ctr": null,
+   "kept": {
+    "10s": 108,
+    "20s": 108,
+    "30s": 42,
+    "45s": 17,
+    "60s": 17,
+    "90s": 17,
+    "120s": 8,
+    "180s": 8,
+    "300s": 8,
+    "end": 8
+   },
+   "vs_similar": 0.35,
+   "biggest_drops_at_sec": [
+    34,
+    52,
+    1631
+   ],
+   "traffic": {
+    "NO_LINK_OTHER": 0,
+    "SUBSCRIBER": 1,
+    "YT_CHANNEL": 1,
+    "YT_SEARCH": 1,
+    "RELATED_VIDEO": 9,
+    "EXT_URL": 1,
+    "SHORTS_CONTENT_LINKS": 1
    }
   },
   {
@@ -1718,6 +2303,30 @@
     "YT_CHANNEL": 2,
     "YT_OTHER_PAGE": 5,
     "EXT_URL": 5
+   }
+  },
+  {
+   "id": "nXTfm1UAluw",
+   "title": "மாமரம் யாருக்கு? தாதா பாட்டி சொன்ன ரகசியம்… அந்த மர்மமான… #shorts | Tamil Family Story",
+   "published": "2026-12-04T14:00",
+   "len": 62,
+   "views": 11,
+   "watch_min": 11,
+   "avg_sec": 343,
+   "avg_pct": 553.9,
+   "subs": 0,
+   "likes": 1,
+   "comments": 1,
+   "shares": 0,
+   "short": true,
+   "impressions": null,
+   "ctr": null,
+   "traffic": {
+    "NO_LINK_OTHER": 0,
+    "SUBSCRIBER": 6,
+    "YT_CHANNEL": 3,
+    "YT_SEARCH": 2,
+    "NOTIFICATION": 0
    }
   },
   {
@@ -1768,6 +2377,74 @@
    }
   },
   {
+   "id": "mDfbk5Mibg8",
+   "title": "கிராமத்து விளக்கு காணோம்... திருடன் இவனா? கடைசியில் நடந்த… #shorts | Tamil Family Story",
+   "published": "2026-12-11T14:00",
+   "len": 62,
+   "views": 10,
+   "watch_min": 4,
+   "avg_sec": 27,
+   "avg_pct": 43.7,
+   "subs": 0,
+   "likes": 0,
+   "comments": 0,
+   "shares": 0,
+   "short": true,
+   "impressions": null,
+   "ctr": null,
+   "traffic": {
+    "NO_LINK_OTHER": 0,
+    "SUBSCRIBER": 1,
+    "SHORTS": 9
+   }
+  },
+  {
+   "id": "xl4S-sxOFb4",
+   "title": "₹12 கோடி பத்திரம் வைத்திருந்த வாட்ச்மேன் அப்பா! அதிர்ச்சி உண்மை! #shorts | Tamil Family Story",
+   "published": "2026-12-09T14:00",
+   "len": 65,
+   "views": 8,
+   "watch_min": 3,
+   "avg_sec": 56,
+   "avg_pct": 86.7,
+   "subs": 0,
+   "likes": 1,
+   "comments": 1,
+   "shares": 0,
+   "short": true,
+   "impressions": null,
+   "ctr": null,
+   "traffic": {
+    "NO_LINK_OTHER": 0,
+    "SUBSCRIBER": 2,
+    "YT_CHANNEL": 3,
+    "SHORTS": 3
+   }
+  },
+  {
+   "id": "FEFUCXsJYu8",
+   "title": "அப்பா ஏன் என் கண்ணைப் பார்க்கல? | இதயத்தின் தையல் – முழு கதை | Tamil Family Story",
+   "published": "2026-12-08T10:30",
+   "len": 1717,
+   "views": 7,
+   "watch_min": 7,
+   "avg_sec": 74,
+   "avg_pct": 4.3,
+   "subs": 0,
+   "likes": 1,
+   "comments": 2,
+   "shares": 0,
+   "short": false,
+   "impressions": null,
+   "ctr": null,
+   "traffic": {
+    "NO_LINK_OTHER": 0,
+    "YT_CHANNEL": 3,
+    "RELATED_VIDEO": 2,
+    "YT_OTHER_PAGE": 2
+   }
+  },
+  {
    "id": "GVK5nfdhBBU",
    "title": "அவசரத்தில் உடைந்த களிமண் பறவை… காணாமல் போன பித்தளை அச்சு!",
    "published": "2026-11-29T13:30",
@@ -1791,26 +2468,47 @@
    }
   },
   {
-   "id": "nXTfm1UAluw",
-   "title": "மாமரம் யாருக்கு? தாதா பாட்டி சொன்ன ரகசியம்… அந்த மர்மமான… #shorts | Tamil Family Story",
-   "published": "2026-12-04T14:00",
-   "len": 62,
+   "id": "oB6LFIrjXTE",
+   "title": "அப்பா ஏன் என்… | மருத்துவக் கல்லூரி மாணவியின் கண்ணீர்! | இதயத்தின் தையல் - பகுத | Tamil Family Story",
+   "published": "2026-12-05T19:09",
+   "len": 583,
    "views": 6,
-   "watch_min": 11,
-   "avg_sec": 343,
-   "avg_pct": 553.9,
+   "watch_min": 1,
+   "avg_sec": 18,
+   "avg_pct": 3.2,
    "subs": 0,
    "likes": 1,
-   "comments": 1,
+   "comments": 3,
    "shares": 0,
-   "short": true,
+   "short": false,
    "impressions": null,
    "ctr": null,
    "traffic": {
     "NO_LINK_OTHER": 0,
-    "SUBSCRIBER": 5,
-    "YT_CHANNEL": 1,
-    "NOTIFICATION": 0
+    "SUBSCRIBER": 3,
+    "YT_CHANNEL": 3
+   }
+  },
+  {
+   "id": "yO5S5hLzEZY",
+   "title": "வீட்டை இடிக்க வந்த பெரியப்பா... கைது செய்யப்பட்ட… | நிழல் நிஜமானால் - பகுதி 7 | Tamil Family Story",
+   "published": "2026-12-05T05:30",
+   "len": 538,
+   "views": 6,
+   "watch_min": 11,
+   "avg_sec": 112,
+   "avg_pct": 20.9,
+   "subs": 0,
+   "likes": 3,
+   "comments": 3,
+   "shares": 0,
+   "short": false,
+   "impressions": null,
+   "ctr": null,
+   "traffic": {
+    "NO_LINK_OTHER": 0,
+    "SUBSCRIBER": 1,
+    "YT_CHANNEL": 5
    }
   },
   {
@@ -1837,186 +2535,167 @@
    }
   },
   {
-   "id": "yO5S5hLzEZY",
-   "title": "வீட்டை இடிக்க வந்த பெரியப்பா... கைது செய்யப்பட்ட… | நிழல் நிஜமானால் - பகுதி 7 | Tamil Family Story",
-   "published": "2026-12-05T05:30",
-   "len": 538,
-   "views": 1,
-   "watch_min": 1,
-   "avg_sec": 86,
-   "avg_pct": 16.1,
+   "id": "q5RtBx8CLvE",
+   "title": "கிராமத்து விளக்கு காணோம்... திருடன் இவனா? கடைசியில் நடந்த… – இதுக்கப்புறம்… | Tamil Family Story",
+   "published": "2026-12-12T07:30",
+   "len": 65,
+   "views": 3,
+   "watch_min": 0,
+   "avg_sec": 25,
+   "avg_pct": 38.9,
    "subs": 0,
    "likes": 1,
    "comments": 1,
-   "shares": 0,
-   "short": false,
-   "impressions": null,
-   "ctr": null,
-   "traffic": {
-    "NO_LINK_OTHER": 0,
-    "YT_CHANNEL": 1
-   }
-  },
-  {
-   "id": "sphc_2K5NWY",
-   "title": "மாமரம் யாருக்கு? தாதா பாட்டி சொன்ன ரகசியம்… அந்த மர்மமான… – கடைசில என்ன… | Tamil Family Story",
-   "published": "2026-12-05T07:30",
-   "len": 64,
-   "views": 0,
-   "watch_min": 0,
-   "avg_sec": 0,
-   "avg_pct": 0.0,
-   "subs": 0,
-   "likes": 0,
-   "comments": 0,
    "shares": 0,
    "short": true,
    "impressions": null,
    "ctr": null,
    "traffic": {
-    "NO_LINK_OTHER": 0
+    "NO_LINK_OTHER": 0,
+    "SUBSCRIBER": 1,
+    "NOTIFICATION": 2
    }
   }
  ],
  "channel_kept": {
-  "10s": 90,
-  "20s": 70,
-  "30s": 55,
-  "45s": 37,
-  "60s": 32,
-  "90s": 26,
-  "120s": 24,
-  "180s": 21,
-  "300s": 18,
+  "10s": 91,
+  "20s": 74,
+  "30s": 59,
+  "45s": 40,
+  "60s": 36,
+  "90s": 27,
+  "120s": 25,
+  "180s": 22,
+  "300s": 19,
   "end": 10
  },
  "views_by_weekday": {
-  "Wed": 1673,
-  "Thu": 1353,
-  "Fri": 1559,
-  "Sat": 788,
-  "Sun": 1845,
-  "Mon": 1236,
-  "Tue": 456
+  "Wed": 1906,
+  "Thu": 1613,
+  "Fri": 2271,
+  "Sat": 1450,
+  "Sun": 2943,
+  "Mon": 1456,
+  "Tue": 683
  },
- "long_views": 2539,
+ "long_views": 3196,
  "age_gender": [
   [
    "age18-24",
    "female",
-   0.3
+   0.6
   ],
   [
    "age18-24",
    "male",
-   2.4
+   2.1
   ],
   [
    "age25-34",
    "female",
-   4.4
+   6.4
   ],
   [
    "age25-34",
    "male",
-   6.8
-  ],
-  [
-   "age35-44",
-   "female",
-   5.6
-  ],
-  [
-   "age35-44",
-   "male",
-   7
-  ],
-  [
-   "age45-54",
-   "female",
    7.3
   ],
   [
+   "age35-44",
+   "female",
+   6.3
+  ],
+  [
+   "age35-44",
+   "male",
+   7.9
+  ],
+  [
+   "age45-54",
+   "female",
+   7.7
+  ],
+  [
    "age45-54",
    "male",
-   8.1
+   7.8
   ],
   [
    "age55-64",
    "female",
-   10.6
+   11.1
   ],
   [
    "age55-64",
    "male",
-   13.3
+   12.4
   ],
   [
    "age65-",
    "female",
-   14.3
+   12.9
   ],
   [
    "age65-",
    "male",
-   19.8
+   17.6
   ]
  ],
  "traffic": [
   [
    "NO_LINK_OTHER",
-   7,
-   49
+   8,
+   45
   ],
   [
    "SUBSCRIBER",
-   1286,
-   187
+   1508,
+   202
   ],
   [
    "YT_CHANNEL",
-   235,
-   66
+   315,
+   67
   ],
   [
    "YT_SEARCH",
-   488,
+   758,
    16
   ],
   [
    "RELATED_VIDEO",
-   1062,
-   204
+   1498,
+   244
   ],
   [
    "YT_OTHER_PAGE",
-   62,
-   390
+   81,
+   378
   ],
   [
    "EXT_URL",
-   53,
-   71
+   55,
+   69
   ],
   [
    "PLAYLIST",
-   5,
-   18
+   6,
+   16
   ],
   [
    "NOTIFICATION",
-   29,
-   43
+   44,
+   38
   ],
   [
    "END_SCREEN",
-   2,
-   58
+   3,
+   49
   ],
   [
    "SHORTS",
-   5665,
-   22
+   8027,
+   21
   ],
   [
    "HASHTAGS",
@@ -2030,42 +2709,42 @@
   ],
   [
    "SHORTS_CONTENT_LINKS",
-   8,
+   11,
    179
   ]
  ],
  "devices": [
   [
    "DESKTOP",
-   25,
-   20
+   33,
+   175
   ],
   [
    "TV",
-   86,
-   286
+   120,
+   285
   ],
   [
    "MOBILE",
-   8715,
-   69
+   12049,
+   76
   ],
   [
    "TABLET",
-   82,
-   169
+   118,
+   180
   ]
  ],
  "subscribed": [
   [
    "UNSUBSCRIBED",
-   8595,
-   70
+   11920,
+   78
   ],
   [
    "SUBSCRIBED",
-   315,
-   115
+   402,
+   122
   ]
  ]
 }

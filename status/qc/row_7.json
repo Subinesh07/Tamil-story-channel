@@ -4,10 +4,12 @@
  "part": "1",
  "overlap": 0.037,
  "score": 8,
- "block": [],
+ "block": [
+  "name spelt differently: செல்வம்: செல்வமும்/செல்வம்; அர்ஜுன்: அர்ஜுனை/அர்ஜுன்; ராகவன்: ராகவனோட/ராகவன்"
+ ],
  "notes": [
   "off the channel theme (doomsday)",
-  "weakest point (8/10): The script abruptly cuts off mid-sentence at sentence 126, leaving the final cliffhanger incomplete.",
+  "weakest point (8/10): The shift from a tense, intellectual scientific discovery to a generic high-speed car chase sequence happens too abruptly, diluting the gravity of the looming doomsday threat.",
   "central conflict: village or community"
  ]
 }

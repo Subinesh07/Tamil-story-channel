@@ -2,10 +2,11 @@
  "row": "5",
  "series": "நிழல் நிஜமானால்",
  "part": "1",
- "overlap": 0.039,
+ "overlap": 0.044,
  "score": 5,
  "block": [
-  "storytelling score 5/10: The episode redundantly loops through finding hidden forged papers and being chased twice within the same room, ending abruptly on an unfinished sentence."
+  "scenes out of order or repeated: \"பலகைக்கு அடியில ஒரு பழைய கவர்\" and \"பழைய மர அலமாரிக்கு பின்னாடி இருந்த அந்த சின்ன ரகசிய இடத்தை\"",
+  "storytelling score 5/10: The script repeats the exact scene of discovering the forged deed and realizing the fake signature twice (first under the desk drawer, then behind the cupboard)."
  ],
  "notes": [
   "description lacks the fiction line (added at upload)",

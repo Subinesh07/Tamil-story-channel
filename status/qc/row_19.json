@@ -3,14 +3,16 @@
  "series": "அம்மாவின் வீடு",
  "part": "1",
  "overlap": 0.052,
- "score": 5,
+ "score": 6,
  "block": [
-  "title promises something the story does not show: The description promises events occurring after signing the house papers, but the script abruptly cuts off right as Sundar enters with the documents before any signing or twist takes place.",
-  "storytelling score 5/10: The pacing drags due to repetitive emotional monologues, and the episode abruptly cuts off mid-sentence at line 112 without resolving the main conflict promised in the title and description."
+  "name spelt differently: சுந்தர்: சுந்தரின்/சுந்தர்",
+  "scenes out of order or repeated: 103. சுந்தர் தன் பெத்த அம்மாவை இப்படி ஏமாத்துவான் அப்படின்னு யாருமே எதிர்பார்க்கவே இல்ல. ... 110. சுந்தர் தன் பெத்த அம்மாவை இப்படி ஏமாத்துவான் அப்படின்னு யாருமே நினைக்கவே இல்ல.",
+  "plot repeats 'The Root's Silent Tear'"
  ],
  "notes": [
   "template lines: இதெல்லாம் எப்படி ஆரம்பிச்சது, கொஞ்சம் பின்னாடி போவோம்",
   "description lacks the fiction line (added at upload)",
+  "weakest point (6/10): The repetition of the exact same internal monologue about the son's betrayal (lines 103 and 110) breaks the emotional flow and feels like an editorial oversight.",
   "central conflict: property or inheritance"
  ]
 }

@@ -6,9 +6,9 @@
 
 **Story dimensions:** ? / ? / ? / ? / ? / ? / ?
 
-**Quality control:** score -, blocks: none, notes: -
+**Quality control:** score 4, blocks: ['scenes out of order or repeated: 3. ஒரு பழைய எல்ஐசி பாலிசி… / 218. தன்னுடைய பழைய பையில் இருந்து அசல் பாலிசியை வெளியே எடுத்தார்கள்.', "plot repeats 'Amma's House'", 'storytelling score 4/10: The script suffers from severe repetition, where the revelation of the LIC policy and ancestral house documents happens multiple times across redundant confrontation scenes.'], notes: ['description lacks the fiction line (added at upload)']
 
-**Status:** pending 
+**Status:** needs_fix QC: scenes out of order or repeated: 3. ஒரு பழைய எல்ஐசி பாலிசி… / 218. தன்னுடைய பழைய பையில் இருந்து அசல் பாலிசியை வெளியே எடுத்தார்கள். | plot repeats 'Amma's House' | storytelling score 4/10: The script suffers from severe repetition, where the revelation of the LIC policy and ancestral house documents happens multiple times across redundant confrontation scenes.
 
 ---
 

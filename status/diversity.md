@@ -12,9 +12,5 @@
 | வேரின் ஈரம் | dropped | property or inheritance | siblings | temple town | forgiveness | relative | reconciliation | emotional drama |
 | உயிர் சுமந்த மௌனம் | dropped | property or inheritance | siblings | village | sacrifice | relative | sacrifice revealed | emotional drama |
 | இதயத்தின் தையல் | done | parent and child | father-daughter | small town | sacrifice | circumstance (illness, poverty, disaster) | sacrifice revealed | emotional drama |
-| தமிழ் குடும்ப கதைகள் | done | ? | ? | ? | ? | ? | ? | ? |
+| தமிழ் குடும்ப கதைகள் | active | ? | ? | ? | ? | ? | ? | ? |
 | அப்பாவின் பழைய டயரி | done | hidden past or identity | father-daughter | small town | gratitude | no villain | reconciliation | heartwarming |
-| தமிழ் குடும்ப கதைகள் | done | ? | ? | ? | ? | ? | ? | ? |
-| தமிழ் குடும்ப கதைகள் | done | ? | ? | ? | ? | ? | ? | ? |
-| தமிழ் குடும்ப கதைகள் | done | ? | ? | ? | ? | ? | ? | ? |
-| தமிழ் குடும்ப கதைகள் | done | ? | ? | ? | ? | ? | ? | ? |

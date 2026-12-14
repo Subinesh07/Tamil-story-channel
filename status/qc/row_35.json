@@ -2,13 +2,17 @@
  "row": "35",
  "series": "இதயத்தின் தையல்",
  "part": "1",
- "overlap": 0.037,
- "score": 4,
+ "overlap": 0.992,
+ "score": 6,
  "block": [
-  "storytelling score 4/10: The script repetitively recycles the exact same medical notice reveal and hiding beats three different times, and abruptly cuts off mid-sentence at the end."
+  "shares 99% of its phrases with story 40",
+  "name spelt differently: செல்வராஜ்: செல்வம்/செல்வராஜ்",
+  "scenes out of order or repeated: நந்தினிக்கு அந்த தருணத்துல அப்பா ஒரு வாழ்த்து கூட சொல்லாதது மனசுக்குள்ள ஒரு சின்ன வருத்தத்தை கொடுத்துச்சு. vs 13. அதை கவனிச்ச நாகவள்ளி, 'ஏங்க, பொண்ணு ஆசையா வந்து நிக்குறா'ன்னு கேட்டாங்க.",
+  "plot repeats 'The Root's Silent Tear'"
  ],
  "notes": [
   "description lacks the fiction line (added at upload)",
+  "weakest point (6/10): The script suffers from repetitive pacing and redundant scenes where the father's blindness is observed by different characters in the same way multiple times before the final reveal.",
   "central conflict: parent and child"
  ]
 }

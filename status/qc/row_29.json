@@ -2,14 +2,15 @@
  "row": "29",
  "series": "நிழல் நிஜமானால்",
  "part": "8",
- "overlap": 0.039,
- "score": 5,
+ "overlap": 0.037,
+ "score": 8,
  "block": [
-  "template lines: கடைசி வரை பாருங்க",
-  "storytelling score 5/10: The script cuts off mid-sentence at line 121 and contains glaring internal contradictions regarding family relationships, calling Jayaram both father and grandfather, and Kathiravan both periyappa and maternal uncle."
+  "name spelt differently: கதிரவன்: கதிரவன்/கதிரவா",
+  "plot repeats 'The Silence That Saved Us'"
  ],
  "notes": [
   "description lacks the fiction line (added at upload)",
+  "weakest point (8/10): The redemption of the cousin (Vetri) and the antagonist's sudden total surrender feel rushed and overly convenient to force a 'happy ending' within the final episode constraints.",
   "central conflict: property or inheritance"
  ]
 }

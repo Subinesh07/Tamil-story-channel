@@ -2,11 +2,12 @@
  "row": "4",
  "series": "",
  "part": "",
- "overlap": 0.036,
- "score": 5,
+ "overlap": 0.043,
+ "score": 3,
  "block": [
-  "title promises something the story does not show: The script does not feature or reveal a specific 'one word' written by the father as promised by the title.",
-  "storytelling score 5/10: The script contains a major character relationship contradiction, establishing Geetha as Senthil's sister in line 39 and later referring to her as his wife in lines 105-106."
+  "title promises something the story does not show: The script revolves around a will and a diary, but there is no specific 'one word' written by the father that is revealed or central to the plot.",
+  "scenes out of order or repeated: 84. நாங்கள் உன்னைத் தவறாகப் புரிந்து கொண்டோம் vs 120. இந்த உயிலை நாங்கள் எளிதில் விட மாட்டோம்",
+  "storytelling score 3/10: The narrative suffers from severe loop repetitions, where the lawyer prepares to leave three separate times and Senthil reverts to hostile opposition long after already learning the truth from the diary and apologizing to Malar."
  ],
  "notes": [
   "description lacks the fiction line (added at upload)"

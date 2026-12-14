@@ -3,13 +3,15 @@
  "series": "நிழல் நிஜமானால்",
  "part": "3",
  "overlap": 0.044,
- "score": 5,
+ "score": 6,
  "block": [
-  "storytelling score 5/10: There is a severe first-person perspective glitch in sentence 89 where protagonist Iniya refers to herself in the third person ('நானும் இனியாவும்')."
+  "scenes out of order or repeated: கதிர் மாமா கையில வச்சிருந்த அந்த பத்திரம் போலிங்கிறது அப்போ எனக்குத் தெரியல. மற்றும் கதிர் மாமா அந்த பென் டிரைவை வச்சு என்ன செய்யப் போறாருன்னு யோசிச்சேன்.",
+  "plot repeats 'Amma's House'"
  ],
  "notes": [
   "template lines: இதெல்லாம் எப்படி ஆரம்பிச்சது, கொஞ்சம் பின்னாடி போவோம்",
   "description lacks the fiction line (added at upload)",
+  "weakest point (6/10): The script suffers from severe chronological inconsistency, as Iniya narrates the conclusion (the forged document realization) in the opening lines before backtracking to explain the sequence of events.",
   "central conflict: property or inheritance"
  ]
 }

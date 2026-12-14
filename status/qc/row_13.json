@@ -3,9 +3,13 @@
  "series": "மழைச்சாரல் தாத்தா கதைகள்",
  "part": "1",
  "overlap": 0.059,
- "score": 5,
+ "score": 4,
  "block": [
-  "storytelling score 5/10: The script suffers from a major logical contradiction where sentence 117 states the grandfather already recovered the mold from a thief and stored it, but sentence 119 immediately treats it as missing again."
+  "title promises something the story does not show: The title promises a search for a lost mold, but the script shows the mold being kept in a cupboard and then suddenly disappearing halfway through, creating a continuity error rather than a logical progression.",
+  "name spelt differently: பெரியண்ணன்: பெரியண்ணன்/பெரியண்ணர்",
+  "scenes out of order or repeated: The script establishes the mold is missing in line 2, yet shows it being safely placed in a cupboard in line 117, only to have the characters act as if it is missing again in line 119.",
+  "plot repeats 'The Silence That Saved Us'",
+  "storytelling score 4/10: The narrative suffers from severe chronological inconsistency, specifically regarding the status of the 'lost' artifact, which resets the plot status multiple times."
  ],
  "notes": [
   "template lines: இதெல்லாம் எப்படி ஆரம்பிச்சது, கொஞ்சம் பின்னாடி போவோம்",

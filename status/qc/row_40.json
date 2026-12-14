@@ -3,12 +3,13 @@
  "series": "",
  "part": "",
  "overlap": 0.329,
- "score": 3,
+ "score": 5,
  "block": [
   "shares 33% of its phrases with story 35",
-  "title promises something the story does not show: The script abruptly cuts off mid-sentence at line 116, failing to deliver the promised full story ('முழு கதை').",
+  "name spelt differently: செல்வம்: செல்வம்/செல்வராகுமார்",
+  "scenes out of order or repeated: 131. அப்பா மேல கோபப்பட்டுட்டு நந்தினி... மற்றும் 278. 23 வயசு நந்தினி, தன் அப்பா செல்வராஜோட முகத்தை...",
   "plot repeats 'Stitches of the Heart'",
-  "storytelling score 3/10: The narrative is plagued by repetitive scenes of Selvam hiding the paper, introduces characters like Ezhil without explanation, and abruptly terminates mid-sentence before any resolution."
+  "storytelling score 5/10: The narrative repeats the climax sequence multiple times, causing chronological confusion and emotional inconsistency."
  ],
  "notes": [
   "description lacks the fiction line (added at upload)"
