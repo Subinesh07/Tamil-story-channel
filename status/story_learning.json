@@ -1,32 +1,32 @@
 {
- "updated": "2026-12-13",
+ "updated": "2026-12-14",
  "videos": 2,
  "by_type": {
   "5": {
    "videos": 1,
-   "pct": 16.4,
-   "avg_sec": 213,
-   "views": 31
+   "pct": 15.2,
+   "avg_sec": 197,
+   "views": 35
   },
   "0": {
    "videos": 1,
-   "pct": 11.7,
-   "avg_sec": 176,
-   "views": 40
+   "pct": 9.6,
+   "avg_sec": 143,
+   "views": 100
   }
  },
  "by_narration": {
   "friend": {
    "videos": 1,
-   "pct": 16.4,
-   "avg_sec": 213,
-   "views": 31
+   "pct": 15.2,
+   "avg_sec": 197,
+   "views": 35
   },
   "first": {
    "videos": 1,
-   "pct": 11.7,
-   "avg_sec": 176,
-   "views": 40
+   "pct": 9.6,
+   "avg_sec": 143,
+   "views": 100
   }
  },
  "best_types": [],
