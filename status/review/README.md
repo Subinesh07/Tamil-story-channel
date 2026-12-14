@@ -1,12 +1,7 @@
 # Editorial review - to do
 
 ## Scripts to approve (Actions -> Approve script)
-- [ ] Row 51 (2026-12-14) ஊட்டி ரிசார்ட் அறை 13 ரகசியம்: 2 நாள் காணாமல் போன கணவர்! -> status/review/row_51.md
-- [ ] Row 52 (2026-12-15) மகன் துரத்தியதால் ஹாலில் படுத்த 63 வயது அம்மா… 45 லட்சத்தின் சர்ப்ரைஸ் -> status/review/row_52.md
-- [ ] Row 53 (2026-12-16) அம்மாவுக்கு கொடுக்காத டீ! 62 வயதில் வாசல் படியில் நின்ற தாய்… அதிர்ச்ச -> status/review/row_53.md
-- [ ] Row 54 (2026-12-17) சொந்த வீட்டில் துரத்தப்பட்ட 63 வயது அம்மா! பாஸ்புக் திறந்ததும் அதிர்ச் -> status/review/row_54.md
-- [ ] Row 55 (2026-12-18) ஹாலில் படுக்க வைத்த மகன்… வங்கி பாஸ்புக் சொன்ன உண்மை! -> status/review/row_55.md
-- [ ] Row 56 (2026-12-19) மகன் தள்ளிய ஹால்... பேங்க் பாஸ்புக் சொன்ன ரகசியம்! கடைசியில் அதிர்ச்சி -> status/review/row_56.md
+none
 
 ## Finished videos to watch and approve (Actions -> Approve video)
 none
