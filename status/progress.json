@@ -967,9 +967,35 @@
     "note": "written; style [10, 9, 10], 4 logic problems fixed, foreign letters checked",
     "at": "2026-12-11T05:32:05+00:00"
    }
+  },
+  "57": {
+   "script": {
+    "state": "done",
+    "note": "written; style [8, 9, 10], 6 logic problems fixed, foreign letters checked",
+    "at": "2026-12-14T15:08:26+00:00"
+   }
+  },
+  "58": {
+   "script": {
+    "state": "done",
+    "note": "written; style [9, 7, 9], 5 logic problems fixed, foreign letters checked",
+    "at": "2026-12-14T15:31:03+00:00"
+   }
   }
  },
  "events": [
+  {
+   "at": "2026-12-14T15:31:03+00:00",
+   "row": "58",
+   "level": "info",
+   "msg": "Story written: மகன்களால் கைவிடப்பட்ட அம்மா – அன்று அந்தப் பெட்டி திறந்ததும் அதிர்ந்து போன குடும"
+  },
+  {
+   "at": "2026-12-14T15:08:26+00:00",
+   "row": "57",
+   "level": "info",
+   "msg": "Story written: சொந்த வீட்டை விட்டு மகனும் மருமகளும் துரத்தியபோது அம்மா காட்டிய LIC பாலிசி - திக"
+  },
   {
    "at": "2026-12-14T02:06:12+00:00",
    "row": "51",
@@ -1437,18 +1463,6 @@
    "row": "33",
    "level": "info",
    "msg": "Story written: 15 வருஷ பழி! அண்ணன் வீட்டை விட்டு துரத்திய தம்பி... கடைசியில்… | உயிர் சுமந்த மௌ"
-  },
-  {
-   "at": "2026-12-02T06:46:51+00:00",
-   "row": "27",
-   "level": "info",
-   "msg": "Video scheduled on YouTube (YTo-dppN9Nw)"
-  },
-  {
-   "at": "2026-12-02T06:46:45+00:00",
-   "row": "",
-   "level": "info",
-   "msg": "Row 27: 1 extra Shorts scheduled (next afternoons, 1 PM)"
   }
  ],
  "limits": {
