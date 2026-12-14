@@ -827,7 +827,9 @@ def main():
             log.info("Rewrote %d held stories this run (%d still waiting)", n, len(held) - n)
             rows = load_rows()
         # stories held by quality control get one rewrite (same events, fixed problems)
-        qc = [r["id"] for r in rows if r["status"] == "needs_fix" and "qc_rewritten" not in (r.get("fail_reason") or "")]
+        # merged full stories (no series) can't be rewritten part-by-part: they stay held for the owner
+        qc = [r["id"] for r in rows if r["status"] == "needs_fix" and "qc_rewritten" not in (r.get("fail_reason") or "")
+              and r.get("series_id") and "merged:" not in (r.get("fail_reason") or "")]
         if qc:
             n = rewrite_rows(rows, qc[:2])
             log.info("Rewrote %d stories held by quality control", n)
