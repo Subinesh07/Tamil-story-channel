@@ -137,11 +137,21 @@ GOLDEN_BIBLE = {
 
 
 def golden_series(data):
-    for x in data["series"]:
-        if x["genre"] == "family emotional" and x["status"] == "active":
-            return x
-    data["series"].append(json.loads(json.dumps(GOLDEN_BIBLE)))
-    return data["series"][-1]
+    """The ONE standalone-stories record. Bug found 14 Dec: every story marked it "done", so each new story got
+    a fresh empty copy - parts_done stayed 0, so the story type and the secret ("a bank passbook") never rotated
+    and the "different from earlier stories" list was always empty. Result: 8 near-identical "mother pushed to
+    the hall + passbook" stories. Now all copies are merged into one record that is never closed."""
+    gold = [x for x in data["series"] if x["genre"] == "family emotional" and x["id"].startswith("golden")]
+    if not gold:
+        data["series"].append(json.loads(json.dumps(GOLDEN_BIBLE)))
+        return data["series"][-1]
+    keep = gold[0]
+    for x in gold[1:]:
+        keep["so_far"] += [t for t in x.get("so_far", []) if t not in keep["so_far"]]
+        data["series"].remove(x)
+    keep["parts_done"] = max(keep.get("parts_done", 0), len(keep["so_far"]))
+    keep["status"] = "active"
+    return keep
 
 
 # Pre-written bible (approved sample), so no AI tokens are spent creating it

@@ -158,7 +158,7 @@ The part opens with {opening}.
 - {'Keep the series characters; any NEW characters need fresh names.' if series_brief else 'Use fresh Tamil character names.'} Do not use any of these names: {', '.join(sorted(used_names)) or 'none'}.
 - Themes viewers are enjoying right now (use loosely as inspiration, never copy anyone's story):
   {', '.join(load_strategy().get('trending_themes', [])) or 'any'}
-{'' if series_brief else '- The premise must be clearly different from every premise already used:' + chr(10) + avoid}
+{'' if (series_brief and 'STANDALONE' not in series_brief) else '- The premise must be clearly different from every premise already used:' + chr(10) + avoid}
 
 Return JSON with exactly these keys:
 {{
@@ -725,7 +725,7 @@ def write_story(rows, doomsday=False, redo=None, force=None):
             log.warning("story type not recorded: %s", e)
     ser["so_far"].append(plan.get("episode_summary_en") or plan.get("premise_en", ""))
     ser["parts_done"] = part
-    if final:
+    if final and genre != "family emotional":   # the standalone-stories record is never closed (see golden_series)
         ser["status"] = "done"
     S.save(data)
     log.info("Story %s ok (%s %s part %d): %d words, %d sentences, %d pictures", next_id, gta,
