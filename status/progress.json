@@ -985,6 +985,12 @@
  },
  "events": [
   {
+   "at": "2026-12-14T18:10:11+00:00",
+   "row": "57",
+   "level": "warn",
+   "msg": "Row 57 held by quality control: scenes out of order or repeated: 3. ஒரு பழைய எல்ஐசி பாலிசி… / 218. தன்னுடைய பழைய பையில் இருந்து அசல் பாலிசியை வெளியே எடுத்தார்கள். | plot repeats 'Amma's House' | storytelling score 4/10: The script suffers f"
+  },
+  {
    "at": "2026-12-14T15:31:03+00:00",
    "row": "58",
    "level": "info",
@@ -1457,12 +1463,6 @@
    "row": "34",
    "level": "info",
    "msg": "Story written: கிராமத்து விளக்கு காணோம்... திருடன் இவனா? கடைசியில் நடந்த… | மழைச்சாரல் தாத்தா க"
-  },
-  {
-   "at": "2026-12-02T10:05:01+00:00",
-   "row": "33",
-   "level": "info",
-   "msg": "Story written: 15 வருஷ பழி! அண்ணன் வீட்டை விட்டு துரத்திய தம்பி... கடைசியில்… | உயிர் சுமந்த மௌ"
   }
  ],
  "limits": {

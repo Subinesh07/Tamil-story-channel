@@ -1,0 +1,15 @@
+{
+ "row": "57",
+ "series": "தமிழ் குடும்ப கதைகள்",
+ "part": "19",
+ "overlap": 0.028,
+ "score": 4,
+ "block": [
+  "scenes out of order or repeated: 3. ஒரு பழைய எல்ஐசி பாலிசி… / 218. தன்னுடைய பழைய பையில் இருந்து அசல் பாலிசியை வெளியே எடுத்தார்கள்.",
+  "plot repeats 'Amma's House'",
+  "storytelling score 4/10: The script suffers from severe repetition, where the revelation of the LIC policy and ancestral house documents happens multiple times across redundant confrontation scenes."
+ ],
+ "notes": [
+  "description lacks the fiction line (added at upload)"
+ ]
+}
