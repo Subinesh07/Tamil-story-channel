@@ -22,7 +22,7 @@ PROMPT_SEP = "|"
 # Leda (1.08x) narrates ~118 Tamil words/min (measured: 1,892 words = 14.9 min at 1.15x), so ~2,600 words = 21-24 min
 MIN_WORDS, MAX_WORDS = 1150, 1450   # 10-12 min parts: new viewers stay longer
 # 2 Dec 2026 (owner): every other day a COMPLETE 30-35 min story (full story did best: 6 min average view)
-FULL_MIN_WORDS, FULL_MAX_WORDS = 3450, 3950   # 14 Dec R&D: ~30 min complete stories (was 2850-3300, ~25 min)   # 6 Dec: ~25 min, a full story every day on free credits
+FULL_MIN_WORDS, FULL_MAX_WORDS = 3200, 3950   # 14 Dec: models write ~65% of the asked length; 3200 = ~27 min
 FULL_SCENES = (58, 68)   # ~25 s per picture: keeps the free picture allowance (75/day) for part + full days
 MAX_WORDS_PER_SENTENCE = 15
 MIN_SCENES, MAX_SCENES = 20, 25   # story beats in the plan (pictures follow the script)

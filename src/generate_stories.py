@@ -612,7 +612,7 @@ def write_story(rows, doomsday=False, redo=None, force=None):
     SCENE_RANGE[:] = [MIN_SCENES, MAX_SCENES]
     if genre == "family emotional":   # full-story day: one complete ~25 min story
         from config import FULL_MAX_WORDS, FULL_MIN_WORDS, FULL_SCENES
-        lo, hi, n_parts, part_words, mins, approx = FULL_MIN_WORDS, FULL_MAX_WORDS, 7, "500-560", "28-32", "3,700"
+        lo, hi, n_parts, part_words, mins, approx = FULL_MIN_WORDS, FULL_MAX_WORDS, 10, "520-580", "28-32", "3,700"  # 10 smaller parts: one long ask comes back ~60% short
         SCENE_RANGE[:] = list(FULL_SCENES)
     if genre == "horror" and not doomsday:   # longer horror episodes (experiment from 26 Nov)
         from config import HORROR_MAX_WORDS, HORROR_MIN_WORDS
