@@ -131,7 +131,12 @@ def series_tag(d, name, y=26):
     _draw(d, (x + 20, y + f.size * 0.04), name, f, fill=(150, 0, 0))
 
 
+NO_BADGE = [False]
+
+
 def badge(d, x, y):
+    if NO_BADGE[0]:   # 14 Dec R&D: complete stories get a clean thumbnail (no brand box)
+        return
     f = _font(30)
     w = _w(d, CHANNEL_NAME_TA, f) + 30
     d.rounded_rectangle([x, y, x + w, y + 48], radius=12, fill=(12, 12, 40))
@@ -283,6 +288,7 @@ GENRE_LAYOUTS = {
 
 
 def make(bg, texts, out_path, genre="", variant=0, part="", series=""):
+    NO_BADGE[0] = genre == "family emotional"
     if genre == "family emotional":   # complete standalone story: a "பகுதி 1" badge told viewers it was unfinished
         part, series = "", ""
     choices = GENRE_LAYOUTS.get(genre, list(LAYOUTS))

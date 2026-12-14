@@ -29,6 +29,8 @@ def seo_title(row):
     like the top Tamil story channels. Never claims the story is real."""
     from config import EN_TAGS, EXPERIMENT_START
     title = row["title_ta"].strip()
+    if row.get("genre") == "family emotional":   # 14 Dec R&D: the tag forced "…" cuts; one clear full sentence wins
+        return title[:100]
     tag = EN_TAGS.get(row.get("genre", ""), "Tamil Story")
     if (row.get("publish_at") or "")[:10] < EXPERIMENT_START or re.search(r"Tamil .*Story", title):
         return title[:100]

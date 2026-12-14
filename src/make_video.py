@@ -348,7 +348,8 @@ def make_and_upload_short(row, video_id):
     if "replaced " in (row.get("fail_reason") or ""):   # a replaced video keeps its old extra Short (re-pointed)
         log.info("Replaced video: only the first Short is made again")
         return
-    make_extra_shorts(row, video_id)
+    if row.get("genre") != "family emotional":   # 14 Dec R&D: one Short per complete story (2 looked mass-produced)
+        make_extra_shorts(row, video_id)
     if os.environ.get("HOLD_FOR_APPROVAL"):
         cur = next((r for r in load_rows() if r["id"] == row["id"]), {}).get("fail_reason", "")
         update_row(row["id"], fail_reason=f"{cur} hold".strip())

@@ -162,7 +162,7 @@ The part opens with {opening}.
 
 Return JSON with exactly these keys:
 {{
- "title_ta": "YouTube title in casual Tamil, 40-60 characters, the hook in the FIRST 35 characters (phones cut the rest); title, thumbnail and the story's first line all come from the SAME dramatic moment, but the thumbnail lines must use DIFFERENT words from the title: a conflict or a shocking line plus a concrete detail (an age, a number of days, a status contrast like auto driver vs IPS officer) and a curiosity ending (…என்ன நடந்தது? / கடைசியில் அதிர்ச்சி!). No ending spoilers.",
+ "title_ta": "YouTube title (14 Dec R&D, copy the style of the biggest Tamil story channels): ONE complete, clear sentence in plain written Tamil, 60-95 characters, that tells the situation and the shock but hides the answer, e.g. 'மகனின் கிரஹப்பிரவேசத்தில் வேலைக்காரி என்று ஒதுக்கப்பட்ட அம்மா – அவள் யார் என்று தெரிந்ததும் அதிர்ந்த குடும்பம்'. Never end with … or cut a word; no English, no 'Tamil Family Story', no part numbers; title, thumbnail and the story's first line all come from the SAME dramatic moment, but the thumbnail lines must use DIFFERENT words from the title: a conflict or a shocking line plus a concrete detail (an age, a number of days, a status contrast like auto driver vs IPS officer) and a curiosity ending (…என்ன நடந்தது? / கடைசியில் அதிர்ச்சி!). No ending spoilers.",
  "thumb_line1_ta": "thumbnail SETUP line, casual Tamil, 3-5 SHORT words ending with … (older viewers read it on a phone: fewer, bigger words) (e.g. டிரைவர் என்று காதலித்தாள்… / அம்மாவை தனியாக தவிக்கவிட்ட மகன்…)",
  "thumb_line2_ta": "thumbnail REVEAL tease, 2-4 Tamil words that cut off before the answer, ending ..! or ? (e.g. அவன் யார் என்று தெரிந்ததும்..! / கடைசியில் நடந்தது என்ன?)",
  "thumb_ribbon_ta": "optional extra ribbon, 3-5 Tamil words of shocking contrast (e.g. கோடீஸ்வரியாக திரும்பி வந்த அம்மா!), or empty",
@@ -612,7 +612,7 @@ def write_story(rows, doomsday=False, redo=None, force=None):
     SCENE_RANGE[:] = [MIN_SCENES, MAX_SCENES]
     if genre == "family emotional":   # full-story day: one complete ~25 min story
         from config import FULL_MAX_WORDS, FULL_MIN_WORDS, FULL_SCENES
-        lo, hi, n_parts, part_words, mins, approx = FULL_MIN_WORDS, FULL_MAX_WORDS, 6, "480-550", "24-27", "3,050"
+        lo, hi, n_parts, part_words, mins, approx = FULL_MIN_WORDS, FULL_MAX_WORDS, 7, "500-560", "28-32", "3,700"
         SCENE_RANGE[:] = list(FULL_SCENES)
     if genre == "horror" and not doomsday:   # longer horror episodes (experiment from 26 Nov)
         from config import HORROR_MAX_WORDS, HORROR_MIN_WORDS
