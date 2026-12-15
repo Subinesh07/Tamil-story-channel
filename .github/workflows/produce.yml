@@ -35,6 +35,7 @@ on:
     # every 6 hours (GitHub can delay schedules by hours). Each run makes the next story that is
     # due within 3 days and uploads it already scheduled for its 19:00 IST slot.
     - cron: "25 * * * *"   # hourly: exits in seconds when nothing is due; picks up as soon as free limits reset
+    - cron: "47 0-10 * * *"   # 15 Dec: GitHub skipped every hourly run for 9 h; a second schedule in the morning (IST) as backup
 
 permissions:
   contents: write
