@@ -999,6 +999,12 @@
  },
  "events": [
   {
+   "at": "2026-12-15T04:56:06+00:00",
+   "row": "57",
+   "level": "warn",
+   "msg": "Row 57 held by quality control: scenes out of order or repeated: 1. 58 வயசு மீனாட்சி அம்மாவை... / 106. கதவைத் தட்டும் சத்தம் கேட்டு செல்வம் உள்ளே நுழைந்தபோது... | plot repeats 'Amma's House' | storytelling score 3/10: The narrative suffers "
+  },
+  {
    "at": "2026-12-15T00:02:26+00:00",
    "row": "60",
    "level": "info",
@@ -1471,12 +1477,6 @@
    "row": "",
    "level": "info",
    "msg": "Row 23: new thumbnail tried (51 views vs average 118)"
-  },
-  {
-   "at": "2026-12-03T05:31:48+00:00",
-   "row": "28",
-   "level": "warn",
-   "msg": "Paused: voice check could not run (gemini-3.5-flash HTTP 429); will retry next run"
   }
  ],
  "limits": {

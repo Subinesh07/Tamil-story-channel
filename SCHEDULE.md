@@ -48,7 +48,7 @@ One story a day (time varies by weekday) + Doomsday Sat/Sun 11 AM, IST. Updated 
 | 2026-12-14 | 47 | Appa's Forgotten Journal | Appa's Forgotten Journal – Full Story | needs_fix |  |
 | 2026-12-14 | 51 | Mystery of Room 13: The Secret That Saved My Husband | parked |  |
 | 2026-12-15 | 52 | The Hallway Chair | parked |  |
-| 2026-12-15 | 57 | Meenakshi's Secret LIC Policy | pending |  |
+| 2026-12-15 | 57 | Meenakshi's Secret LIC Policy | needs_fix |  |
 | 2026-12-16 | 53 | The Mother's Safe Deposit | parked |  |
 | 2026-12-16 | 58 | The Mother's Secret Key | pending |  |
 | 2026-12-17 | 54 | The Secret in the Bank Passbook: A Mother's Dignity | parked |  |
@@ -62,4 +62,4 @@ One story a day (time varies by weekday) + Doomsday Sat/Sun 11 AM, IST. Updated 
 | 2027-01-23 | 45 | Appa's Forgotten Journal Part 2: The Ghost from the Past | Appa's Forgotten Journal Part 2 | parked |  |
 | 2027-01-24 | 46 | Appa's Forgotten Journal: The Final Verse | Appa's Forgotten Journal Part 3 | parked |  |
 
-Pending stories: **4** ⚠️ below 10, the Generate stories workflow will top this up.
+Pending stories: **3** ⚠️ below 10, the Generate stories workflow will top this up.
