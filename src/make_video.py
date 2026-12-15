@@ -678,6 +678,11 @@ def main():
             and not row.get("merged_from"):
         import qc
         if not qc.gate(row):
+            # 15 Dec: a held story used to end the run, leaving the day empty. Make the next story instead.
+            if not args.row_id and os.environ.get("QC_SKIPS", "0") < "3":
+                os.environ["QC_SKIPS"] = str(int(os.environ.get("QC_SKIPS", "0")) + 1)
+                log.warning("Row %s held by QC - making the next pending story in this run", row["id"])
+                return main()
             return 0
     # merged full stories skip the per-part QC above, but the joined story must still play in order
     if not args.test and not row.get("video_id") and "merged:" in (row.get("fail_reason") or "") \
