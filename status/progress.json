@@ -999,6 +999,12 @@
  },
  "events": [
   {
+   "at": "2026-12-15T14:24:49+00:00",
+   "row": "58",
+   "level": "warn",
+   "msg": "Row 58 held by quality control: name spelt differently: ரகு: ரகு/ராகு | scenes out of order or repeated: 95. மங்களம் வீட்டுக்குள்ள நுழையுறப்போ, அந்த வக்கீல் ஒரு பத்திரம் தயாரா வச்சிருந்தார். and 148. அஞ்சலி பயத்தோட ஜன்னல் வழியா எட்டிப் பார்"
+  },
+  {
    "at": "2026-12-15T04:56:06+00:00",
    "row": "57",
    "level": "warn",
@@ -1471,12 +1477,6 @@
    "row": "37",
    "level": "info",
    "msg": "Story written: இரவு 1 மணிக்கு அலறிய போன்… ரூம் நம்பர் 13-ல் நடந்த மர்மம் என்ன?"
-  },
-  {
-   "at": "2026-12-03T09:29:32+00:00",
-   "row": "",
-   "level": "info",
-   "msg": "Row 23: new thumbnail tried (51 views vs average 118)"
   }
  ],
  "limits": {
