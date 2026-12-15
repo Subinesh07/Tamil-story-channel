@@ -242,7 +242,10 @@ def write_part(plan, part, previous_text="", final_note=None, parts=PARTS, part_
                "எப்படி ஆரம்பிச்சது'. After the promise, continue forward with tension; give backstory only in one or two "
                "sentences when it is needed."
                if part == 0 else
-               keep + "The story so far ends like this; continue seamlessly from it:\n" + previous_text[-1200:])
+               keep + "ALREADY TOLD in earlier parts (never show these again: no second knock at the door, no second "
+               "arrival, no second reveal of the same paper; move FORWARD):\n"
+               + "\n".join(f"- {b['summary_en']}" for b in beats[:part * size]) +
+               "\nThe story so far ends like this; continue seamlessly from it:\n" + previous_text[-2500:])
     last = part == PARTS - 1
     ending = ((final_note or "Finish the story with these beats and give it a satisfying, complete ending.")
               if last else "Stop at the end of these beats, mid-story; do not conclude.")
@@ -612,7 +615,7 @@ def write_story(rows, doomsday=False, redo=None, force=None):
     SCENE_RANGE[:] = [MIN_SCENES, MAX_SCENES]
     if genre == "family emotional":   # full-story day: one complete ~25 min story
         from config import FULL_MAX_WORDS, FULL_MIN_WORDS, FULL_SCENES
-        lo, hi, n_parts, part_words, mins, approx = FULL_MIN_WORDS, FULL_MAX_WORDS, 10, "520-580", "28-32", "3,700"  # 10 smaller parts: one long ask comes back ~60% short
+        lo, hi, n_parts, part_words, mins, approx = FULL_MIN_WORDS, FULL_MAX_WORDS, 8, "560-620", "28-32", "3,700"  # 15 Dec: 10 parts gave ~4,000 words but repeated scenes; 8 + "already told" list
         SCENE_RANGE[:] = list(FULL_SCENES)
     if genre == "horror" and not doomsday:   # longer horror episodes (experiment from 26 Nov)
         from config import HORROR_MAX_WORDS, HORROR_MIN_WORDS
