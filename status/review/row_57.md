@@ -6,9 +6,9 @@
 
 **Story dimensions:** ? / ? / ? / ? / ? / ? / ?
 
-**Quality control:** score 4, blocks: ['scenes out of order or repeated: 3. ஒரு பழைய எல்ஐசி பாலிசி… / 218. தன்னுடைய பழைய பையில் இருந்து அசல் பாலிசியை வெளியே எடுத்தார்கள்.', "plot repeats 'Amma's House'", 'storytelling score 4/10: The script suffers from severe repetition, where the revelation of the LIC policy and ancestral house documents happens multiple times across redundant confrontation scenes.'], notes: ['description lacks the fiction line (added at upload)']
+**Quality control:** score 3, blocks: ['scenes out of order or repeated: 1. 58 வயசு மீனாட்சி அம்மாவை... / 106. கதவைத் தட்டும் சத்தம் கேட்டு செல்வம் உள்ளே நுழைந்தபோது...', "plot repeats 'Amma's House'", 'storytelling score 3/10: The narrative suffers from excessive repetition of plot points, particularly characters entering through doors, sudden document reveals, and emotional realizations, dragging out the story unnecessarily.'], notes: ['description lacks the fiction line (added at upload)']
 
-**Status:** pending qc_rewritten
+**Status:** needs_fix QC: scenes out of order or repeated: 1. 58 வயசு மீனாட்சி அம்மாவை... / 106. கதவைத் தட்டும் சத்தம் கேட்டு செல்வம் உள்ளே நுழைந்தபோது... | plot repeats 'Amma's House' | storytelling score 3/10: The narrative suffers from excessive repetition of plot points, particularly characters entering through doors, sudden document reveals, and emotional realizations, dragging out the story unnecessarily.
 
 ---
 
