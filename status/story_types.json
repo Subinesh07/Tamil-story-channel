@@ -66,5 +66,9 @@
  "64": {
   "type": 1,
   "narration": "friend"
+ },
+ "65": {
+  "type": 2,
+  "narration": "friend"
  }
 }

@@ -992,8 +992,8 @@
   "60": {
    "script": {
     "state": "done",
-    "note": "written; style [9, 9, 10], 6 logic problems fixed, foreign letters checked",
-    "at": "2026-12-15T00:02:26+00:00"
+    "note": "written; style [9, 9, 10], 3 logic problems fixed, foreign letters checked",
+    "at": "2026-12-16T12:28:05+00:00"
    }
   },
   "61": {
@@ -1006,8 +1006,8 @@
   "62": {
    "script": {
     "state": "done",
-    "note": "written; style [9, 8, 9], 6 logic problems fixed, foreign letters checked",
-    "at": "2026-12-16T00:42:22+00:00"
+    "note": "written; style [9, 9, 10], 1 logic problems fixed, foreign letters checked",
+    "at": "2026-12-16T12:28:59+00:00"
    }
   },
   "63": {
@@ -1023,9 +1023,34 @@
     "note": "written; style [9, 9, 10], 4 logic problems fixed, foreign letters checked",
     "at": "2026-12-16T08:48:33+00:00"
    }
+  },
+  "65": {
+   "script": {
+    "state": "done",
+    "note": "written; style [9, 9, 10], 5 logic problems fixed, foreign letters checked",
+    "at": "2026-12-16T12:29:53+00:00"
+   }
   }
  },
  "events": [
+  {
+   "at": "2026-12-16T12:29:53+00:00",
+   "row": "65",
+   "level": "info",
+   "msg": "Story written: மகனின் வீட்டில் வேலையாளாக நடத்தப்பட்ட அப்பா – 30 வருட ரகசியம் வெளிவந்தபோது நிகழ்"
+  },
+  {
+   "at": "2026-12-16T12:28:59+00:00",
+   "row": "62",
+   "level": "info",
+   "msg": "Story written: சொந்த வீட்டில் வேலைக்காரியாக ஒதுக்கப்பட்ட அம்மா – வக்கீல் பேப்பர் காட்டியதும் நட"
+  },
+  {
+   "at": "2026-12-16T12:28:05+00:00",
+   "row": "60",
+   "level": "info",
+   "msg": "Story written: சொந்த வீட்டில் வேலைக்காரியாக நடத்தப்பட்ட 60 வயது தாய் – பதிவு செய்த ஆவணத்தை வெளி"
+  },
   {
    "at": "2026-12-16T08:48:33+00:00",
    "row": "64",
@@ -1487,24 +1512,6 @@
    "row": "35",
    "level": "warn",
    "msg": "Row 35 held by quality control: title promises something the story does not show: The script does not feature any shocking action by the daughter at college as promised in the title, and the text abruptly cuts off mid-sentence. | storytelli"
-  },
-  {
-   "at": "2026-12-04T22:42:20+00:00",
-   "row": "29",
-   "level": "warn",
-   "msg": "Row 29 held by quality control: template lines: கடைசி வரை பாருங்க | storytelling score 5/10: The script cuts off mid-sentence at line 121 and contains glaring internal contradictions regarding family relationships, calling Jayaram both fath"
-  },
-  {
-   "at": "2026-12-04T20:02:43+00:00",
-   "row": "39",
-   "level": "info",
-   "msg": "Story written: அப்பா எழுதிய ரகசிய கவிதை! வைரலான மர்மம்... என்ன நடந்தது? | அப்பாவின் பழைய டயரி -"
-  },
-  {
-   "at": "2026-12-04T20:01:48+00:00",
-   "row": "29",
-   "level": "info",
-   "msg": "Story written: போலீஸ் ஜீப்பில் இனியா... கதறி அழுத அம்மா! கடைசி நிமிட ட்விஸ்ட்! | நிழல் நிஜமானால"
   }
  ],
  "limits": {

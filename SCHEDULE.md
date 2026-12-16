@@ -50,20 +50,21 @@ One story a day (time varies by weekday) + Doomsday Sat/Sun 11 AM, IST. Updated 
 | 2026-12-15 | 52 | The Hallway Chair | parked |  |
 | 2026-12-16 | 53 | The Mother's Safe Deposit | parked |  |
 | 2026-12-16 | 58 | The Dying Friend's Promise: A Mother's Silent Dignity | pending |  |
-| 2026-12-16 | 61 | The Voice on the Old Phone | pending |  |
+| 2026-12-16 | 61 | The Voice on the Old Phone | done | [Mo9JyyZ22qE](https://youtu.be/Mo9JyyZ22qE) |
 | 2026-12-17 | 54 | The Secret in the Bank Passbook: A Mother's Dignity | parked |  |
 | 2026-12-17 | 57 | The LIC Policy Twist | needs_fix |  |
 | 2026-12-17 | 59 | The Secret Passbook That Saved a 40-Year Love | pending |  |
+| 2026-12-17 | 63 | The Sidelined Elder Sister: The Secret in Father's Diary | pending |  |
 | 2026-12-18 | 55 | Pushed to the Living Room Floor: The Bank Passbook Twist | parked |  |
-| 2026-12-18 | 60 | The Mother's Hidden Will: A Son's Reckoning | needs_fix |  |
+| 2026-12-18 | 60 | The Sidelined Mother and the Registered Will | pending |  |
+| 2026-12-18 | 64 | The Mother Treated as a Maid and the Bypass Land Secret | pending |  |
 | 2026-12-19 | 56 | The Hallway Mother and the Passbook Secret | parked |  |
-| 2026-12-19 | 63 | The Sidelined Elder Sister: The Secret in Father's Diary | pending |  |
-| 2026-12-20 | 62 | The Mother Marginalized in Her Own Home: The Lawyer's Secret | needs_fix |  |
-| 2026-12-21 | 64 | The Mother Treated as a Maid and the Bypass Land Secret | pending |  |
+| 2026-12-19 | 65 | The Father Treated as a Servant: The 30-Year-Old Photo Secret | pending |  |
+| 2026-12-20 | 62 | The Mother Marginalized in Her Own Home: The Lawyer's Secret | pending |  |
 | 2027-01-20 | 41 | The Mystery in the Vegetable Patch: Healing an Old Feud | Malaichaaral Grandfather Stories Part 4 | parked |  |
 | 2027-01-21 | 42 | Malaichaaral Grandpa Stories: The Weaver's Secret | Malaichaaral Grandfather Stories Part 5 | parked |  |
 | 2027-01-22 | 43 | The Kiln's Secret: The Final Lesson | Malaichaaral Grandfather Stories Part 6 | parked |  |
 | 2027-01-23 | 45 | Appa's Forgotten Journal Part 2: The Ghost from the Past | Appa's Forgotten Journal Part 2 | parked |  |
 | 2027-01-24 | 46 | Appa's Forgotten Journal: The Final Verse | Appa's Forgotten Journal Part 3 | parked |  |
 
-Pending stories: **5** ⚠️ below 10, the Generate stories workflow will top this up.
+Pending stories: **7** ⚠️ below 10, the Generate stories workflow will top this up.
