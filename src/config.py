@@ -125,7 +125,7 @@ EXPERIMENT_START = "2026-11-26"
 HORROR_MIN_WORDS, HORROR_MAX_WORDS = 1850, 2250   # 15-18 min (top Tamil horror channels run 15-40 min)
 HORROR_HARD = (12.0, 22.0)
 HORROR_SOFT = (14.0, 20.0)
-FULL_HARD = (24.0, 48.0)   # full-story days (~25 min; merged/compiled ones can be longer)
+FULL_HARD = (20.0, 48.0)   # full-story days (~25 min; merged/compiled ones can be longer)
 FULL_SOFT = (26.0, 40.0)
 EN_TAGS = {"horror": "Tamil Horror Story", "doomsday": "Tamil Story", "family serial": "Tamil Family Story",
            "family moral": "Tamil Family Story", "family emotional": "Tamil Family Story",
