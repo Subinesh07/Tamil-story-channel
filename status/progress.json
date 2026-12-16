@@ -1013,6 +1013,12 @@
  },
  "events": [
   {
+   "at": "2026-12-16T04:33:34+00:00",
+   "row": "61",
+   "level": "warn",
+   "msg": "Row 61 held by quality control: scenes out of order or repeated: 92. செல்வம் அண்ணன் சமையலறைக்குள்ள போய் ஒரு கப் சூடான ஃபில்டர் காபி கொண்டு வந்தார் vs 94. செல்வம் அண்ணன் சமையலறைக்குள்ள போய் ஒரு கப் சூடான ஃபில்டர் காபி கொண்டு வந்தார் | plot r"
+  },
+  {
    "at": "2026-12-16T00:42:22+00:00",
    "row": "62",
    "level": "info",
@@ -1485,12 +1491,6 @@
    "row": "28",
    "level": "info",
    "msg": "Video scheduled on YouTube (yO5S5hLzEZY)"
-  },
-  {
-   "at": "2026-12-04T12:18:41+00:00",
-   "row": "",
-   "level": "info",
-   "msg": "Row 28: 1 extra Shorts scheduled (next afternoons, 1 PM)"
   }
  ],
  "limits": {

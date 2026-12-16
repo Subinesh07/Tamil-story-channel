@@ -1,0 +1,15 @@
+{
+ "row": "61",
+ "series": "தமிழ் குடும்ப கதைகள்",
+ "part": "23",
+ "overlap": 0.041,
+ "score": 5,
+ "block": [
+  "scenes out of order or repeated: 92. செல்வம் அண்ணன் சமையலறைக்குள்ள போய் ஒரு கப் சூடான ஃபில்டர் காபி கொண்டு வந்தார் vs 94. செல்வம் அண்ணன் சமையலறைக்குள்ள போய் ஒரு கப் சூடான ஃபில்டர் காபி கொண்டு வந்தார்",
+  "plot repeats 'Amma's House'",
+  "storytelling score 5/10: The script repeats its climax and resolution twice; after the Panchayat gives a final verdict and the son is forgiven (line 242), a lawyer suddenly appears to restart the exact same conflict about selling the house (line 267)."
+ ],
+ "notes": [
+  "description lacks the fiction line (added at upload)"
+ ]
+}
