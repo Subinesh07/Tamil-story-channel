@@ -666,7 +666,7 @@ def write_story(rows, doomsday=False, redo=None, force=None):
     SCENE_RANGE[:] = [MIN_SCENES, MAX_SCENES]
     if genre == "family emotional":   # full-story day: one complete ~25 min story
         from config import FULL_MAX_WORDS, FULL_MIN_WORDS, FULL_SCENES
-        lo, hi, n_parts, part_words, mins, approx = FULL_MIN_WORDS, FULL_MAX_WORDS, 2, "2,000-2,200", "28-32", "3,700"  # 16 Dec: one pass came out 13-19 min; 2 halves, the 2nd half sees the WHOLE first half (no repeats)
+        lo, hi, n_parts, part_words, mins, approx = FULL_MIN_WORDS, FULL_MAX_WORDS, 9, "380-430", "28-32", "3,700"  # 16 Dec: the writer returns ~400 words per call whatever we ask, so 9 parts; each part reads the WHOLE story so far (that was the repeat cause, not the part count)
         SCENE_RANGE[:] = list(FULL_SCENES)
     if genre == "horror" and not doomsday:   # longer horror episodes (experiment from 26 Nov)
         from config import HORROR_MAX_WORDS, HORROR_MIN_WORDS
