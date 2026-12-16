@@ -14,6 +14,12 @@ Everything is GitHub Actions in this repo. Secrets (API keys, YouTube token) are
 2. **Morning check** (~6 AM IST): is today's video made? If not: Actions → Produce video → Run workflow.
 3. Watch Actions for red ❌ runs (GitHub emails the repo owner).
 
+## If no video went up today (do this, ~2 minutes, from a phone)
+1. github.com/Subinesh07/Tamil-story-channel → **Actions** → **Produce video** → **Run workflow** → Run. Wait ~2–3 h; it uploads the next ready story.
+2. If that run is red ❌: Actions → **Generate stories** → Run workflow (writes new stories, ~10 min), then run **Produce video** again.
+3. Still red: open the failed run, copy the last red lines, paste them to Claude with "read docs/HANDOVER.md and fix this".
+4. Never delete or edit `stories.csv` by hand.
+
 ## Current state
 - Stories are written in 2 halves; the second half reads the whole first half (fixes repeated scenes). Changed 16 Dec, **not yet proven** – check the first new story.
 - Family stories are no longer blocked by checks (`qc_ok`).
