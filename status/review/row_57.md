@@ -1,4 +1,4 @@
-# Row 57 - தமிழ் குடும்ப கதைகள் part 19 (2026-12-15T16:00)
+# Row 57 - தமிழ் குடும்ப கதைகள் part 19 (2026-12-17T16:00)
 
 **Title:** சொந்த வீட்டிலிருந்து அம்மாவைத் துரத்த நினைத்த மகன் – அந்த ஒரு பாலிசி எப்படி எல்லாவற்றையும்…
 
@@ -8,7 +8,7 @@
 
 **Quality control:** score 3, blocks: ['scenes out of order or repeated: 1. 58 வயசு மீனாட்சி அம்மாவை... / 106. கதவைத் தட்டும் சத்தம் கேட்டு செல்வம் உள்ளே நுழைந்தபோது...', "plot repeats 'Amma's House'", 'storytelling score 3/10: The narrative suffers from excessive repetition of plot points, particularly characters entering through doors, sudden document reveals, and emotional realizations, dragging out the story unnecessarily.'], notes: ['description lacks the fiction line (added at upload)']
 
-**Status:** pending qc_rewritten
+**Status:** needs_fix parked 16 Dec: same "mother pushed out of house" plot as Amma's House; replaced by new-rule stories | qc_rewritten
 
 ---
 

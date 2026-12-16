@@ -8,7 +8,7 @@
 
 **Quality control:** score -, blocks: none, notes: -
 
-**Status:** pending 
+**Status:** needs_fix parked 16 Dec: same "mother pushed out of house" plot as Amma's House; replaced by new-rule stories | 
 
 ---
 
