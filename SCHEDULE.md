@@ -50,7 +50,7 @@ One story a day (time varies by weekday) + Doomsday Sat/Sun 11 AM, IST. Updated 
 | 2026-12-15 | 52 | The Hallway Chair | parked |  |
 | 2026-12-16 | 53 | The Mother's Safe Deposit | parked |  |
 | 2026-12-16 | 58 | The Sidelined Mother's Secret Triumph | needs_fix |  |
-| 2026-12-16 | 61 | The Voice on the Old Phone | needs_fix |  |
+| 2026-12-16 | 61 | The Voice on the Old Phone | done | [Mo9JyyZ22qE](https://youtu.be/Mo9JyyZ22qE) |
 | 2026-12-17 | 54 | The Secret in the Bank Passbook: A Mother's Dignity | parked |  |
 | 2026-12-17 | 57 | The LIC Policy Twist | pending |  |
 | 2026-12-17 | 59 | The couple separated by their children - The secret passbook that saved 40 years of love | needs_fix |  |
