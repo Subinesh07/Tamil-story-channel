@@ -50,5 +50,13 @@
  "60": {
   "type": 9,
   "narration": "first"
+ },
+ "61": {
+  "type": 10,
+  "narration": "friend"
+ },
+ "62": {
+  "type": 11,
+  "narration": "friend"
  }
 }

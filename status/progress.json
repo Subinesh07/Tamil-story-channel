@@ -971,8 +971,8 @@
   "57": {
    "script": {
     "state": "done",
-    "note": "written; style [9, 8, 10], 6 logic problems fixed, foreign letters checked",
-    "at": "2026-12-14T23:54:16+00:00"
+    "note": "written; style [8, 9, 10], 4 logic problems fixed, foreign letters checked",
+    "at": "2026-12-16T00:33:37+00:00"
    }
   },
   "58": {
@@ -995,9 +995,41 @@
     "note": "written; style [9, 9, 10], 6 logic problems fixed, foreign letters checked",
     "at": "2026-12-15T00:02:26+00:00"
    }
+  },
+  "61": {
+   "script": {
+    "state": "done",
+    "note": "written; style [9, 8, 10], 4 logic problems fixed, foreign letters checked",
+    "at": "2026-12-16T00:38:42+00:00"
+   }
+  },
+  "62": {
+   "script": {
+    "state": "done",
+    "note": "written; style [9, 8, 9], 6 logic problems fixed, foreign letters checked",
+    "at": "2026-12-16T00:42:22+00:00"
+   }
   }
  },
  "events": [
+  {
+   "at": "2026-12-16T00:42:22+00:00",
+   "row": "62",
+   "level": "info",
+   "msg": "Story written: மகனின் புது வீட்டில் வேலைக்காரி போல ஒதுக்கப்பட்ட அம்மா – வக்கீல் கொடுத்த கடிதத்த"
+  },
+  {
+   "at": "2026-12-16T00:38:42+00:00",
+   "row": "61",
+   "level": "info",
+   "msg": "Story written: மகன் வீட்டை விற்றதும் நடுத்தெருவில் நின்ற அம்மா - போனில் இருந்த கடைசி 2 நிமிடம் "
+  },
+  {
+   "at": "2026-12-16T00:33:37+00:00",
+   "row": "57",
+   "level": "info",
+   "msg": "Story written: சொந்த வீட்டிலிருந்து அம்மாவைத் துரத்த நினைத்த மகன் – அந்த ஒரு பாலிசி எப்படி எல்ல"
+  },
   {
    "at": "2026-12-15T18:42:20+00:00",
    "row": "58",
@@ -1459,24 +1491,6 @@
    "row": "",
    "level": "info",
    "msg": "Row 28: 1 extra Shorts scheduled (next afternoons, 1 PM)"
-  },
-  {
-   "at": "2026-12-04T09:53:35+00:00",
-   "row": "28",
-   "level": "info",
-   "msg": "Story written: வீட்டை இடிக்க வந்த பெரியப்பா... கைது செய்யப்பட்ட இனியா! கடைசியில்… | நிழல் நிஜமா"
-  },
-  {
-   "at": "2026-12-04T06:16:37+00:00",
-   "row": "28",
-   "level": "warn",
-   "msg": "Row 28 held by quality control: title promises something the story does not show: The thumbnail claims Iniya is arrested ('கைதான இனியா..!'), but the episode ends during police confrontation and questioning without her actually being arreste"
-  },
-  {
-   "at": "2026-12-03T14:39:32+00:00",
-   "row": "38",
-   "level": "info",
-   "msg": "Story written: அப்பாவின் கண்ணீர் பின்னணியில் உடைந்த உண்மை… கடைசி நிமிட அதிர்ச்சி என்ன? | இதயத்த"
   }
  ],
  "limits": {
