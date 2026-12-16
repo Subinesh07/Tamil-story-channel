@@ -2,13 +2,11 @@
  "row": "59",
  "series": "தமிழ் குடும்ப கதைகள்",
  "part": "21",
- "overlap": 0.036,
- "score": 3,
- "block": [
-  "scenes out of order or repeated: 3. ஒரு சின்ன பேங்க் பாஸ்புக்… நாற்பது வருஷமா அவங்க சேர்த்து வச்ச ரகசியத்தை இப்போ வெளியே கொண்டு வரப்போகுது। / 27. அந்த பேப்பர்ல இருந்தது… அவங்க நாற்பது வருஷமா யாருக்கும் தெரியாம சேர்த்து வச்ச ஒன்பது லட்சம் ரூபாய்!",
-  "storytelling score 3/10: The narrative suffers from excessive repetition, looping through the same plot points of bank books, secret diaries, and greedy children multiple times."
- ],
+ "overlap": 0.053,
+ "score": 8,
+ "block": [],
  "notes": [
-  "description lacks the fiction line (added at upload)"
+  "description lacks the fiction line (added at upload)",
+  "weakest point (8/10): The son and daughter-in-law's immediate emotional repentance happens too abruptly right after seeing the financial proof rather than through genuine remorse."
  ]
 }

@@ -987,6 +987,16 @@
     "state": "done",
     "note": "written; style [7, 6, 8], 2 logic problems fixed, foreign letters checked",
     "at": "2026-12-16T08:19:16+00:00"
+   },
+   "voice": {
+    "state": "done",
+    "note": "Leda voice ready, listening check and click check passed",
+    "at": "2026-12-16T12:59:28+00:00"
+   },
+   "pictures": {
+    "state": "done",
+    "note": "29 pictures, all real and different",
+    "at": "2026-12-16T13:03:48+00:00"
    }
   },
   "60": {
@@ -1026,6 +1036,12 @@
   }
  },
  "events": [
+  {
+   "at": "2026-12-16T13:10:25+00:00",
+   "row": "59",
+   "level": "error",
+   "msg": "FAILED: Quality gate failed: duration 13.9 min outside 20.0-48.0"
+  },
   {
    "at": "2026-12-16T08:48:33+00:00",
    "row": "64",
@@ -1499,17 +1515,11 @@
    "row": "39",
    "level": "info",
    "msg": "Story written: அப்பா எழுதிய ரகசிய கவிதை! வைரலான மர்மம்... என்ன நடந்தது? | அப்பாவின் பழைய டயரி -"
-  },
-  {
-   "at": "2026-12-04T20:01:48+00:00",
-   "row": "29",
-   "level": "info",
-   "msg": "Story written: போலீஸ் ஜீப்பில் இனியா... கதறி அழுத அம்மா! கடைசி நிமிட ட்விஸ்ட்! | நிழல் நிஜமானால"
   }
  ],
  "limits": {
   "cloudflare": {
-   "blocked_at": "2026-12-09T04:14:17+00:00",
+   "blocked_at": "2026-12-16T12:59:58+00:00",
    "worked_at": "2026-12-11T13:50:09+00:00",
    "note": "Cloudflare daily free allowance used up (HTTP 429: {\"errors\":[{\"message\":\"AiError: AiError: you have used up your daily free allocation of 10,000 neur",
    "last_reset_seen": "2026-12-09T18:11:24+00:00"
@@ -1519,10 +1529,10 @@
    "note": "Pollinations free allowance used up"
   },
   "leda": {
-   "worked_at": "2026-12-11T13:48:13+00:00"
+   "worked_at": "2026-12-16T12:59:06+00:00"
   },
   "cloudflare_2": {
-   "worked_at": "2026-12-09T04:14:21+00:00",
+   "worked_at": "2026-12-16T13:00:02+00:00",
    "blocked_at": "2026-12-06T04:54:41+00:00",
    "note": "Cloudflare daily free allowance used up (HTTP 429: {\"errors\":[{\"message\":\"AiError: AiError: you have used up your daily free allocation of 10,000 neur",
    "last_reset_seen": "2026-12-07T15:38:17+00:00"
