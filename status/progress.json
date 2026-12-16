@@ -1001,6 +1001,31 @@
     "state": "done",
     "note": "written; style [9, 8, 10], 4 logic problems fixed, foreign letters checked",
     "at": "2026-12-16T00:38:42+00:00"
+   },
+   "voice": {
+    "state": "done",
+    "note": "Leda voice ready, listening check and click check passed",
+    "at": "2026-12-16T06:44:23+00:00"
+   },
+   "pictures": {
+    "state": "done",
+    "note": "47 pictures, all real and different",
+    "at": "2026-12-16T06:49:37+00:00"
+   },
+   "video": {
+    "state": "done",
+    "note": "20.4 min, quality check passed",
+    "at": "2026-12-16T07:00:28+00:00"
+   },
+   "short": {
+    "state": "done",
+    "note": "Short 8j82AYPkVZ4 scheduled 30 min after the video",
+    "at": "2026-12-16T08:03:20+00:00"
+   },
+   "upload": {
+    "state": "done",
+    "note": "https://youtu.be/Mo9JyyZ22qE scheduled 2026-12-16T16:00",
+    "at": "2026-12-16T08:05:27+00:00"
    }
   },
   "62": {
@@ -1012,6 +1037,12 @@
   }
  },
  "events": [
+  {
+   "at": "2026-12-16T08:05:27+00:00",
+   "row": "61",
+   "level": "info",
+   "msg": "Video scheduled on YouTube (Mo9JyyZ22qE)"
+  },
   {
    "at": "2026-12-16T04:33:34+00:00",
    "row": "61",
@@ -1485,18 +1516,12 @@
    "row": "29",
    "level": "warn",
    "msg": "Row 29 held by quality control: template lines: யாருமே எதிர்பார்க்கல, கடைசி வரை பாருங்க | title promises something the story does not show: The episode is labeled as the final part ('இறுதிப் பகுதி'), but it ends abruptly mid-sentence on a n"
-  },
-  {
-   "at": "2026-12-04T12:19:39+00:00",
-   "row": "28",
-   "level": "info",
-   "msg": "Video scheduled on YouTube (yO5S5hLzEZY)"
   }
  ],
  "limits": {
   "cloudflare": {
    "blocked_at": "2026-12-09T04:14:17+00:00",
-   "worked_at": "2026-12-11T13:50:09+00:00",
+   "worked_at": "2026-12-16T06:45:35+00:00",
    "note": "Cloudflare daily free allowance used up (HTTP 429: {\"errors\":[{\"message\":\"AiError: AiError: you have used up your daily free allocation of 10,000 neur",
    "last_reset_seen": "2026-12-09T18:11:24+00:00"
   },
@@ -1505,7 +1530,7 @@
    "note": "Pollinations free allowance used up"
   },
   "leda": {
-   "worked_at": "2026-12-11T13:48:13+00:00"
+   "worked_at": "2026-12-16T06:43:43+00:00"
   },
   "cloudflare_2": {
    "worked_at": "2026-12-09T04:14:21+00:00",
@@ -1797,6 +1822,17 @@
     "தவறுதலா உள்ள மாட்டிக்கிட்டான்"
    ],
    "at": "2026-12-11T16:18:09+00:00"
+  },
+  "61": {
+   "post": "🌙 மகன் வீட்டை விற்றதும் நடுத்தெருவில் நின்ற அம்மா - போனில் இருந்த கடைசி 2 நிமிடம் தடுத்த அதிர்ச்சி\n\nசொந்த மகனே அம்மாவை தெருவுல விட்டா... அந்த 2 நிமிஷ போன் என்ன பண்ணுச்சு?\n65 வயசு அம்மாவை பெத்த மகனும் மருமகளும் வீட்டை விட்டு துரத்துனாங்க.\nஆனா அந்த பழைய போனில் இருந்த ரகசியம் எல்லாரையும் அதிர்ச்சியாக்கிடுச்சு!\n\n▶️ https://youtu.be/Mo9JyyZ22qE\n⏰ சாயங்காலம் 4 மணிக்கு – நிலா கதைகள்\n#நிலாகதைகள் #TamilStory",
+   "poll": "🗳️ இந்த கதையில யாருடைய செயல் உங்களை ரொம்ப அதிர்ச்சி ஆக்கிச்சு?",
+   "options": [
+    "சுயநல மகன்",
+    "வில்லி மருமகள்",
+    "அம்மா எடுத்த முடிவு",
+    "அந்த ரகசிய போன் குரல்"
+   ],
+   "at": "2026-12-16T08:05:24+00:00"
   }
  }
 }
