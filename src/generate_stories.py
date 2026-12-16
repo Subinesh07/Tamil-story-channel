@@ -159,6 +159,7 @@ The part opens with {opening}.
 - Themes viewers are enjoying right now (use loosely as inspiration, never copy anyone's story):
   {', '.join(load_strategy().get('trending_themes', [])) or 'any'}
 {'' if (series_brief and 'STANDALONE' not in series_brief) else '- The premise must be clearly different from every premise already used:' + chr(10) + avoid}
+- BANNED (told too often here, the checker rejects it): a son / daughter-in-law pushing a widowed mother out of her house or selling her house, and a hidden passbook / will / house deed that saves her. Choose a different family problem (e.g. a father's lost pride at work, a sister's sacrifice, a grandson and grandfather, an in-law who turns out kind, a village feud, a marriage tested by debt or illness, an elder sibling's broken promise).
 
 Return JSON with exactly these keys:
 {{
@@ -247,6 +248,10 @@ def write_part(plan, part, previous_text="", final_note=None, parts=PARTS, part_
                + "\n".join(f"- {b['summary_en']}" for b in beats[:part * size]) +
                "\nThe story so far ends like this; continue seamlessly from it:\n" + previous_text[-2500:])
     last = part == PARTS - 1
+    if last:   # 16 Dec: the "cliffhanger every 15 sentences" rule made final parts start a second climax
+        context += ("\nTHIS IS THE LAST PART: no cliffhangers here. After the main reveal, bring in NO new problem, "
+                    "visitor, lawyer, phone call or paper. Resolve, show the family changed, and end within about "
+                    "25 sentences of the reveal.")
     ending = ((final_note or "Finish the story with these beats and give it a satisfying, complete ending.")
               if last else "Stop at the end of these beats, mid-story; do not conclude.")
     prompt = f"""Write part {part + 1} of {PARTS} of this Tamil story script, in Tamil.
@@ -523,6 +528,52 @@ def _rewrite_passage(sentences, lo, hi, instruction):
     return sentences[:lo] + new + sentences[hi:] if len(new) >= 3 else sentences
 
 
+def _norm(x):
+    return re.sub(r"[\W\d_]+", "", x)
+
+
+def drop_repeats(sentences, window=60):
+    """16 Dec: parts and length passes repeated whole lines (the coffee scene twice in a row). Drop any sentence
+    that is nearly the same as one of the previous `window` sentences."""
+    from difflib import SequenceMatcher
+    out = []
+    for x in sentences:
+        n = _norm(x)
+        if len(n) > 25 and any(SequenceMatcher(None, n, _norm(y)).ratio() > 0.82 for y in out[-window:]):
+            log.info("Dropped repeated line: %s", x[:60])
+            continue
+        out.append(x)
+    return out
+
+
+def precheck(row, rows, plan, rounds=2):
+    """Run the same checker produce uses; cut repeated / out-of-order passages it finds, else rewrite the story."""
+    import qc
+    for r in range(rounds + 1):
+        res = qc.check_row(row, rows, use_llm=True)
+        hard = [b for b in res["block"] if not b.startswith("template lines")]
+        if not hard:
+            row["fail_reason"] = "qc_ok"
+            return row
+        log.warning("Pre-check found: %s", hard)
+        if r == rounds or any(b.startswith(("plot repeats", "shares ")) for b in hard):
+            raise LLMError("pre-check failed: " + " | ".join(hard)[:300])
+        sents = [re.sub(r"^\d+\.\s*", "", x).strip() for x in row["script_ta"].split(SENTENCE_SEP) if x.strip()]
+        numbered = "\n".join(f"{i + 1}. {x}" for i, x in enumerate(sents))
+        rep = write("A checker found these problems in a Tamil story script:\n" + "\n".join(hard) +
+                    "\n\nReturn JSON only: {\"delete\": [line numbers], \"replace\": {\"line number\": \"new Tamil "
+                    "sentence\"}}. Delete every line that repeats an event already told, every line of a second "
+                    "climax / new problem after the story is resolved, and use replace to fix a misspelt name or to "
+                    "smooth a join. Change nothing else.\n\n" + numbered, want_json=True)
+        dele = {int(i) for i in rep.get("delete", []) if str(i).isdigit()}
+        repl = {int(k): v for k, v in (rep.get("replace") or {}).items() if str(k).isdigit() and isinstance(v, str)}
+        if len(dele) > len(sents) * 0.25:
+            raise LLMError("pre-check repair wanted to delete too much")
+        sents = [repl.get(i + 1, x) for i, x in enumerate(sents) if i + 1 not in dele]
+        row["script_ta"] = " ".join(f"{i + 1}. {x}{SENTENCE_SEP}" for i, x in enumerate(sents))
+    return row
+
+
 def _expand(plan, sentences, need):
     """Make the middle passage longer by enriching the scenes already there (no inserted filler)."""
     lo, hi = int(len(sentences) * 0.30), int(len(sentences) * 0.70)
@@ -646,8 +697,8 @@ def write_story(rows, doomsday=False, redo=None, force=None):
     text = ""
     for p in range(n_parts):
         text += "\n" + write_part(plan, p, text, final_note=final_note, parts=n_parts, part_words=part_words)
-    sentences = fix_long_sentences(to_sentences(text))
-    sentences = fix_long_sentences(adjust_length(plan, sentences, lo=lo, hi=hi))
+    sentences = drop_repeats(fix_long_sentences(to_sentences(text)))
+    sentences = drop_repeats(fix_long_sentences(adjust_length(plan, sentences, lo=lo, hi=hi)))
     sentences = _trim(sentences, hi)
     sentences = tamil_letters_for_english(sentences)
     sentences, logic_issues = logic_check_and_fix(plan, sentences)
@@ -707,6 +758,8 @@ def write_story(rows, doomsday=False, redo=None, force=None):
                                      **({"title": ser.get("title_tag") or "டூம்ஸ்டே"} if genre == "doomsday" else {})},
                                     ensure_ascii=False),
            "thumb_prompt": thumb_prompt(plan)}
+    if genre == "family emotional":   # 16 Dec: run the upload-day checker NOW and repair, so produce never holds it
+        row = precheck(row, rows, plan)
     from text_fix import foreign, repair_row
     repair_row(row, write)   # fix the few stray foreign-letter words before saving (Gemini only)
     if foreign(row["script_ta"]):
