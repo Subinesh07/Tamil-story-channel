@@ -50,7 +50,7 @@ One story a day (time varies by weekday) + Doomsday Sat/Sun 11 AM, IST. Updated 
 | 2026-12-15 | 52 | The Hallway Chair | parked |  |
 | 2026-12-16 | 53 | The Mother's Safe Deposit | parked |  |
 | 2026-12-16 | 58 | The Sidelined Mother's Secret Triumph | needs_fix |  |
-| 2026-12-16 | 61 | The Voice on the Old Phone | pending |  |
+| 2026-12-16 | 61 | The Voice on the Old Phone | done | [Mo9JyyZ22qE](https://youtu.be/Mo9JyyZ22qE) |
 | 2026-12-17 | 54 | The Secret in the Bank Passbook: A Mother's Dignity | parked |  |
 | 2026-12-17 | 57 | The LIC Policy Twist | needs_fix |  |
 | 2026-12-17 | 59 | The couple separated by their children - The secret passbook that saved 40 years of love | needs_fix |  |
@@ -64,4 +64,4 @@ One story a day (time varies by weekday) + Doomsday Sat/Sun 11 AM, IST. Updated 
 | 2027-01-23 | 45 | Appa's Forgotten Journal Part 2: The Ghost from the Past | Appa's Forgotten Journal Part 2 | parked |  |
 | 2027-01-24 | 46 | Appa's Forgotten Journal: The Final Verse | Appa's Forgotten Journal Part 3 | parked |  |
 
-Pending stories: **1** ⚠️ below 10, the Generate stories workflow will top this up.
+Pending stories: **0** ⚠️ below 10, the Generate stories workflow will top this up.
