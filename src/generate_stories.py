@@ -246,7 +246,7 @@ def write_part(plan, part, previous_text="", final_note=None, parts=PARTS, part_
                keep + "ALREADY TOLD in earlier parts (never show these again: no second knock at the door, no second "
                "arrival, no second reveal of the same paper; move FORWARD):\n"
                + "\n".join(f"- {b['summary_en']}" for b in beats[:part * size]) +
-               "\nThe story so far ends like this; continue seamlessly from it:\n" + previous_text[-2500:])
+               "\nTHE WHOLE STORY SO FAR (read it all; continue seamlessly from its last line):\n" + previous_text)
     last = part == PARTS - 1
     if last:   # 16 Dec: the "cliffhanger every 15 sentences" rule made final parts start a second climax
         context += ("\nTHIS IS THE LAST PART: no cliffhangers here. After the main reveal, bring in NO new problem, "
@@ -666,7 +666,7 @@ def write_story(rows, doomsday=False, redo=None, force=None):
     SCENE_RANGE[:] = [MIN_SCENES, MAX_SCENES]
     if genre == "family emotional":   # full-story day: one complete ~25 min story
         from config import FULL_MAX_WORDS, FULL_MIN_WORDS, FULL_SCENES
-        lo, hi, n_parts, part_words, mins, approx = FULL_MIN_WORDS, FULL_MAX_WORDS, 1, "3,400-3,800", "28-32", "3,700"  # 16 Dec (owner): one writer writes the whole story start to end - stitching parts caused the repeats and second climaxes
+        lo, hi, n_parts, part_words, mins, approx = FULL_MIN_WORDS, FULL_MAX_WORDS, 2, "2,000-2,200", "28-32", "3,700"  # 16 Dec: one pass came out 13-19 min; 2 halves, the 2nd half sees the WHOLE first half (no repeats)
         SCENE_RANGE[:] = list(FULL_SCENES)
     if genre == "horror" and not doomsday:   # longer horror episodes (experiment from 26 Nov)
         from config import HORROR_MAX_WORDS, HORROR_MIN_WORDS
