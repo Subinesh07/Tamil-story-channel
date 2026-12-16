@@ -1033,9 +1033,35 @@
     "note": "written; style [9, 9, 10], 4 logic problems fixed, foreign letters checked",
     "at": "2026-12-16T08:48:33+00:00"
    }
+  },
+  "66": {
+   "script": {
+    "state": "done",
+    "note": "written; style [9, 8, 9], 5 logic problems fixed, foreign letters checked",
+    "at": "2026-12-16T14:20:22+00:00"
+   }
+  },
+  "67": {
+   "script": {
+    "state": "done",
+    "note": "written; style [9, 7, 10], 6 logic problems fixed, foreign letters checked",
+    "at": "2026-12-16T14:23:35+00:00"
+   }
   }
  },
  "events": [
+  {
+   "at": "2026-12-16T14:23:35+00:00",
+   "row": "67",
+   "level": "info",
+   "msg": "Story written: மகளின் திருமணத்தில் வேலைக்காரியாக ஒதுக்கப்பட்ட தந்தை - அவர் வைத்திருந்த ரகசியம் "
+  },
+  {
+   "at": "2026-12-16T14:20:22+00:00",
+   "row": "66",
+   "level": "info",
+   "msg": "Story written: சொந்த ஊரில் ஏழை என்று துரத்தப்பட்ட தந்தை - கையில் இருந்த அந்தப் பையினால் மாறிய வ"
+  },
   {
    "at": "2026-12-16T13:10:25+00:00",
    "row": "59",
@@ -1503,18 +1529,6 @@
    "row": "35",
    "level": "warn",
    "msg": "Row 35 held by quality control: title promises something the story does not show: The script does not feature any shocking action by the daughter at college as promised in the title, and the text abruptly cuts off mid-sentence. | storytelli"
-  },
-  {
-   "at": "2026-12-04T22:42:20+00:00",
-   "row": "29",
-   "level": "warn",
-   "msg": "Row 29 held by quality control: template lines: கடைசி வரை பாருங்க | storytelling score 5/10: The script cuts off mid-sentence at line 121 and contains glaring internal contradictions regarding family relationships, calling Jayaram both fath"
-  },
-  {
-   "at": "2026-12-04T20:02:43+00:00",
-   "row": "39",
-   "level": "info",
-   "msg": "Story written: அப்பா எழுதிய ரகசிய கவிதை! வைரலான மர்மம்... என்ன நடந்தது? | அப்பாவின் பழைய டயரி -"
   }
  ],
  "limits": {
