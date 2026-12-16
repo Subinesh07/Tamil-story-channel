@@ -999,6 +999,24 @@
  },
  "events": [
   {
+   "at": "2026-12-16T00:21:26+00:00",
+   "row": "60",
+   "level": "warn",
+   "msg": "Row 60 held by quality control: scenes out of order or repeated: 70. அப்போ லாயரும் சுரேஷும் கிளம்பிப் போன வேகத்துல vs 93. சுரேஷ் அவங்ககிட்ட, 'நீங்க கூப்பிட்ட வக்கீல் வந்துட்டாருன்னு நினைக்கிறேன்' | plot repeats 'Amma's House' | storytelling"
+  },
+  {
+   "at": "2026-12-16T00:21:07+00:00",
+   "row": "59",
+   "level": "warn",
+   "msg": "Row 59 held by quality control: scenes out of order or repeated: வழக்கறிஞர் சதாசிவம் வந்து வீட்டின் அசல் பத்திரம் ராமலிங்கம் பெயரில் இருப்பதை உறுதி செய்த பிறகு (137-140), மணி அறையிலிருந்து வந்து தான் ஏதோ ரகசியமாக பாஸ்புக்கை எடுத்ததாகக் கூறு"
+  },
+  {
+   "at": "2026-12-16T00:20:29+00:00",
+   "row": "58",
+   "level": "warn",
+   "msg": "Row 58 held by quality control: scenes out of order or repeated: In line 36 'அப்போது வாசலில் ஒரு கருப்பு நிற கார் வந்து நின்றது', a lawyer already arrives and reveals the house notice, but later in line 83 'ரவி ஒரு புரோக்கரை அழைத்து வந்து' "
+  },
+  {
    "at": "2026-12-15T18:42:20+00:00",
    "row": "58",
    "level": "info",
@@ -1459,24 +1477,6 @@
    "row": "",
    "level": "info",
    "msg": "Row 28: 1 extra Shorts scheduled (next afternoons, 1 PM)"
-  },
-  {
-   "at": "2026-12-04T09:53:35+00:00",
-   "row": "28",
-   "level": "info",
-   "msg": "Story written: வீட்டை இடிக்க வந்த பெரியப்பா... கைது செய்யப்பட்ட இனியா! கடைசியில்… | நிழல் நிஜமா"
-  },
-  {
-   "at": "2026-12-04T06:16:37+00:00",
-   "row": "28",
-   "level": "warn",
-   "msg": "Row 28 held by quality control: title promises something the story does not show: The thumbnail claims Iniya is arrested ('கைதான இனியா..!'), but the episode ends during police confrontation and questioning without her actually being arreste"
-  },
-  {
-   "at": "2026-12-03T14:39:32+00:00",
-   "row": "38",
-   "level": "info",
-   "msg": "Story written: அப்பாவின் கண்ணீர் பின்னணியில் உடைந்த உண்மை… கடைசி நிமிட அதிர்ச்சி என்ன? | இதயத்த"
   }
  ],
  "limits": {
