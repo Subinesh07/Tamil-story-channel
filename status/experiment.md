@@ -1,4 +1,4 @@
-Updated 2026-12-15
+Updated 2026-12-16
 
 🧪 Experiment since 2026-11-26 (longer horror, Tamil+English titles, face thumbnails)
    long videos | avg views | avg view time | % watched | subs gained per video
