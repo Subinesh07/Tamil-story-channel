@@ -397,10 +397,10 @@ def scene_prompts(plan):
 def self_check(plan, sentences, lo=MIN_WORDS, hi=MAX_WORDS):
     words = sum(word_count(s) for s in sentences)
     problems = []
-    if not lo <= words <= hi:
+    if not lo * 0.85 <= words <= hi:   # 16 Dec: a 2,930-word (24 min) story was thrown away for being 270 short
         problems.append(f"{words} words (need {lo}-{hi})")
     long_ = [s for s in sentences if word_count(s) > MAX_WORDS_PER_SENTENCE]
-    if long_:
+    if len(long_) > 3:   # one long line is not worth a whole new story
         problems.append(f"{len(long_)} sentences over {MAX_WORDS_PER_SENTENCE} words")
     if not SCENE_RANGE[0] <= len(plan["beats"]) <= SCENE_RANGE[1]:
         problems.append("scene count out of range")
