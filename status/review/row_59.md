@@ -6,9 +6,9 @@
 
 **Story dimensions:** ? / ? / ? / ? / ? / ? / ?
 
-**Quality control:** score -, blocks: none, notes: -
+**Quality control:** score 4, blocks: ['scenes out of order or repeated: The scene where the passbook reveals the loan for education (lines 61-69) occurs, and later in the script, the characters act as if they are discovering the truth about the loan and the sacrifices all over again (lines 230-236).', "plot repeats 'Amma's House'", "storytelling score 4/10: The narrative suffers from excessive repetition and circular logic where characters 'discover' the same plot twists multiple times, causing the emotional impact to dilute significantly."], notes: ['description lacks the fiction line (added at upload)']
 
-**Status:** pending 
+**Status:** needs_fix QC: scenes out of order or repeated: வழக்கறிஞர் சதாசிவம் வந்து வீட்டின் அசல் பத்திரம் ராமலிங்கம் பெயரில் இருப்பதை உறுதி செய்த பிறகு (137-140), மணி அறையிலிருந்து வந்து தான் ஏதோ ரகசியமாக பாஸ்புக்கை எடுத்ததாகக் கூறுவது (169-171) முன்னுக்குப் பின் முரணாக உள்ளது. | plot repeats 'Amma's House' | storytelling score 4/10: The script suffers from an absurdly repetitive structure where five different people (ve
 
 ---
 

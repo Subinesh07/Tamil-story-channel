@@ -6,9 +6,9 @@
 
 **Story dimensions:** ? / ? / ? / ? / ? / ? / ?
 
-**Quality control:** score -, blocks: none, notes: -
+**Quality control:** score 3, blocks: ["scenes out of order or repeated: 70. அப்போ லாயரும் சுரேஷும் கிளம்பிப் போன வேகத்துல vs 93. சுரேஷ் அவங்ககிட்ட, 'நீங்க கூப்பிட்ட வக்கீல் வந்துட்டாருன்னு நினைக்கிறேன்'", "plot repeats 'Amma's House'", "storytelling score 3/10: The script is extremely repetitive, looping the exact same confrontation and the 'will reveal' resolution at least four different times (around lines 70, 117, 248, and 375) as if the story is restarting."], notes: ['description lacks the fiction line (added at upload)']
 
-**Status:** pending 
+**Status:** needs_fix QC: scenes out of order or repeated: 70. அப்போ லாயரும் சுரேஷும் கிளம்பிப் போன வேகத்துல vs 93. சுரேஷ் அவங்ககிட்ட, 'நீங்க கூப்பிட்ட வக்கீல் வந்துட்டாருன்னு நினைக்கிறேன்' | plot repeats 'Amma's House' | storytelling score 3/10: The script is extremely repetitive, looping the exact same confrontation and the 'will reveal' resolution at least four different times (around lines 70, 117, 248, and 375) as if 
 
 ---
 

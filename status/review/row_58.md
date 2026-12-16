@@ -6,9 +6,9 @@
 
 **Story dimensions:** ? / ? / ? / ? / ? / ? / ?
 
-**Quality control:** score 4, blocks: ['name spelt differently: ரகு: ரகு/ராகு', 'scenes out of order or repeated: 95. மங்களம் வீட்டுக்குள்ள நுழையுறப்போ, அந்த வக்கீல் ஒரு பத்திரம் தயாரா வச்சிருந்தார். and 148. அஞ்சலி பயத்தோட ஜன்னல் வழியா எட்டிப் பார்த்தா, வாசல்ல ஒரு வக்கீல் நின்னுக்கிட்டு இருந்தாரு.', 'storytelling score 4/10: The script suffers from severe narrative looping, where the lawyer arrives, the secret box is opened, and documents are revealed multiple times as if for the first time.'], notes: ['description lacks the fiction line (added at upload)']
+**Quality control:** score 4, blocks: ["scenes out of order or repeated: In line 36 'அப்போது வாசலில் ஒரு கருப்பு நிற கார் வந்து நின்றது', a lawyer already arrives and reveals the house notice, but later in line 83 'ரவி ஒரு புரோக்கரை அழைத்து வந்து' and line 160 'பதினோரு மணிக்கு ஒரு வெள்ளை கார் வாசலில் வந்து நின்றது' the sale and lawyer's inspection happen all over again.", 'storytelling score 4/10: The narrative suffers from severe structural repetition and disjointed pacing, where the lawyer arrives multiple times, characters vanish mid-scene (such as the old man with the diary), and the sons repent and re-attack repeatedly.'], notes: ['description lacks the fiction line (added at upload)']
 
-**Status:** pending qc_rewritten
+**Status:** needs_fix QC: scenes out of order or repeated: In line 36 'அப்போது வாசலில் ஒரு கருப்பு நிற கார் வந்து நின்றது', a lawyer already arrives and reveals the house notice, but later in line 83 'ரவி ஒரு புரோக்கரை அழைத்து வந்து' and line 160 'பதினோரு மணிக்கு ஒரு வெள்ளை கார் வாசலில் வந்து நின்றது' the sale and lawyer's inspection happen all over again. | storytelling score 4/10: The narrative suffers from severe struct
 
 ---
 
