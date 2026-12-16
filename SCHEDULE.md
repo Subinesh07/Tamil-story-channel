@@ -54,7 +54,7 @@ One story a day (time varies by weekday) + Doomsday Sat/Sun 11 AM, IST. Updated 
 | 2026-12-17 | 54 | The Secret in the Bank Passbook: A Mother's Dignity | parked |  |
 | 2026-12-17 | 57 | The LIC Policy Twist | parked |  |
 | 2026-12-17 | 59 | The Secret Passbook That Saved a 40-Year Love | parked |  |
-| 2026-12-17 | 63 | The Sidelined Elder Sister: The Secret in Father's Diary | pending |  |
+| 2026-12-17 | 63 | The Sidelined Elder Sister: The Secret in Father's Diary | done | [PmMnUeCvxoc](https://youtu.be/PmMnUeCvxoc) |
 | 2026-12-18 | 55 | Pushed to the Living Room Floor: The Bank Passbook Twist | parked |  |
 | 2026-12-18 | 60 | The Sidelined Mother and the Registered Will | parked |  |
 | 2026-12-18 | 64 | The Mother Treated as a Maid and the Bypass Land Secret | pending |  |
@@ -69,4 +69,4 @@ One story a day (time varies by weekday) + Doomsday Sat/Sun 11 AM, IST. Updated 
 | 2027-01-23 | 45 | Appa's Forgotten Journal Part 2: The Ghost from the Past | Appa's Forgotten Journal Part 2 | parked |  |
 | 2027-01-24 | 46 | Appa's Forgotten Journal: The Final Verse | Appa's Forgotten Journal Part 3 | parked |  |
 
-Pending stories: **4** ⚠️ below 10, the Generate stories workflow will top this up.
+Pending stories: **3** ⚠️ below 10, the Generate stories workflow will top this up.
