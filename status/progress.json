@@ -978,15 +978,15 @@
   "58": {
    "script": {
     "state": "done",
-    "note": "written; style [9, 9, 10], 1 logic problems fixed, foreign letters checked",
-    "at": "2026-12-15T18:42:20+00:00"
+    "note": "written; style [8, 8, 8], 0 logic problems fixed, foreign letters checked",
+    "at": "2026-12-16T08:13:01+00:00"
    }
   },
   "59": {
    "script": {
     "state": "done",
-    "note": "written; style [8, 9, 9], 6 logic problems fixed, foreign letters checked",
-    "at": "2026-12-15T00:00:46+00:00"
+    "note": "written; style [7, 6, 8], 2 logic problems fixed, foreign letters checked",
+    "at": "2026-12-16T08:19:16+00:00"
    }
   },
   "60": {
@@ -1009,9 +1009,47 @@
     "note": "written; style [9, 8, 9], 6 logic problems fixed, foreign letters checked",
     "at": "2026-12-16T00:42:22+00:00"
    }
+  },
+  "63": {
+   "script": {
+    "state": "done",
+    "note": "written; style [8, 9, 9], 2 logic problems fixed, foreign letters checked",
+    "at": "2026-12-16T08:42:44+00:00"
+   }
+  },
+  "64": {
+   "script": {
+    "state": "done",
+    "note": "written; style [9, 9, 10], 4 logic problems fixed, foreign letters checked",
+    "at": "2026-12-16T08:48:33+00:00"
+   }
   }
  },
  "events": [
+  {
+   "at": "2026-12-16T08:48:33+00:00",
+   "row": "64",
+   "level": "info",
+   "msg": "Story written: துணி வியாபாரத்தில் தாயை வேலைக்காரியாக நடத்திய மகன் – நிலப் பத்திரத்தில் இருந்த ப"
+  },
+  {
+   "at": "2026-12-16T08:42:44+00:00",
+   "row": "63",
+   "level": "info",
+   "msg": "Story written: தம்பியின் ஜவுளிக்கடையில் அவமானப்பட்ட அக்கா – அப்பாவின் டைரி திறந்ததும் நடுங்கிப்"
+  },
+  {
+   "at": "2026-12-16T08:19:16+00:00",
+   "row": "59",
+   "level": "info",
+   "msg": "Story written: பெற்றோரை பிரிக்க முயன்ற மகனுக்கு அப்பா காட்டிய பாஸ்புக் – 40 வருட காதலின் உண்மைய"
+  },
+  {
+   "at": "2026-12-16T08:13:01+00:00",
+   "row": "58",
+   "level": "info",
+   "msg": "Story written: சொந்த வீட்டை விற்கத் துணிந்த மகன்கள் முன்னிலையில் தாய் வெளியிட்ட ரகசியம் - அதிர்"
+  },
   {
    "at": "2026-12-16T04:33:34+00:00",
    "row": "61",
@@ -1467,30 +1505,6 @@
    "row": "29",
    "level": "info",
    "msg": "Story written: போலீஸ் ஜீப்பில் இனியா... கதறி அழுத அம்மா! கடைசி நிமிட ட்விஸ்ட்! | நிழல் நிஜமானால"
-  },
-  {
-   "at": "2026-12-04T16:27:14+00:00",
-   "row": "",
-   "level": "info",
-   "msg": "Row 25: new thumbnail tried (30 views vs average 113)"
-  },
-  {
-   "at": "2026-12-04T16:27:10+00:00",
-   "row": "",
-   "level": "info",
-   "msg": "Row 24: new thumbnail tried (48 views vs average 112)"
-  },
-  {
-   "at": "2026-12-04T15:14:42+00:00",
-   "row": "29",
-   "level": "warn",
-   "msg": "Row 29 held by quality control: template lines: யாருமே எதிர்பார்க்கல, கடைசி வரை பாருங்க | title promises something the story does not show: The episode is labeled as the final part ('இறுதிப் பகுதி'), but it ends abruptly mid-sentence on a n"
-  },
-  {
-   "at": "2026-12-04T12:19:39+00:00",
-   "row": "28",
-   "level": "info",
-   "msg": "Video scheduled on YouTube (yO5S5hLzEZY)"
   }
  ],
  "limits": {
