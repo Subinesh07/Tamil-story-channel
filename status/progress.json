@@ -1125,9 +1125,22 @@
     "note": "written; style [9, 8, 10], 4 logic problems fixed, foreign letters checked",
     "at": "2026-12-17T03:58:13+00:00"
    }
+  },
+  "72": {
+   "script": {
+    "state": "done",
+    "note": "written; style [9, 8, 10], 4 logic problems fixed, foreign letters checked",
+    "at": "2026-12-17T22:05:58+00:00"
+   }
   }
  },
  "events": [
+  {
+   "at": "2026-12-17T22:05:58+00:00",
+   "row": "72",
+   "level": "info",
+   "msg": "Story written: மளிகைக் கடையில் வேலைக்காரி போல் நடத்தப்பட்ட மூத்த மருமகள் – வக்கீல் பிரித்த கடித"
+  },
   {
    "at": "2026-12-17T14:45:34+00:00",
    "row": "64",
@@ -1601,12 +1614,6 @@
    "row": "40",
    "level": "error",
    "msg": "FAILED: Gemini TTS kept failing"
-  },
-  {
-   "at": "2026-12-05T23:23:30+00:00",
-   "row": "40",
-   "level": "warn",
-   "msg": "Row 40 held by quality control: shares 33% of its phrases with story 35 | plot repeats 'Stitches of the Heart' | storytelling score 4/10: The script cuts off abruptly mid-sentence at line 116, while excessively looping the same repetitive c"
   }
  ],
  "limits": {
