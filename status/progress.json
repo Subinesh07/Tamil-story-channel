@@ -1061,12 +1061,27 @@
    "voice": {
     "state": "done",
     "note": "Leda voice ready, listening check and click check passed",
-    "at": "2026-12-17T06:43:42+00:00"
+    "at": "2026-12-17T13:41:12+00:00"
    },
    "pictures": {
-    "state": "waiting",
-    "note": "all free picture allowances are used up for today",
-    "at": "2026-12-17T06:44:01+00:00"
+    "state": "done",
+    "note": "33 pictures, all real and different",
+    "at": "2026-12-17T13:46:29+00:00"
+   },
+   "video": {
+    "state": "done",
+    "note": "16.1 min, quality check passed",
+    "at": "2026-12-17T13:55:06+00:00"
+   },
+   "short": {
+    "state": "done",
+    "note": "Short X3BS5ZnWl_g scheduled 30 min after the video",
+    "at": "2026-12-17T14:44:00+00:00"
+   },
+   "upload": {
+    "state": "done",
+    "note": "https://youtu.be/sh0Or0hxSqg scheduled 2026-12-18T16:00",
+    "at": "2026-12-17T14:45:34+00:00"
    }
   },
   "66": {
@@ -1113,6 +1128,12 @@
   }
  },
  "events": [
+  {
+   "at": "2026-12-17T14:45:34+00:00",
+   "row": "64",
+   "level": "info",
+   "msg": "Video scheduled on YouTube (sh0Or0hxSqg)"
+  },
   {
    "at": "2026-12-17T06:44:01+00:00",
    "row": "64",
@@ -1586,20 +1607,14 @@
    "row": "40",
    "level": "warn",
    "msg": "Row 40 held by quality control: shares 33% of its phrases with story 35 | plot repeats 'Stitches of the Heart' | storytelling score 4/10: The script cuts off abruptly mid-sentence at line 116, while excessively looping the same repetitive c"
-  },
-  {
-   "at": "2026-12-05T23:11:09+00:00",
-   "row": "40",
-   "level": "error",
-   "msg": "FAILED: Gemini TTS kept failing"
   }
  ],
  "limits": {
   "cloudflare": {
    "blocked_at": "2026-12-17T06:44:00+00:00",
-   "worked_at": "2026-12-11T13:50:09+00:00",
+   "worked_at": "2026-12-17T13:42:29+00:00",
    "note": "Cloudflare daily free allowance used up (HTTP 429: {\"errors\":[{\"message\":\"AiError: AiError: you have used up your daily free allocation of 10,000 neur",
-   "last_reset_seen": "2026-12-09T18:11:24+00:00"
+   "last_reset_seen": "2026-12-17T13:42:29+00:00"
   },
   "pollinations": {
    "blocked_at": "2026-12-17T06:44:01+00:00",
@@ -1909,6 +1924,17 @@
     "குடும்ப ரகசியமா?"
    ],
    "at": "2026-12-16T19:34:48+00:00"
+  },
+  "64": {
+   "post": "🌙 துணி வியாபாரத்தில் தாயை வேலைக்காரியாக நடத்திய மகன் – நிலப் பத்திரத்தில் இருந்த பெயர் கண்டு…\n\nசொந்த அம்மாவையே வேலைக்காரியா நடத்துனா என்ன ஆகும் தெரியுமா?\nபெரிய பிசினஸ் டீல் நடந்தப்ப கஸ்தூரிய அவங்க மகனே அசிங்கப்படுத்துறான்.\nஆனா அந்த பழைய நிலப் பத்திரம் அவனோட தலையெழுத்தையே மாத்திடுச்சு!\n\n▶️ https://youtu.be/sh0Or0hxSqg\n⏰ சாயங்காலம் 4 மணிக்கு – நிலா கதைகள்\n#நிலாகதைகள் #TamilStory",
+   "poll": "🗳️ இந்த கதையோட அதிரடி ட்விஸ்ட் உங்களுக்கு எப்படி இருந்தது ஃபிரண்ட்ஸ்?",
+   "options": [
+    "செம ஷாக்கிங் ட்விஸ்ட்!",
+    "அம்மா செம மாஸ்!",
+    "மகனுக்கு சரியான பாடம்!",
+    "இன்னும் பார்க்கல, பார்க்கப்போறேன்!"
+   ],
+   "at": "2026-12-17T14:45:29+00:00"
   }
  }
 }
