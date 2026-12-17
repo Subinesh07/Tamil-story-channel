@@ -94,5 +94,9 @@
  "71": {
   "type": 8,
   "narration": "friend"
+ },
+ "72": {
+  "type": 0,
+  "narration": "first"
  }
 }
