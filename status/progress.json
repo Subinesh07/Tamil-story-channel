@@ -1057,6 +1057,16 @@
     "state": "done",
     "note": "written; style [9, 9, 10], 4 logic problems fixed, foreign letters checked",
     "at": "2026-12-16T08:48:33+00:00"
+   },
+   "voice": {
+    "state": "done",
+    "note": "Leda voice ready, listening check and click check passed",
+    "at": "2026-12-17T01:23:47+00:00"
+   },
+   "pictures": {
+    "state": "waiting",
+    "note": "all free picture allowances are used up for today",
+    "at": "2026-12-17T01:23:57+00:00"
    }
   },
   "66": {
@@ -1089,6 +1099,12 @@
   }
  },
  "events": [
+  {
+   "at": "2026-12-17T01:23:57+00:00",
+   "row": "64",
+   "level": "warn",
+   "msg": "Paused: all free picture allowances are used up for today"
+  },
   {
    "at": "2026-12-16T20:42:55+00:00",
    "row": "69",
@@ -1562,31 +1578,25 @@
    "row": "29",
    "level": "info",
    "msg": "Video scheduled on YouTube (rBgTCbwZG0U)"
-  },
-  {
-   "at": "2026-12-05T07:10:27+00:00",
-   "row": "",
-   "level": "info",
-   "msg": "Row 29: 1 extra Shorts scheduled (next afternoons, 1 PM)"
   }
  ],
  "limits": {
   "cloudflare": {
-   "blocked_at": "2026-12-16T18:48:55+00:00",
+   "blocked_at": "2026-12-17T01:23:56+00:00",
    "worked_at": "2026-12-11T13:50:09+00:00",
    "note": "Cloudflare daily free allowance used up (HTTP 429: {\"errors\":[{\"message\":\"AiError: AiError: you have used up your daily free allocation of 10,000 neur",
    "last_reset_seen": "2026-12-09T18:11:24+00:00"
   },
   "pollinations": {
-   "blocked_at": "2026-12-06T04:54:41+00:00",
+   "blocked_at": "2026-12-17T01:23:57+00:00",
    "note": "Pollinations free allowance used up"
   },
   "leda": {
-   "worked_at": "2026-12-16T18:47:24+00:00"
+   "worked_at": "2026-12-17T01:23:29+00:00"
   },
   "cloudflare_2": {
    "worked_at": "2026-12-16T18:49:07+00:00",
-   "blocked_at": "2026-12-06T04:54:41+00:00",
+   "blocked_at": "2026-12-17T01:23:56+00:00",
    "note": "Cloudflare daily free allowance used up (HTTP 429: {\"errors\":[{\"message\":\"AiError: AiError: you have used up your daily free allocation of 10,000 neur",
    "last_reset_seen": "2026-12-07T15:38:17+00:00"
   }
