@@ -1096,9 +1096,35 @@
     "note": "written; style [9, 9, 10], 2 logic problems fixed, foreign letters checked",
     "at": "2026-12-16T20:42:55+00:00"
    }
+  },
+  "70": {
+   "script": {
+    "state": "done",
+    "note": "written; style [9, 10, 10], 1 logic problems fixed, foreign letters checked",
+    "at": "2026-12-17T03:56:40+00:00"
+   }
+  },
+  "71": {
+   "script": {
+    "state": "done",
+    "note": "written; style [9, 8, 10], 4 logic problems fixed, foreign letters checked",
+    "at": "2026-12-17T03:58:13+00:00"
+   }
   }
  },
  "events": [
+  {
+   "at": "2026-12-17T03:58:13+00:00",
+   "row": "71",
+   "level": "info",
+   "msg": "Story written: நாலு பெட்ரூம் வீட்டில் மாடிப்படிக்கு அடியில் தள்ளப்பட்ட அப்பா - பழைய போனில் இருந"
+  },
+  {
+   "at": "2026-12-17T03:56:40+00:00",
+   "row": "70",
+   "level": "info",
+   "msg": "Story written: வீட்டை எழுதி வாங்கிய தம்பி முன் தலைநிமிர்ந்து நின்ற மூத்த அக்கா – சப்-ரிஜிஸ்ட்ரா"
+  },
   {
    "at": "2026-12-17T01:23:57+00:00",
    "row": "64",
@@ -1566,18 +1592,6 @@
    "row": "",
    "level": "info",
    "msg": "Row 35: 1 extra Shorts scheduled (next afternoons, 1 PM)"
-  },
-  {
-   "at": "2026-12-05T14:41:59+00:00",
-   "row": "35",
-   "level": "warn",
-   "msg": "Row 35 published despite editor notes: storytelling score 4/10: The script repetitively recycles the exact same medical notice reveal and hiding beats three different times, and abruptly cuts off mid-sentence at the end."
-  },
-  {
-   "at": "2026-12-05T07:10:30+00:00",
-   "row": "29",
-   "level": "info",
-   "msg": "Video scheduled on YouTube (rBgTCbwZG0U)"
   }
  ],
  "limits": {

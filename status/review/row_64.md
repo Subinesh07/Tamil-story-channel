@@ -8,7 +8,7 @@
 
 **Quality control:** score -, blocks: none, notes: -
 
-**Status:** pending qc_ok
+**Status:** pending waiting for free picture allowance qc_ok
 
 ---
 

@@ -65,10 +65,12 @@ One story a day (time varies by weekday) + Doomsday Sat/Sun 11 AM, IST. Updated 
 | 2026-12-20 | 67 | The Father Rejected as Poor: The Secret File That Changed Everything | pending |  |
 | 2026-12-21 | 68 | The Honest Auto Driver and the Dying Friend's Sacred Promise | pending |  |
 | 2026-12-22 | 69 | The Mother Treated as a Maid at the Showroom Launch: The Bank Passbook Secret | pending |  |
+| 2026-12-23 | 70 | The Sidelined Elder Sister: The Registered Will at the Sub-Registrar Office | pending |  |
+| 2026-12-24 | 71 | The Voice on the Old Phone | pending |  |
 | 2027-01-20 | 41 | The Mystery in the Vegetable Patch: Healing an Old Feud | Malaichaaral Grandfather Stories Part 4 | parked |  |
 | 2027-01-21 | 42 | Malaichaaral Grandpa Stories: The Weaver's Secret | Malaichaaral Grandfather Stories Part 5 | parked |  |
 | 2027-01-22 | 43 | The Kiln's Secret: The Final Lesson | Malaichaaral Grandfather Stories Part 6 | parked |  |
 | 2027-01-23 | 45 | Appa's Forgotten Journal Part 2: The Ghost from the Past | Appa's Forgotten Journal Part 2 | parked |  |
 | 2027-01-24 | 46 | Appa's Forgotten Journal: The Final Verse | Appa's Forgotten Journal Part 3 | parked |  |
 
-Pending stories: **5** ⚠️ below 10, the Generate stories workflow will top this up.
+Pending stories: **7** ⚠️ below 10, the Generate stories workflow will top this up.
