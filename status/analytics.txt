@@ -1,8 +1,8 @@
-Updated 2026-12-16
+Updated 2026-12-17
 
-⏱️ Watch hours (all time): 174.1 / 4000  (4.4%)
-⏱️ Watch hours (last 28 days, what YouTube counts): 174.1
-👀 Views: 12946 | average view time 1:22
+⏱️ Watch hours (all time): 176.4 / 4000  (4.4%)
+⏱️ Watch hours (last 28 days, what YouTube counts): 176.2
+👀 Views: 13047 | average view time 1:22
 👥 Subscribers gained 44, lost 3
 
 📺 Per video: views | watch h | avg view | % watched
@@ -17,8 +17,8 @@ Updated 2026-12-16
   மகனும் மருமகளும் போட்ட பிளான்.. காமாட்சி பாட் | 418 | 2.3h | 0:35 | 63%
   62 வயசுல நடுத்தெருவில் நின்ற ரேவதி... ரூம் நம | 411 | 1.1h | 0:14 | 24%
   சொத்துக்காக போலி ஆவணம்? இனியா கண்டுபிடித்த அத | 409 | 1.0h | 0:14 | 28%
-  கணவன் இறந்த பின் வீட்டை விட்டு துரத்தப்பட்ட 6 | 386 | 43.0h | 7:10 | 15%
-  62 வயசுல நடுத்தெருவில் நின்ற ரேவதி... ரூம் நம | 312 | 5.5h | 2:28 | 10%
+  கணவன் இறந்த பின் வீட்டை விட்டு துரத்தப்பட்ட 6 | 387 | 43.0h | 7:10 | 15%
+  62 வயசுல நடுத்தெருவில் நின்ற ரேவதி... ரூம் நம | 320 | 5.7h | 2:22 | 10%
   டூம்ஸ்டே 😱 மலையிலிருந்து தப்பித்த மீரா! 6 நாள | 305 | 0.5h | 0:11 | 22%
   20 வருட ரகசியக் கடன் பத்திரம்… துரோகியின் முக | 293 | 0.4h | 0:11 | 18%
 
@@ -27,10 +27,10 @@ Updated 2026-12-16
   ஜெயிலுக்கு போன மகள்… 1 கடிதம் மாற்றிய தலைவிதி: 75% / 23% / 12% / 9%
   அப்பா எழுதிய அந்த ஒரு வார்த்தை: 32% / 29% / 26% / 20%
 
-🚦 Where views come from (last 28 days): SHORTS 8105, SUBSCRIBER 1862, RELATED_VIDEO 1625, YT_SEARCH 807, YT_CHANNEL 321, YT_OTHER_PAGE 89
+🚦 Where views come from (last 28 days): SHORTS 8113, SUBSCRIBER 1899, RELATED_VIDEO 1660, YT_SEARCH 827, YT_CHANNEL 310, YT_OTHER_PAGE 89
 
 🧪 Experiment since 2026-11-26 (longer horror, Tamil+English titles, face thumbnails)
    long videos | avg views | avg view time | % watched | subs gained per video
-   before   9 |     185 | 1:57 |   14% | 0.3
-   after   23 |      88 | 2:41 |   15% | 0.3
+   before   9 |     185 | 1:58 |   14% | 0.3
+   after   23 |      91 | 2:41 |   16% | 0.3
    Verdict: ➖ mixed/no clear change: better view time; worse views

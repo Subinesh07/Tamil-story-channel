@@ -1,22 +1,23 @@
 # 📈 Nila Kathaigal – progress tracker
-_Updated 2026-12-16 (every day automatically)_
+_Updated 2026-12-17 (every day automatically)_
 
 ## 💰 Monetisation goal (YouTube Partner Programme)
 - Subscribers: **41 / 1000**  `▓░░░░░░░░░░░░░░░░░░░ 4.1%`
-- Watch hours: **174.1 / 4000**  `▓░░░░░░░░░░░░░░░░░░░ 4.4%`  (YouTube counts long videos only; this includes Shorts)
+- Watch hours: **176.4 / 4000**  `▓░░░░░░░░░░░░░░░░░░░ 4.4%`  (YouTube counts long videos only; this includes Shorts)
 
 ## 🔁 Change
 | | last 7 days | last 28 days |
 |---|---|---|
 | YouTube subscribers | +7 | – |
-| YouTube total views | +2011 | – |
-| YouTube watch hours | +57.3 | – |
+| YouTube total views | +1812 | – |
+| YouTube watch hours | +39.3 | – |
 | Facebook followers | +0 | – |
 | Facebook reel plays | +0 | – |
 
 ## 📅 Day by day (latest first)
 | Date | YT subs | YT views that day | YT watch hrs (total) | FB followers | FB reel plays (total) |
 |---|---|---|---|---|---|
+| 2026-12-17 | 41 | 102 | 176.4 | 0 | 0 |
 | 2026-12-16 | 41 | 373 | 174.1 | 0 | 0 |
 | 2026-12-15 | 41 | 373 | 174.1 | 0 | 0 |
 | 2026-12-14 | 41 | 712 | 163.0 | 0 | 0 |
@@ -40,12 +41,12 @@ _Updated 2026-12-16 (every day automatically)_
 
 ## 🧪 Did the 26 Nov changes work?
 ```
-Updated 2026-12-16
+Updated 2026-12-17
 
 🧪 Experiment since 2026-11-26 (longer horror, Tamil+English titles, face thumbnails)
    long videos | avg views | avg view time | % watched | subs gained per video
-   before   9 |     185 | 1:57 |   14% | 0.3
-   after   23 |      88 | 2:41 |   15% | 0.3
+   before   9 |     185 | 1:58 |   14% | 0.3
+   after   23 |      91 | 2:41 |   16% | 0.3
    Verdict: ➖ mixed/no clear change: better view time; worse views
 ```
 
