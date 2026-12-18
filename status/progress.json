@@ -1133,6 +1133,31 @@
     "state": "done",
     "note": "written; style [9, 9, 10], 5 logic problems fixed, foreign letters checked",
     "at": "2026-12-16T20:34:55+00:00"
+   },
+   "voice": {
+    "state": "done",
+    "note": "Leda voice ready, listening check and click check passed",
+    "at": "2026-12-18T21:40:10+00:00"
+   },
+   "pictures": {
+    "state": "done",
+    "note": "42 pictures, all real and different",
+    "at": "2026-12-18T21:45:59+00:00"
+   },
+   "video": {
+    "state": "done",
+    "note": "20.3 min, quality check passed",
+    "at": "2026-12-18T21:53:15+00:00"
+   },
+   "short": {
+    "state": "done",
+    "note": "Short 4LHCaTjSS7c scheduled 30 min after the video",
+    "at": "2026-12-18T22:27:58+00:00"
+   },
+   "upload": {
+    "state": "done",
+    "note": "https://youtu.be/NCSFk0Ygu0M scheduled 2026-12-21T16:00",
+    "at": "2026-12-18T22:28:57+00:00"
    }
   },
   "69": {
@@ -1165,6 +1190,12 @@
   }
  },
  "events": [
+  {
+   "at": "2026-12-18T22:28:57+00:00",
+   "row": "68",
+   "level": "info",
+   "msg": "Video scheduled on YouTube (NCSFk0Ygu0M)"
+  },
   {
    "at": "2026-12-18T17:41:37+00:00",
    "row": "67",
@@ -1638,17 +1669,11 @@
    "row": "50",
    "level": "info",
    "msg": "Story written: திருமணத்தில் அவமானப்படுத்தப்பட்ட தந்தை.. யார் இவர்? கோடீஸ்வர ரகசியம்!"
-  },
-  {
-   "at": "2026-12-06T04:42:47+00:00",
-   "row": "49",
-   "level": "info",
-   "msg": "Story written: 25 வருஷம் கஷ்டம்… மகன் அவமானப்படுத்திய அம்மாவின் உண்மையான அடையாளம் என்ன?"
   }
  ],
  "limits": {
   "cloudflare": {
-   "blocked_at": "2026-12-18T13:32:37+00:00",
+   "blocked_at": "2026-12-18T21:42:29+00:00",
    "worked_at": "2026-12-18T16:29:16+00:00",
    "note": "Cloudflare daily free allowance used up (HTTP 429: {\"errors\":[{\"message\":\"AiError: AiError: you have used up your daily free allocation of 10,000 neur",
    "last_reset_seen": "2026-12-18T16:29:16+00:00"
@@ -1658,13 +1683,13 @@
    "note": "Pollinations free allowance used up"
   },
   "leda": {
-   "worked_at": "2026-12-18T01:00:08+00:00"
+   "worked_at": "2026-12-18T21:39:49+00:00"
   },
   "cloudflare_2": {
-   "worked_at": "2026-12-17T20:49:18+00:00",
+   "worked_at": "2026-12-18T21:42:32+00:00",
    "blocked_at": "2026-12-18T13:32:37+00:00",
    "note": "Cloudflare daily free allowance used up (HTTP 429: {\"errors\":[{\"message\":\"AiError: AiError: you have used up your daily free allocation of 10,000 neur",
-   "last_reset_seen": "2026-12-17T20:49:18+00:00"
+   "last_reset_seen": "2026-12-18T21:42:32+00:00"
   }
  },
  "community": {
@@ -1972,6 +1997,17 @@
     "இன்னும் பார்க்கல, பார்க்கப்போறேன்!"
    ],
    "at": "2026-12-17T14:45:29+00:00"
+  },
+  "68": {
+   "post": "🌙 ஆட்டோ டிரைவரை திருடன் என்று அசிங்கப்படுத்திய பணக்கார குடும்பம் – கடைசியில் உண்மையை கேட்டு கதறி…\n\nதிருடன் பட்டம் வாங்கியும் அந்த ஆட்டோ டிரைவர் ஏன் உண்மையை மறைச்சார்?\nபணக்கார குடும்பம் போட்ட திருட்டு பழிக்கு பின்னாடி ஒரு உருக்கமான ரகசியம் இருக்கு!\nநண்பனுக்கு கொடுத்த அந்த கடைசி சத்தியம் என்னவா இருக்கும்?\n\n▶️ https://youtu.be/NCSFk0Ygu0M\n⏰ சாயங்காலம் 4 மணிக்கு – நிலா கதைகள்\n#நிலாகதைகள் #TamilStory",
+   "poll": "🗳️ ஆட்டோ டிரைவர் அமைதியா பழியை ஏத்துக்க என்ன காரணமா இருக்கும்?",
+   "options": [
+    "நண்பனுக்கு கொடுத்த சத்தியம்",
+    "பணக்கார குடும்பத்தின் பயம்",
+    "மறைக்கப்பட்ட பெரிய உண்மை",
+    "வேறு ஒருவருக்காக தியாகம்"
+   ],
+   "at": "2026-12-18T22:28:53+00:00"
   }
  }
 }
