@@ -1115,12 +1115,12 @@
    "voice": {
     "state": "done",
     "note": "Leda voice ready, listening check and click check passed",
-    "at": "2026-12-18T02:33:52+00:00"
+    "at": "2026-12-18T05:59:43+00:00"
    },
    "pictures": {
     "state": "waiting",
     "note": "all free picture allowances are used up for today",
-    "at": "2026-12-18T02:36:28+00:00"
+    "at": "2026-12-18T06:01:36+00:00"
    }
   },
   "68": {
@@ -1160,6 +1160,12 @@
   }
  },
  "events": [
+  {
+   "at": "2026-12-18T06:01:36+00:00",
+   "row": "67",
+   "level": "warn",
+   "msg": "Paused: all free picture allowances are used up for today"
+  },
   {
    "at": "2026-12-18T03:02:12+00:00",
    "row": "73",
@@ -1633,23 +1639,17 @@
    "row": "45",
    "level": "info",
    "msg": "Story written: அப்பாவின் ரகசியக் கடிதம்... 30 வருஷ ரகசியம் என்ன? | பாகம் 2 | அப்பாவின் பழைய டயர"
-  },
-  {
-   "at": "2026-12-06T02:11:23+00:00",
-   "row": "43",
-   "level": "info",
-   "msg": "Story written: மர்ம மனிதன் சிக்கினான்! 60 வருட ரகசியம் உடைந்த அந்த இரவு…… | மழைச்சாரல் தாத்தா க"
   }
  ],
  "limits": {
   "cloudflare": {
-   "blocked_at": "2026-12-18T02:36:27+00:00",
+   "blocked_at": "2026-12-18T06:01:35+00:00",
    "worked_at": "2026-12-17T13:42:29+00:00",
    "note": "Cloudflare daily free allowance used up (HTTP 429: {\"errors\":[{\"message\":\"AiError: AiError: you have used up your daily free allocation of 10,000 neur",
    "last_reset_seen": "2026-12-17T13:42:29+00:00"
   },
   "pollinations": {
-   "blocked_at": "2026-12-18T02:36:28+00:00",
+   "blocked_at": "2026-12-18T06:01:36+00:00",
    "note": "Pollinations free allowance used up"
   },
   "leda": {
@@ -1657,7 +1657,7 @@
   },
   "cloudflare_2": {
    "worked_at": "2026-12-17T20:49:18+00:00",
-   "blocked_at": "2026-12-18T02:36:27+00:00",
+   "blocked_at": "2026-12-18T06:01:35+00:00",
    "note": "Cloudflare daily free allowance used up (HTTP 429: {\"errors\":[{\"message\":\"AiError: AiError: you have used up your daily free allocation of 10,000 neur",
    "last_reset_seen": "2026-12-17T20:49:18+00:00"
   }
