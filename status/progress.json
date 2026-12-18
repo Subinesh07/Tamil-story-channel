@@ -1162,9 +1162,22 @@
     "note": "written; style [9, 10, 10], 3 logic problems fixed, foreign letters checked",
     "at": "2026-12-18T03:02:12+00:00"
    }
+  },
+  "74": {
+   "script": {
+    "state": "done",
+    "note": "written; style [9, 8, 9], 6 logic problems fixed, foreign letters checked",
+    "at": "2026-12-18T21:56:36+00:00"
+   }
   }
  },
  "events": [
+  {
+   "at": "2026-12-18T21:56:36+00:00",
+   "row": "74",
+   "level": "info",
+   "msg": "Story written: இரண்டு மாசம் ஆசிரமத்தில் இருங்க என்ற மகன் – பத்திரத்தில் இருந்த பெயரைப் பார்த்து"
+  },
   {
    "at": "2026-12-18T17:41:37+00:00",
    "row": "67",
@@ -1638,12 +1651,6 @@
    "row": "50",
    "level": "info",
    "msg": "Story written: திருமணத்தில் அவமானப்படுத்தப்பட்ட தந்தை.. யார் இவர்? கோடீஸ்வர ரகசியம்!"
-  },
-  {
-   "at": "2026-12-06T04:42:47+00:00",
-   "row": "49",
-   "level": "info",
-   "msg": "Story written: 25 வருஷம் கஷ்டம்… மகன் அவமானப்படுத்திய அம்மாவின் உண்மையான அடையாளம் என்ன?"
   }
  ],
  "limits": {
