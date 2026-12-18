@@ -62,7 +62,7 @@ One story a day (time varies by weekday) + Doomsday Sat/Sun 11 AM, IST. Updated 
 | 2026-12-19 | 65 | The Father Treated as a Servant: The 30-Year-Old Photo Secret | parked |  |
 | 2026-12-19 | 66 | The Father Rejected as Poor: The Secret File That Changed Everything | failed |  |
 | 2026-12-20 | 62 | The Mother Marginalized in Her Own Home: The Lawyer's Secret | parked |  |
-| 2026-12-20 | 67 | The Father Rejected as Poor: The Secret File That Changed Everything | pending |  |
+| 2026-12-20 | 67 | The Father Rejected as Poor: The Secret File That Changed Everything | failed |  |
 | 2026-12-21 | 68 | The Honest Auto Driver and the Dying Friend's Sacred Promise | pending |  |
 | 2026-12-22 | 69 | The Mother Treated as a Maid at the Showroom Launch: The Bank Passbook Secret | pending |  |
 | 2026-12-23 | 70 | The Sidelined Elder Sister: The Registered Will at the Sub-Registrar Office | pending |  |
@@ -75,4 +75,4 @@ One story a day (time varies by weekday) + Doomsday Sat/Sun 11 AM, IST. Updated 
 | 2027-01-23 | 45 | Appa's Forgotten Journal Part 2: The Ghost from the Past | Appa's Forgotten Journal Part 2 | parked |  |
 | 2027-01-24 | 46 | Appa's Forgotten Journal: The Final Verse | Appa's Forgotten Journal Part 3 | parked |  |
 
-Pending stories: **7** ⚠️ below 10, the Generate stories workflow will top this up.
+Pending stories: **6** ⚠️ below 10, the Generate stories workflow will top this up.
