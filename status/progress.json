@@ -1169,12 +1169,27 @@
    "voice": {
     "state": "done",
     "note": "Leda voice ready, listening check and click check passed",
-    "at": "2026-12-19T13:29:35+00:00"
+    "at": "2026-12-19T18:40:42+00:00"
    },
    "pictures": {
-    "state": "waiting",
-    "note": "all free picture allowances are used up for today",
-    "at": "2026-12-19T13:32:47+00:00"
+    "state": "done",
+    "note": "43 pictures, all real and different",
+    "at": "2026-12-19T18:46:52+00:00"
+   },
+   "video": {
+    "state": "done",
+    "note": "14.9 min, quality check passed",
+    "at": "2026-12-19T18:53:56+00:00"
+   },
+   "short": {
+    "state": "done",
+    "note": "Short JDe2wcVJziM scheduled 30 min after the video",
+    "at": "2026-12-19T20:08:19+00:00"
+   },
+   "upload": {
+    "state": "done",
+    "note": "https://youtu.be/RX7lw6euu3E scheduled 2026-12-22T16:00",
+    "at": "2026-12-19T20:11:09+00:00"
    }
   },
   "70": {
@@ -1207,6 +1222,12 @@
   }
  },
  "events": [
+  {
+   "at": "2026-12-19T20:11:09+00:00",
+   "row": "69",
+   "level": "info",
+   "msg": "Video scheduled on YouTube (RX7lw6euu3E)"
+  },
   {
    "at": "2026-12-19T13:32:47+00:00",
    "row": "69",
@@ -1680,20 +1701,14 @@
    "row": "50",
    "level": "info",
    "msg": "Story written: மகன் அடிச்ச துடைப்பம்… 62 வயது பாட்டி கோடீஸ்வரியாக மாறியது எப்படி? - அதிர்ச்சி த"
-  },
-  {
-   "at": "2026-12-06T12:10:32+00:00",
-   "row": "49",
-   "level": "info",
-   "msg": "Story written: 25 வருஷ ரகசியம்: மகன் செய்த துரோகம்! கையில் இருந்த அந்த பெட்டி.. கடைசியில் அதிர்"
   }
  ],
  "limits": {
   "cloudflare": {
    "blocked_at": "2026-12-19T13:32:46+00:00",
-   "worked_at": "2026-12-18T16:29:16+00:00",
+   "worked_at": "2026-12-19T18:43:05+00:00",
    "note": "Cloudflare daily free allowance used up (HTTP 429: {\"errors\":[{\"message\":\"AiError: AiError: you have used up your daily free allocation of 10,000 neur",
-   "last_reset_seen": "2026-12-18T16:29:16+00:00"
+   "last_reset_seen": "2026-12-19T18:43:05+00:00"
   },
   "pollinations": {
    "blocked_at": "2026-12-19T13:32:47+00:00",
@@ -2025,6 +2040,17 @@
     "வேறு ஒருவருக்காக தியாகம்"
    ],
    "at": "2026-12-18T22:28:53+00:00"
+  },
+  "69": {
+   "post": "🌙 கடையில் வேலைக்காரி என்று ஒதுக்கப்பட்ட 62 வயது தாய் – வங்கி பாஸ்புக் திறந்ததும் அதிர்ந்த குடும்பம்\n\nமகனின் கடையில் வேலைக்காரியாக்கப்பட்ட தாய்... அந்த பாஸ்புக் ரகசியம் என்ன?\nசொந்த மகன் திறந்த கடையில் அம்மாவை வேலைக்காரியா நடத்துனாங்க.\nஆனா அன்னைக்கு வந்த பாஸ்புக் மொத்த குடும்பத்தையும் அதிர வெச்சது!\n\n▶️ https://youtu.be/RX7lw6euu3E\n⏰ சாயங்காலம் 4 மணிக்கு – நிலா கதைகள்\n#நிலாகதைகள் #TamilStory",
+   "poll": "🗳️ அந்த வங்கி பாஸ்புக் ரகசியத்தை பார்த்ததும் உங்களுக்கு என்ன தோணுச்சு?",
+   "options": [
+    "செம மாஸான பதிலடி!",
+    "ரொம்பவே ஆச்சரியமா இருந்துச்சு!",
+    "மகன் மேல பயங்கர கோபம்!",
+    "கண் கலங்கிடுச்சு!"
+   ],
+   "at": "2026-12-19T20:11:04+00:00"
   }
  }
 }
