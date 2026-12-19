@@ -1169,12 +1169,12 @@
    "voice": {
     "state": "done",
     "note": "Leda voice ready, listening check and click check passed",
-    "at": "2026-12-19T11:55:53+00:00"
+    "at": "2026-12-19T13:29:35+00:00"
    },
    "pictures": {
     "state": "waiting",
     "note": "all free picture allowances are used up for today",
-    "at": "2026-12-19T11:59:23+00:00"
+    "at": "2026-12-19T13:32:47+00:00"
    }
   },
   "70": {
@@ -1207,6 +1207,12 @@
   }
  },
  "events": [
+  {
+   "at": "2026-12-19T13:32:47+00:00",
+   "row": "69",
+   "level": "warn",
+   "msg": "Paused: all free picture allowances are used up for today"
+  },
   {
    "at": "2026-12-19T11:59:23+00:00",
    "row": "69",
@@ -1680,23 +1686,17 @@
    "row": "49",
    "level": "info",
    "msg": "Story written: 25 வருஷ ரகசியம்: மகன் செய்த துரோகம்! கையில் இருந்த அந்த பெட்டி.. கடைசியில் அதிர்"
-  },
-  {
-   "at": "2026-12-06T12:05:26+00:00",
-   "row": "48",
-   "level": "info",
-   "msg": "Story written: 62 வயது வாட்ச்மேன் அப்பா மீது ரூ.50,000 திருட்டு பழி! பெட்டியைத் திறந்ததும் ஆடிப"
   }
  ],
  "limits": {
   "cloudflare": {
-   "blocked_at": "2026-12-19T11:59:22+00:00",
+   "blocked_at": "2026-12-19T13:32:46+00:00",
    "worked_at": "2026-12-18T16:29:16+00:00",
    "note": "Cloudflare daily free allowance used up (HTTP 429: {\"errors\":[{\"message\":\"AiError: AiError: you have used up your daily free allocation of 10,000 neur",
    "last_reset_seen": "2026-12-18T16:29:16+00:00"
   },
   "pollinations": {
-   "blocked_at": "2026-12-19T11:59:23+00:00",
+   "blocked_at": "2026-12-19T13:32:47+00:00",
    "note": "Pollinations free allowance used up"
   },
   "leda": {
@@ -1704,7 +1704,7 @@
   },
   "cloudflare_2": {
    "worked_at": "2026-12-18T21:42:32+00:00",
-   "blocked_at": "2026-12-19T11:59:23+00:00",
+   "blocked_at": "2026-12-19T13:32:46+00:00",
    "note": "Cloudflare daily free allowance used up (HTTP 429: {\"errors\":[{\"message\":\"AiError: AiError: you have used up your daily free allocation of 10,000 neur",
    "last_reset_seen": "2026-12-18T21:42:32+00:00"
   }
