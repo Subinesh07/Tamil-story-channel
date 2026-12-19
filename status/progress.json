@@ -1219,9 +1219,22 @@
     "note": "written; style [9, 9, 10], 5 logic problems fixed, foreign letters checked",
     "at": "2026-12-19T03:16:35+00:00"
    }
+  },
+  "76": {
+   "script": {
+    "state": "done",
+    "note": "written; style [9, 8, 10], 4 logic problems fixed, foreign letters checked",
+    "at": "2026-12-19T20:52:33+00:00"
+   }
   }
  },
  "events": [
+  {
+   "at": "2026-12-19T20:52:33+00:00",
+   "row": "76",
+   "level": "info",
+   "msg": "Story written: தொழிலதிபர்கள் முன்னிலையில் தந்தையை அவமானப்படுத்திய மகன் - ஒரு நிமிடத்தில் மாறிய "
+  },
   {
    "at": "2026-12-19T20:11:09+00:00",
    "row": "69",
@@ -1695,12 +1708,6 @@
    "row": "51",
    "level": "info",
    "msg": "Story written: சொத்தை பிரித்த மகன்… 65 வயதில் அம்மாவின் மர்ம பெட்டி… என்ன நடந்தது?"
-  },
-  {
-   "at": "2026-12-06T12:12:07+00:00",
-   "row": "50",
-   "level": "info",
-   "msg": "Story written: மகன் அடிச்ச துடைப்பம்… 62 வயது பாட்டி கோடீஸ்வரியாக மாறியது எப்படி? - அதிர்ச்சி த"
   }
  ],
  "limits": {
