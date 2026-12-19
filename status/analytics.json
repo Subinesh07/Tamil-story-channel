@@ -1,13 +1,6 @@
 {
- "updated": "2026-12-18",
+ "updated": "2026-12-19",
  "daily": [
-  {
-   "date": "2026-11-18",
-   "views": 16,
-   "watch_min": 9,
-   "avg_sec": 35,
-   "subs": 1
-  },
   {
    "date": "2026-11-19",
    "views": 133,
@@ -196,17 +189,36 @@
    "watch_min": 114,
    "avg_sec": 115,
    "subs": 0
+  },
+  {
+   "date": "2026-12-16",
+   "views": 98,
+   "watch_min": 373,
+   "avg_sec": 228,
+   "subs": 0
   }
  ],
  "videos": [
+  {
+   "id": "Mo9JyyZ22qE",
+   "title": "மகன் வீட்டை விற்றதும் நடுத்தெருவில் நின்ற அம்மா - போனில் இருந்த கடைசி 2 நிமிடம் தடுத்த அதிர்ச்சி",
+   "published": "2026-12-16",
+   "length_sec": 1225,
+   "views": 53,
+   "avg_sec": 120,
+   "pct": 9.8,
+   "subs": 0,
+   "likes": 2,
+   "comments": 4
+  },
   {
    "id": "UcFqaepF27s",
    "title": "ஊட்டி ரூம் 13-ல் கணவன் மாயம்: 2 நாள் கழித்து வந்த போன் கால்! – இதுக்கப்புறம்… | Tamil Family Story",
    "published": "2026-12-14",
    "length_sec": 66,
-   "views": 51,
-   "avg_sec": 13,
-   "pct": 20.4,
+   "views": 53,
+   "avg_sec": 12,
+   "pct": 19.3,
    "subs": 0,
    "likes": 2,
    "comments": 0
@@ -216,9 +228,9 @@
    "title": "ஊட்டி ரூம் 13-ல் கணவன் மாயம்: 2 நாள் கழித்து வந்த போன் கால்! | Tamil Family Story",
    "published": "2026-12-13",
    "length_sec": 1546,
-   "views": 143,
-   "avg_sec": 134,
-   "pct": 8.7,
+   "views": 151,
+   "avg_sec": 128,
+   "pct": 8.3,
    "subs": 2,
    "likes": 4,
    "comments": 2
@@ -240,9 +252,9 @@
    "title": "கிராமத்து விளக்கு காணோம்... திருடன் இவனா? கடைசியில் நடந்த… | மழைச்சாரல் தாத்தா கதைகள் – நிறைவு (பகுத",
    "published": "2026-12-11",
    "length_sec": 2328,
-   "views": 266,
-   "avg_sec": 277,
-   "pct": 11.9,
+   "views": 271,
+   "avg_sec": 299,
+   "pct": 12.9,
    "subs": 0,
    "likes": 2,
    "comments": 2
@@ -252,9 +264,9 @@
    "title": "62 வயசுல நடுத்தெருவில் நின்ற ரேவதி... ரூம் நம்பர் 13-ல் ஒளிந்திருந்த பாஸ்புக்… | Tamil Family Story",
    "published": "2026-12-10",
    "length_sec": 1499,
-   "views": 320,
-   "avg_sec": 142,
-   "pct": 9.5,
+   "views": 321,
+   "avg_sec": 146,
+   "pct": 9.8,
    "subs": 0,
    "likes": 1,
    "comments": 1
@@ -288,9 +300,9 @@
    "title": "அப்பா ஏன் என் கண்ணைப் பார்க்கல? – இதுக்கப்புறம் என்ன? 😱 #shorts | Tamil Family Story",
    "published": "2026-12-09",
    "length_sec": 63,
-   "views": 153,
-   "avg_sec": 15,
-   "pct": 23.9,
+   "views": 154,
+   "avg_sec": 14,
+   "pct": 23.8,
    "subs": 0,
    "likes": 2,
    "comments": 1
@@ -324,9 +336,9 @@
    "title": "நிழல் நிஜமானால்: அப்பா மறைச்சு வச்ச அந்த உயில்…… – எல்லா பகுதிகளும் ஒரே… | Tamil Family Story",
    "published": "2026-12-08",
    "length_sec": 63,
-   "views": 48,
-   "avg_sec": 14,
-   "pct": 22.9,
+   "views": 51,
+   "avg_sec": 12,
+   "pct": 20.6,
    "subs": 0,
    "likes": 0,
    "comments": 0
@@ -336,9 +348,9 @@
    "title": "அப்பா மறைத்து வைத்த உயிலை கண்டுபிடித்த மகள் – சொத்துக்காக சொந்த சித்தப்பா போட்ட சதி என்ன?",
    "published": "2026-12-07",
    "length_sec": 5113,
-   "views": 143,
-   "avg_sec": 747,
-   "pct": 14.6,
+   "views": 144,
+   "avg_sec": 741,
+   "pct": 14.5,
    "subs": 1,
    "likes": 4,
    "comments": 3
@@ -432,9 +444,9 @@
    "title": "மாமரம் யாருக்கு? தாதா பாட்டி சொன்ன… | மழைச்சாரல் தாத்தா கதைகள் - பகுதி 2 | Tamil Family Story",
    "published": "2026-12-04",
    "length_sec": 589,
-   "views": 114,
-   "avg_sec": 130,
-   "pct": 22.1,
+   "views": 115,
+   "avg_sec": 129,
+   "pct": 22.0,
    "subs": 0,
    "likes": 3,
    "comments": 2
@@ -468,7 +480,7 @@
    "title": "அம்மாவின் வீடு: 63 வயசு அம்மாவை ஏமாற்றிய மகன்..… – எல்லா பகுதிகளும் ஒரே… | Tamil Family Story",
    "published": "2026-12-03",
    "length_sec": 63,
-   "views": 56,
+   "views": 57,
    "avg_sec": 25,
    "pct": 41.0,
    "subs": 0,
@@ -496,7 +508,7 @@
    "avg_sec": 9,
    "pct": 14.8,
    "subs": 1,
-   "likes": 2,
+   "likes": 1,
    "comments": 1
   },
   {
@@ -504,7 +516,7 @@
    "title": "அம்மாவின் வீடு: 63 வயசு அம்மாவை ஏமாற்றிய மகன்.. அந்த… – முழு கதை ஒரே… | Tamil Family Story",
    "published": "2026-12-02",
    "length_sec": 65,
-   "views": 49,
+   "views": 50,
    "avg_sec": 28,
    "pct": 43.6,
    "subs": 0,
@@ -524,25 +536,13 @@
    "comments": 1
   },
   {
-   "id": "dc-R-0C4otg",
-   "title": "போன பகுதியில என்ன ஆச்சு? இனியாவை மிரட்டிய… | நிழல் நிஜமானால் - பகுதி 5 | Tamil Family Story",
-   "published": "2026-12-02",
-   "length_sec": 597,
-   "views": 37,
-   "avg_sec": 52,
-   "pct": 8.7,
-   "subs": 0,
-   "likes": 2,
-   "comments": 3
-  },
-  {
    "id": "5BHbC6T-V6c",
    "title": "கணவன் இறந்த பின் வீட்டை விட்டு துரத்தப்பட்ட 63 வயது அம்மா – அதே வீட்டுக்கு அவள் திரும்பி வந்த விதம்",
    "published": "2026-12-01",
    "length_sec": 2916,
-   "views": 387,
-   "avg_sec": 430,
-   "pct": 14.8,
+   "views": 391,
+   "avg_sec": 438,
+   "pct": 15.0,
    "subs": 2,
    "likes": 3,
    "comments": 5
@@ -564,7 +564,7 @@
    "title": "விசேஷ மண்டபத்தில் 'மனநலம் சரியில்லை' என்ற அவமானம்… உயிலின் கடைசி வரியில் திருப்பம்!",
    "published": "2026-12-01",
    "length_sec": 634,
-   "views": 71,
+   "views": 73,
    "avg_sec": 69,
    "pct": 10.9,
    "subs": 0,
@@ -612,9 +612,9 @@
    "title": "அம்மா வீட்டை பறித்த மருமகள்.. கடைசியில் நடந்த… | அம்மாவின் வீடு - பகுதி 5 | Tamil Family Story",
    "published": "2026-11-30",
    "length_sec": 650,
-   "views": 81,
-   "avg_sec": 99,
-   "pct": 15.3,
+   "views": 82,
+   "avg_sec": 98,
+   "pct": 15.2,
    "subs": 0,
    "likes": 3,
    "comments": 3
@@ -684,9 +684,9 @@
    "title": "வீட்டை விற்க துடித்த மருமகள்… கோர்ட் உத்தரவால் வந்த திருப்பம்!",
    "published": "2026-11-28",
    "length_sec": 584,
-   "views": 38,
-   "avg_sec": 155,
-   "pct": 26.7,
+   "views": 39,
+   "avg_sec": 149,
+   "pct": 25.6,
    "subs": 0,
    "likes": 2,
    "comments": 3
@@ -852,9 +852,9 @@
    "title": "அப்பா மறைச்சு வச்ச அந்த உயில்… இனியா கண்டுபிடிச்சது என்ன? | நிழல் நிஜமானால் - பகுதி 1",
    "published": "2026-11-21",
    "length_sec": 1138,
-   "views": 227,
-   "avg_sec": 156,
-   "pct": 13.8,
+   "views": 229,
+   "avg_sec": 166,
+   "pct": 14.6,
    "subs": 1,
    "likes": 3,
    "comments": 1
@@ -900,9 +900,9 @@
    "title": "அப்பா எழுதிய அந்த ஒரு வார்த்தை",
    "published": "2026-11-20",
    "length_sec": 895,
-   "views": 742,
-   "avg_sec": 233,
-   "pct": 26.1,
+   "views": 743,
+   "avg_sec": 243,
+   "pct": 27.2,
    "subs": 1,
    "likes": 2,
    "comments": 0
@@ -912,9 +912,9 @@
    "title": "அம்மாவுக்குத் தெரியாத அந்த ரகசியம்",
    "published": "2026-11-19",
    "length_sec": 1254,
-   "views": 249,
-   "avg_sec": 201,
-   "pct": 16.1,
+   "views": 252,
+   "avg_sec": 200,
+   "pct": 16.0,
    "subs": 1,
    "likes": 3,
    "comments": 0
@@ -923,43 +923,43 @@
  "traffic": [
   {
    "source": "SHORTS",
-   "views": 8118,
+   "views": 8110,
    "avg_sec": 21
   },
   {
    "source": "SUBSCRIBER",
-   "views": 1901,
-   "avg_sec": 210
+   "views": 1905,
+   "avg_sec": 208
   },
   {
    "source": "RELATED_VIDEO",
-   "views": 1594,
-   "avg_sec": 241
+   "views": 1661,
+   "avg_sec": 243
   },
   {
    "source": "YT_SEARCH",
-   "views": 849,
+   "views": 858,
    "avg_sec": 15
   },
   {
    "source": "YT_CHANNEL",
-   "views": 305,
-   "avg_sec": 68
+   "views": 286,
+   "avg_sec": 54
   },
   {
    "source": "YT_OTHER_PAGE",
-   "views": 83,
-   "avg_sec": 367
-  },
-  {
-   "source": "EXT_URL",
-   "views": 48,
-   "avg_sec": 68
+   "views": 87,
+   "avg_sec": 360
   },
   {
    "source": "NOTIFICATION",
-   "views": 46,
+   "views": 47,
    "avg_sec": 37
+  },
+  {
+   "source": "EXT_URL",
+   "views": 40,
+   "avg_sec": 76
   },
   {
    "source": "SHORTS_CONTENT_LINKS",
@@ -1055,10 +1055,10 @@
   }
  ],
  "retention": {
-  "date": "2026-12-18",
-  "at_10": 0.6960000000000001,
-  "at_25": 0.31526666666666664,
-  "at_50": 0.2154666666666667,
-  "at_75": 0.1632333333333333
+  "date": "2026-12-19",
+  "at_10": 0.6996000000000001,
+  "at_25": 0.31893333333333335,
+  "at_50": 0.21923333333333336,
+  "at_75": 0.1671
  }
 }

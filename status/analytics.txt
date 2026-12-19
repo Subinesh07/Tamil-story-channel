@@ -1,14 +1,14 @@
-Updated 2026-12-18
+Updated 2026-12-19
 
-⏱️ Watch hours (all time): 178.3 / 4000  (4.5%)
-⏱️ Watch hours (last 28 days, what YouTube counts): 173.0
-👀 Views: 13127 | average view time 1:23
+⏱️ Watch hours (all time): 184.5 / 4000  (4.6%)
+⏱️ Watch hours (last 28 days, what YouTube counts): 177.9
+👀 Views: 13225 | average view time 1:24
 👥 Subscribers gained 44, lost 3
 
 📺 Per video: views | watch h | avg view | % watched
   காட்டுக்குள் மாட்டிய 4 பேரின் தவிப்பு! 400 வர | 1013 | 4.2h | 0:20 | 38%
   ஜெயிலுக்கு போன மகள்… 1 கடிதம் மாற்றிய தலைவிதி | 832 | 2.4h | 0:15 | 23%
-  அப்பா எழுதிய அந்த ஒரு வார்த்தை | 742 | 10.4h | 3:53 | 26%
+  அப்பா எழுதிய அந்த ஒரு வார்த்தை | 743 | 10.9h | 4:03 | 27%
   அம்மாவை வீட்டை விட்டு வெளியேற்றிய மகன்: 4வது  | 592 | 3.0h | 0:24 | 41%
   மாமரம் யாருக்கு? தாதா பாட்டி சொன்ன ரகசியம்… அ | 573 | 1.3h | 0:14 | 22%
   20 வருட ரகசியக் கடன் பத்திரம்… துரோகியின் முக | 567 | 1.0h | 0:09 | 15%
@@ -17,20 +17,20 @@ Updated 2026-12-18
   மகனும் மருமகளும் போட்ட பிளான்.. காமாட்சி பாட் | 418 | 2.3h | 0:35 | 63%
   62 வயசுல நடுத்தெருவில் நின்ற ரேவதி... ரூம் நம | 411 | 1.1h | 0:14 | 24%
   சொத்துக்காக போலி ஆவணம்? இனியா கண்டுபிடித்த அத | 409 | 1.0h | 0:14 | 28%
-  கணவன் இறந்த பின் வீட்டை விட்டு துரத்தப்பட்ட 6 | 387 | 43.0h | 7:10 | 15%
-  62 வயசுல நடுத்தெருவில் நின்ற ரேவதி... ரூம் நம | 320 | 5.7h | 2:22 | 10%
+  கணவன் இறந்த பின் வீட்டை விட்டு துரத்தப்பட்ட 6 | 391 | 44.9h | 7:18 | 15%
+  62 வயசுல நடுத்தெருவில் நின்ற ரேவதி... ரூம் நம | 321 | 5.8h | 2:26 | 10%
   டூம்ஸ்டே 😱 மலையிலிருந்து தப்பித்த மீரா! 6 நாள | 305 | 0.5h | 0:11 | 22%
   20 வருட ரகசியக் கடன் பத்திரம்… துரோகியின் முக | 293 | 0.4h | 0:11 | 18%
 
 📉 Viewers still watching at 10% / 25% / 50% / 75% of the video:
   காட்டுக்குள் மாட்டிய 4 பேரின் தவிப்பு! 400 வர: 101% / 43% / 26% / 20%
   ஜெயிலுக்கு போன மகள்… 1 கடிதம் மாற்றிய தலைவிதி: 75% / 23% / 12% / 9%
-  அப்பா எழுதிய அந்த ஒரு வார்த்தை: 32% / 29% / 26% / 20%
+  அப்பா எழுதிய அந்த ஒரு வார்த்தை: 34% / 30% / 27% / 21%
 
-🚦 Where views come from (last 28 days): SHORTS 8118, SUBSCRIBER 1901, RELATED_VIDEO 1594, YT_SEARCH 849, YT_CHANNEL 305, YT_OTHER_PAGE 83
+🚦 Where views come from (last 28 days): SHORTS 8110, SUBSCRIBER 1905, RELATED_VIDEO 1661, YT_SEARCH 858, YT_CHANNEL 286, YT_OTHER_PAGE 87
 
 🧪 Experiment since 2026-11-26 (longer horror, Tamil+English titles, face thumbnails)
    long videos | avg views | avg view time | % watched | subs gained per video
-   before   9 |     185 | 1:58 |   14% | 0.3
-   after   23 |      94 | 2:41 |   16% | 0.3
-   Verdict: ➖ mixed/no clear change: better view time; worse views
+   before   9 |     186 | 2:00 |   14% | 0.3
+   after   25 |      89 | 2:34 |   15% | 0.3
+   Verdict: ➖ mixed/no clear change: better view time; worse views, subs
