@@ -1251,9 +1251,22 @@
     "note": "written; style [9, 8, 10], 4 logic problems fixed, foreign letters checked",
     "at": "2026-12-19T20:52:33+00:00"
    }
+  },
+  "77": {
+   "script": {
+    "state": "done",
+    "note": "written; style [9, 9, 10], 6 logic problems fixed, foreign letters checked",
+    "at": "2026-12-20T16:34:00+00:00"
+   }
   }
  },
  "events": [
+  {
+   "at": "2026-12-20T16:34:00+00:00",
+   "row": "77",
+   "level": "info",
+   "msg": "Story written: குழந்தை இல்லை என்று மருமகளை துரத்திய மாமியார் - 10 வருடம் அவள் மறைத்த ரகசியம் தெ"
+  },
   {
    "at": "2026-12-20T14:26:30+00:00",
    "row": "70",
@@ -1727,12 +1740,6 @@
    "row": "40",
    "level": "warn",
    "msg": "Row 40 held by quality control: shares 33% of its phrases with story 35 | title promises something the story does not show: The script abruptly cuts off mid-sentence at line 116, failing to deliver the promised full story ('முழு கதை'). | pl"
-  },
-  {
-   "at": "2026-12-06T12:14:39+00:00",
-   "row": "52",
-   "level": "info",
-   "msg": "Story written: வீட்டை விற்ற மகன், ஆதரவற்ற 58 வயது அம்மா... ஒரு பழைய பெட்டி மாற்றிய வாழ்க்கை!"
   }
  ],
  "limits": {
