@@ -1197,6 +1197,31 @@
     "state": "done",
     "note": "written; style [9, 10, 10], 1 logic problems fixed, foreign letters checked",
     "at": "2026-12-17T03:56:40+00:00"
+   },
+   "voice": {
+    "state": "done",
+    "note": "Leda voice ready, listening check and click check passed",
+    "at": "2026-12-20T12:49:16+00:00"
+   },
+   "pictures": {
+    "state": "done",
+    "note": "60 pictures, all real and different",
+    "at": "2026-12-20T12:55:45+00:00"
+   },
+   "video": {
+    "state": "done",
+    "note": "23.6 min, quality check passed",
+    "at": "2026-12-20T13:08:25+00:00"
+   },
+   "short": {
+    "state": "done",
+    "note": "Short 9gwINz9088k scheduled 30 min after the video",
+    "at": "2026-12-20T14:22:04+00:00"
+   },
+   "upload": {
+    "state": "done",
+    "note": "https://youtu.be/b_dUeX0kRBE scheduled 2026-12-23T16:00",
+    "at": "2026-12-20T14:26:30+00:00"
    }
   },
   "71": {
@@ -1229,6 +1254,12 @@
   }
  },
  "events": [
+  {
+   "at": "2026-12-20T14:26:30+00:00",
+   "row": "70",
+   "level": "info",
+   "msg": "Video scheduled on YouTube (b_dUeX0kRBE)"
+  },
   {
    "at": "2026-12-19T20:52:33+00:00",
    "row": "76",
@@ -1702,17 +1733,11 @@
    "row": "52",
    "level": "info",
    "msg": "Story written: வீட்டை விற்ற மகன், ஆதரவற்ற 58 வயது அம்மா... ஒரு பழைய பெட்டி மாற்றிய வாழ்க்கை!"
-  },
-  {
-   "at": "2026-12-06T12:13:20+00:00",
-   "row": "51",
-   "level": "info",
-   "msg": "Story written: சொத்தை பிரித்த மகன்… 65 வயதில் அம்மாவின் மர்ம பெட்டி… என்ன நடந்தது?"
   }
  ],
  "limits": {
   "cloudflare": {
-   "blocked_at": "2026-12-19T13:32:46+00:00",
+   "blocked_at": "2026-12-20T12:50:25+00:00",
    "worked_at": "2026-12-19T18:43:05+00:00",
    "note": "Cloudflare daily free allowance used up (HTTP 429: {\"errors\":[{\"message\":\"AiError: AiError: you have used up your daily free allocation of 10,000 neur",
    "last_reset_seen": "2026-12-19T18:43:05+00:00"
@@ -1722,13 +1747,13 @@
    "note": "Pollinations free allowance used up"
   },
   "leda": {
-   "worked_at": "2026-12-19T11:55:38+00:00"
+   "worked_at": "2026-12-20T12:48:31+00:00"
   },
   "cloudflare_2": {
-   "worked_at": "2026-12-18T21:42:32+00:00",
+   "worked_at": "2026-12-20T12:50:28+00:00",
    "blocked_at": "2026-12-19T13:32:46+00:00",
    "note": "Cloudflare daily free allowance used up (HTTP 429: {\"errors\":[{\"message\":\"AiError: AiError: you have used up your daily free allocation of 10,000 neur",
-   "last_reset_seen": "2026-12-18T21:42:32+00:00"
+   "last_reset_seen": "2026-12-20T12:50:28+00:00"
   }
  },
  "community": {
@@ -2058,6 +2083,17 @@
     "கண் கலங்கிடுச்சு!"
    ],
    "at": "2026-12-19T20:11:04+00:00"
+  },
+  "70": {
+   "post": "🌙 வீட்டை எழுதி வாங்கிய தம்பி முன் தலைநிமிர்ந்து நின்ற மூத்த அக்கா – சப்-ரிஜிஸ்ட்ரார் ஆபிஸில்…\n\nசொந்த வீட்டிலேயே ஓரங்கட்டப்பட்ட அக்கா... அடுத்து நடந்த அதிரடி ட்விஸ்ட் என்ன?\n30 வருஷம் தம்பிக்காக உழைச்ச அக்காவுக்கு அந்த வீட்ல ஒரு ரூம் கூட இல்லையா?\nஆனா சப்-ரிஜிஸ்ட்ரார் ஆபிஸில் தம்பிக்கு காத்திருந்த பேரதிர்ச்சி என்ன?\n\n▶️ https://youtu.be/b_dUeX0kRBE\n⏰ சாயங்காலம் 4 மணிக்கு – நிலா கதைகள்\n#நிலாகதைகள் #TamilStory",
+   "poll": "🗳️ அப்பா பண்ணி வெச்ச அந்த சீக்ரெட் பதிவு என்னவா இருக்கும்?",
+   "options": [
+    "முழு வீடும் அக்கா பேர்ல",
+    "சொத்து ரெண்டு பேருக்கும் சமம்",
+    "தம்பிக்கு எதுவுமே கிடைக்காது",
+    "எதிர்பார்க்காத புது ட்விஸ்ட்"
+   ],
+   "at": "2026-12-20T14:26:26+00:00"
   }
  }
 }
