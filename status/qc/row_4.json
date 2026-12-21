@@ -2,14 +2,13 @@
  "row": "4",
  "series": "",
  "part": "",
- "overlap": 0.043,
- "score": 3,
+ "overlap": 0.039,
+ "score": 6,
  "block": [
-  "title promises something the story does not show: The script revolves around a will and a diary, but there is no specific 'one word' written by the father that is revealed or central to the plot.",
-  "scenes out of order or repeated: 84. நாங்கள் உன்னைத் தவறாகப் புரிந்து கொண்டோம் vs 120. இந்த உயிலை நாங்கள் எளிதில் விட மாட்டோம்",
-  "storytelling score 3/10: The narrative suffers from severe loop repetitions, where the lawyer prepares to leave three separate times and Senthil reverts to hostile opposition long after already learning the truth from the diary and apologizing to Malar."
+  "scenes out of order or repeated: வக்கீல் ராமன் தன் பையை எடுத்துக்கொண்டு வெளியேற முயன்றார் (137) and வக்கீல் ராமன் தனது பையை எடுத்துக்கொண்டு கிளம்பத் தயாரானார் (148) and வக்கீல் ராமன் தனது பிரீப் கேஸை மூடிக்கொண்டார் (169)"
  ],
  "notes": [
-  "description lacks the fiction line (added at upload)"
+  "description lacks the fiction line (added at upload)",
+  "weakest point (6/10): The script suffers from excessive repetition, where the lawyer attempts to leave the room and says the same parting words three separate times (lines 137, 148, and 169), and it contains several non-Tamil characters like 'ಚಿ' and 'ቅ' within words."
  ]
 }

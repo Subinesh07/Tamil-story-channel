@@ -2,16 +2,16 @@
  "row": "24",
  "series": "நிழல் நிஜமானால்",
  "part": "4",
- "overlap": 0.049,
+ "overlap": 0.053,
  "score": 6,
  "block": [
-  "scenes out of order or repeated: In lines 47-50, Iniya and her mother are already at the hall and facing the crowd, but in lines 51-54, the scene resets as if she is just beginning to face the humiliation after the fake report narrative is established.",
-  "plot repeats 'The Silence That Saved Us'"
+  "scenes out of order or repeated: நேத்து நீங்க சதி பண்ணப்போ ரகசியமா நான் ரெக்கார்ட் பண்ண வீடியோ இது vs இங்க பாருங்க, இது பெரிய டாக்டர் கொடுத்த மெடிக்கல் ரிப்போர்ட்",
+  "plot repeats 'The Root's Silent Tear'"
  ],
  "notes": [
   "template lines: கொஞ்சம் பின்னாடி போவோம்",
   "description lacks the fiction line (added at upload)",
-  "weakest point (6/10): The narrative rhythm is disjointed, featuring repetitive confrontation scenes where the same accusations and defensive reactions occur multiple times within the same setting.",
+  "weakest point (6/10): The crowd and the antagonist ignore the damning video evidence shown in line 77 to continue the argument about the medical report, making the plot feel repetitive and illogical.",
   "central conflict: property or inheritance"
  ]
 }

@@ -2,15 +2,12 @@
  "row": "29",
  "series": "நிழல் நிஜமானால்",
  "part": "8",
- "overlap": 0.037,
+ "overlap": 0.034,
  "score": 8,
- "block": [
-  "name spelt differently: கதிரவன்: கதிரவன்/கதிரவா",
-  "plot repeats 'The Silence That Saved Us'"
- ],
+ "block": [],
  "notes": [
   "description lacks the fiction line (added at upload)",
-  "weakest point (8/10): The redemption of the cousin (Vetri) and the antagonist's sudden total surrender feel rushed and overly convenient to force a 'happy ending' within the final episode constraints.",
+  "weakest point (8/10): The lengthy opening summary in lines 1-5 acts as a major spoiler, revealing Iniya's release and the resolution before the actual narrative sequence begins.",
   "central conflict: property or inheritance"
  ]
 }

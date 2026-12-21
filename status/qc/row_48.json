@@ -3,11 +3,11 @@
  "series": "தமிழ் குடும்ப கதைகள்",
  "part": "6",
  "overlap": 0.041,
- "score": 3,
+ "score": 4,
  "block": [
   "name spelt differently: கயல்: கயல்/காயல்",
-  "scenes out of order or repeated: 216. ஐம்பதாயிரம் ரூபாய் காணும்",
-  "storytelling score 3/10: The story reaches a full resolution around line 215, but then resets back to the theft accusation scene at line 216 and repeats the climax, yellow cover opening, and apology."
+  "scenes out of order or repeated: ஐம்பதாயிரம் ரூபாய் காணும் (Line 216) occurs after the story already reached a complete emotional resolution and happy ending (Line 215).",
+  "storytelling score 4/10: The script suffers from a major structural error where it resets the entire plot and restarts the conflict at line 216 after the story has already concluded with a happy ending."
  ],
  "notes": [
   "description lacks the fiction line (added at upload)"

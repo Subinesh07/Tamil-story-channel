@@ -2,16 +2,15 @@
  "row": "22",
  "series": "அம்மாவின் வீடு",
  "part": "4",
- "overlap": 0.051,
- "score": 5,
+ "overlap": 0.043,
+ "score": 6,
  "block": [
-  "scenes out of order or repeated: 4. வக்கீல் ரங்கன் ஆபீஸ்ல பேப்பர்ஸை செக் பண்ணிட்டு ஒரு சின்ன சிரிப்பு சிரிச்சார். மற்றும் 93. ரங்கன் வக்கீல் மெதுவாக முன்னே வந்து, 'இது காமாட்சி அம்மா பேர்ல இருக்குற சொத்து' என்றார்.",
-  "plot repeats 'The Root's Silent Tear'",
-  "storytelling score 5/10: The script suffers from severe repetition and a chaotic narrative structure, where key legal revelations are teased multiple times across different locations, making the climax feel diluted rather than impactful."
+  "plot repeats 'If The Shadow Becomes Real'"
  ],
  "notes": [
   "template lines: கடைசி வரை பாருங்க",
   "description lacks the fiction line (added at upload)",
+  "weakest point (6/10): The legal twist regarding the house ownership is introduced and resolved very abruptly through convenient dialogue rather than natural narrative progression.",
   "central conflict: property or inheritance"
  ]
 }

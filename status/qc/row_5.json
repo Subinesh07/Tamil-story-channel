@@ -2,14 +2,14 @@
  "row": "5",
  "series": "நிழல் நிஜமானால்",
  "part": "1",
- "overlap": 0.044,
- "score": 5,
+ "overlap": 0.039,
+ "score": 6,
  "block": [
-  "scenes out of order or repeated: \"பலகைக்கு அடியில ஒரு பழைய கவர்\" and \"பழைய மர அலமாரிக்கு பின்னாடி இருந்த அந்த சின்ன ரகசிய இடத்தை\"",
-  "storytelling score 5/10: The script repeats the exact scene of discovering the forged deed and realizing the fake signature twice (first under the desk drawer, then behind the cupboard)."
+  "scenes out of order or repeated: \"பலகைக்கு அடியில ஒரு பழைய கவர்\" (வரி 28) மற்றும் \"அங்க ஒரு பிரவுன் கலர் கவர்\" (வரி 73)"
  ],
  "notes": [
   "description lacks the fiction line (added at upload)",
+  "weakest point (6/10): The script contains a redundant plot loop where Iniya discovers a secret document and realizes the signature is forged twice (first in a desk at line 28, then in a cupboard at line 73) without acknowledging the first discovery.",
   "central conflict: property or inheritance"
  ]
 }

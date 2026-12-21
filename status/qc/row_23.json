@@ -2,16 +2,15 @@
  "row": "23",
  "series": "அம்மாவின் வீடு",
  "part": "5",
- "overlap": 0.054,
- "score": 5,
+ "overlap": 0.051,
+ "score": 8,
  "block": [
-  "scenes out of order or repeated: The script contains significant repetition of plot points and emotional beats (specifically the apology and forgiveness sequence starting at 42-45 repeats themes/actions again at 117-119).",
-  "plot repeats 'The Root's Silent Tear'",
-  "storytelling score 5/10: The script suffers from severe pacing issues and redundant dialogue, where characters apologize, forgive, and resolve the same conflict multiple times across the 156 lines."
+  "name spelt differently: Nila: நிலா/நீலா"
  ],
  "notes": [
   "template lines: கடைசி வரை பாருங்க",
   "description lacks the fiction line (added at upload)",
+  "weakest point (8/10): The emotional dialogue and internal monologues are heavily repetitive between lines 48 and 115, stalling the plot progression for a long time before the final resolution.",
   "central conflict: property or inheritance"
  ]
 }

@@ -5,13 +5,13 @@
  "overlap": 0.044,
  "score": 6,
  "block": [
-  "scenes out of order or repeated: கதிர் மாமா கையில வச்சிருந்த அந்த பத்திரம் போலிங்கிறது அப்போ எனக்குத் தெரியல. மற்றும் கதிர் மாமா அந்த பென் டிரைவை வச்சு என்ன செய்யப் போறாருன்னு யோசிச்சேன்.",
-  "plot repeats 'Amma's House'"
+  "scenes out of order or repeated: \"அந்தப் பேப்பரில் இருந்த தேதி அப்பா இறந்த நாளுக்குப் பின்னால் இருந்தது\" vs \"அப்பா இறந்து மூணு மாசம் கழிச்சு இந்த டாக்குமெண்ட் எப்படி உருவாக முடியும்?\"",
+  "plot repeats 'The Root's Silent Tear'"
  ],
  "notes": [
   "template lines: இதெல்லாம் எப்படி ஆரம்பிச்சது, கொஞ்சம் பின்னாடி போவோம்",
   "description lacks the fiction line (added at upload)",
-  "weakest point (6/10): The script suffers from severe chronological inconsistency, as Iniya narrates the conclusion (the forged document realization) in the opening lines before backtracking to explain the sequence of events.",
+  "weakest point (6/10): The script suffers from repetitive internal monologue where the protagonist discovers the same evidence regarding the post-dated signature multiple times (Lines 64 and 94) as if it were new information each time.",
   "central conflict: property or inheritance"
  ]
 }

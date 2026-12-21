@@ -5,9 +5,9 @@
  "overlap": 0.033,
  "score": 3,
  "block": [
-  "title promises something the story does not show: The passbook was brought by Revathi from her home cupboard and checked in the lobby, not discovered or hidden inside Room 13 as claimed in the title.",
-  "scenes out of order or repeated: Line 241 'மீண்டும் அறை எண் 13-ன் கதவருகே' and Line 328 'ஆனா அந்தத் கதவு இரும்புச் சங்கிலியால'",
-  "storytelling score 3/10: The script completely resets at line 328, re-telling the room rescue scene with contradictory plot points (David turning from villain to helper, a newly invented 60-year lease deed, and Sankar being trapped behind a locked door again after already being untied)."
+  "scenes out of order or repeated: 261. பூட்டு வெற்றிகரமாகத் திறந்துகொண்டது! vs 328. ஆனா அந்தத் கதவு இரும்புச் சங்கிலியால பெருசா பூட்டப்பட்டிருந்துச்சு",
+  "plot repeats 'Amma's House'",
+  "storytelling score 3/10: The script suffers from a massive continuity break where the entire climax is repeated with contradictory information, including the manager flipping from a villain to a hero and the sudden appearance of a lease document."
  ],
  "notes": [
   "description lacks the fiction line (added at upload)"

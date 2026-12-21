@@ -5,14 +5,14 @@
  "overlap": 0.052,
  "score": 6,
  "block": [
-  "name spelt differently: சுந்தர்: சுந்தரின்/சுந்தர்",
-  "scenes out of order or repeated: 103. சுந்தர் தன் பெத்த அம்மாவை இப்படி ஏமாத்துவான் அப்படின்னு யாருமே எதிர்பார்க்கவே இல்ல. ... 110. சுந்தர் தன் பெத்த அம்மாவை இப்படி ஏமாத்துவான் அப்படின்னு யாருமே நினைக்கவே இல்ல.",
+  "title promises something the story does not show: The script does not reveal any 'secret' about the house as promised in the title; it only portrays a standard plot of a son and daughter-in-law trying to sell the property.",
+  "scenes out of order or repeated: Line 97 'சுந்தர் டாக்ஸியில வந்து இறங்கி உள்ள வந்தவன்...' repeats the arrival action that already occurred in Line 12-13, as if he is entering the house for the first time again.",
   "plot repeats 'The Root's Silent Tear'"
  ],
  "notes": [
   "template lines: இதெல்லாம் எப்படி ஆரம்பிச்சது, கொஞ்சம் பின்னாடி போவோம்",
   "description lacks the fiction line (added at upload)",
-  "weakest point (6/10): The repetition of the exact same internal monologue about the son's betrayal (lines 103 and 110) breaks the emotional flow and feels like an editorial oversight.",
+  "weakest point (6/10): The narrative suffers from a significant chronological error where the son's arrival is repeated at line 97, and the promised 'house secret' is entirely absent.",
   "central conflict: property or inheritance"
  ]
 }
