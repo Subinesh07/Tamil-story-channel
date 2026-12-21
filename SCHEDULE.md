@@ -66,7 +66,7 @@ One story a day (time varies by weekday) + Doomsday Sat/Sun 11 AM, IST. Updated 
 | 2026-12-21 | 68 | The Honest Auto Driver and the Dying Friend's Sacred Promise | done | [NCSFk0Ygu0M](https://youtu.be/NCSFk0Ygu0M) |
 | 2026-12-22 | 69 | The Mother Treated as a Maid at the Showroom Launch: The Bank Passbook Secret | done | [RX7lw6euu3E](https://youtu.be/RX7lw6euu3E) |
 | 2026-12-23 | 70 | The Sidelined Elder Sister: The Registered Will at the Sub-Registrar Office | done | [b_dUeX0kRBE](https://youtu.be/b_dUeX0kRBE) |
-| 2026-12-24 | 71 | The Voice on the Old Phone | pending |  |
+| 2026-12-24 | 71 | The Voice on the Old Phone | done | [jHxED8BGit8](https://youtu.be/jHxED8BGit8) |
 | 2026-12-25 | 72 | The Daughter-in-Law Treated as a Maid: The Lawyer's Letter Twist | pending |  |
 | 2026-12-26 | 73 | The Showroom Anniversary and the Secret Diary | pending |  |
 | 2026-12-27 | 74 | The Two-Month Ashram Trap: The Land Document Secret | pending |  |
@@ -79,4 +79,4 @@ One story a day (time varies by weekday) + Doomsday Sat/Sun 11 AM, IST. Updated 
 | 2027-01-23 | 45 | Appa's Forgotten Journal Part 2: The Ghost from the Past | Appa's Forgotten Journal Part 2 | parked |  |
 | 2027-01-24 | 46 | Appa's Forgotten Journal: The Final Verse | Appa's Forgotten Journal Part 3 | parked |  |
 
-Pending stories: **7** ⚠️ below 10, the Generate stories workflow will top this up.
+Pending stories: **6** ⚠️ below 10, the Generate stories workflow will top this up.

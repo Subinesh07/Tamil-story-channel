@@ -1229,6 +1229,31 @@
     "state": "done",
     "note": "written; style [9, 8, 10], 4 logic problems fixed, foreign letters checked",
     "at": "2026-12-17T03:58:13+00:00"
+   },
+   "voice": {
+    "state": "done",
+    "note": "Leda voice ready, listening check and click check passed",
+    "at": "2026-12-21T18:13:41+00:00"
+   },
+   "pictures": {
+    "state": "done",
+    "note": "25 pictures, all real and different",
+    "at": "2026-12-21T18:16:31+00:00"
+   },
+   "video": {
+    "state": "done",
+    "note": "13.2 min, quality check passed",
+    "at": "2026-12-21T18:23:59+00:00"
+   },
+   "short": {
+    "state": "done",
+    "note": "Short 3e1fcoZsexc scheduled 30 min after the video",
+    "at": "2026-12-21T19:32:15+00:00"
+   },
+   "upload": {
+    "state": "done",
+    "note": "https://youtu.be/jHxED8BGit8 scheduled 2026-12-24T16:00",
+    "at": "2026-12-21T19:32:27+00:00"
    }
   },
   "73": {
@@ -1261,6 +1286,12 @@
   }
  },
  "events": [
+  {
+   "at": "2026-12-21T19:32:27+00:00",
+   "row": "71",
+   "level": "info",
+   "msg": "Video scheduled on YouTube (jHxED8BGit8)"
+  },
   {
    "at": "2026-12-20T16:34:00+00:00",
    "row": "77",
@@ -1734,27 +1765,21 @@
    "row": "",
    "level": "info",
    "msg": "Full-story compilation of If The Shadow Becomes Real uploaded: dkhpdEC1UHM (public 07 Dec 12:00 PM)"
-  },
-  {
-   "at": "2026-12-06T12:35:37+00:00",
-   "row": "40",
-   "level": "warn",
-   "msg": "Row 40 held by quality control: shares 33% of its phrases with story 35 | title promises something the story does not show: The script abruptly cuts off mid-sentence at line 116, failing to deliver the promised full story ('முழு கதை'). | pl"
   }
  ],
  "limits": {
   "cloudflare": {
    "blocked_at": "2026-12-20T12:50:25+00:00",
-   "worked_at": "2026-12-19T18:43:05+00:00",
+   "worked_at": "2026-12-21T18:14:16+00:00",
    "note": "Cloudflare daily free allowance used up (HTTP 429: {\"errors\":[{\"message\":\"AiError: AiError: you have used up your daily free allocation of 10,000 neur",
-   "last_reset_seen": "2026-12-19T18:43:05+00:00"
+   "last_reset_seen": "2026-12-21T18:14:16+00:00"
   },
   "pollinations": {
    "blocked_at": "2026-12-19T13:32:47+00:00",
    "note": "Pollinations free allowance used up"
   },
   "leda": {
-   "worked_at": "2026-12-20T12:48:31+00:00"
+   "worked_at": "2026-12-21T18:13:15+00:00"
   },
   "cloudflare_2": {
    "worked_at": "2026-12-20T12:50:28+00:00",
@@ -2101,6 +2126,17 @@
     "எதிர்பார்க்காத புது ட்விஸ்ட்"
    ],
    "at": "2026-12-20T14:26:26+00:00"
+  },
+  "71": {
+   "post": "🌙 நாலு பெட்ரூம் வீட்டில் மாடிப்படிக்கு அடியில் தள்ளப்பட்ட அப்பா - பழைய போனில் இருந்த அந்த உண்மை என்ன\n\n4 bedroom veetla modippadi kela oru appava? Ithu niyayama?\nKattiya veetlaye oru mudhiya thambadhiya piricha pillaigal. Antha palaya phone-la iruntha secret enna?\n\n▶️ https://youtu.be/jHxED8BGit8\n⏰ சாயங்காலம் 4 மணிக்கு – நிலா கதைகள்\n#நிலாகதைகள் #TamilStory",
+   "poll": "🗳️ Intha kathaile neenga yaaru pakkam pesuveenga?",
+   "options": [
+    "Paasamaana Appa",
+    "Anbaana Amma",
+    "Thappu unarntha Magan",
+    "Suyanala Marumagal"
+   ],
+   "at": "2026-12-21T19:32:19+00:00"
   }
  }
 }
