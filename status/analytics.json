@@ -1,13 +1,6 @@
 {
- "updated": "2026-12-20",
+ "updated": "2026-12-21",
  "daily": [
-  {
-   "date": "2026-11-20",
-   "views": 48,
-   "watch_min": 81,
-   "avg_sec": 116,
-   "subs": 2
-  },
   {
    "date": "2026-11-21",
    "views": 503,
@@ -196,6 +189,13 @@
    "watch_min": 317,
    "avg_sec": 131,
    "subs": 0
+  },
+  {
+   "date": "2026-12-18",
+   "views": 87,
+   "watch_min": 108,
+   "avg_sec": 102,
+   "subs": 0
   }
  ],
  "videos": [
@@ -204,9 +204,9 @@
    "title": "தம்பியின் ஜவுளிக்கடையில் அவமானப்பட்ட அக்கா – அப்பாவின் டைரி திறந்ததும் நடுங்கிப்போன சொந்தங்கள்",
    "published": "2026-12-17",
    "length_sec": 728,
-   "views": 104,
-   "avg_sec": 143,
-   "pct": 19.7,
+   "views": 135,
+   "avg_sec": 134,
+   "pct": 18.5,
    "subs": 0,
    "likes": 1,
    "comments": 1
@@ -216,9 +216,9 @@
    "title": "மகன் வீட்டை விற்றதும் நடுத்தெருவில் நின்ற அம்மா - போனில் இருந்த கடைசி 2 நிமிடம் தடுத்த அதிர்ச்சி",
    "published": "2026-12-16",
    "length_sec": 1225,
-   "views": 84,
-   "avg_sec": 119,
-   "pct": 9.8,
+   "views": 93,
+   "avg_sec": 121,
+   "pct": 9.9,
    "subs": 0,
    "likes": 2,
    "comments": 4
@@ -240,9 +240,9 @@
    "title": "ஊட்டி ரூம் 13-ல் கணவன் மாயம்: 2 நாள் கழித்து வந்த போன் கால்! | Tamil Family Story",
    "published": "2026-12-13",
    "length_sec": 1546,
-   "views": 151,
-   "avg_sec": 128,
-   "pct": 8.3,
+   "views": 155,
+   "avg_sec": 137,
+   "pct": 8.9,
    "subs": 2,
    "likes": 4,
    "comments": 2
@@ -264,9 +264,9 @@
    "title": "கிராமத்து விளக்கு காணோம்... திருடன் இவனா? கடைசியில் நடந்த… | மழைச்சாரல் தாத்தா கதைகள் – நிறைவு (பகுத",
    "published": "2026-12-11",
    "length_sec": 2328,
-   "views": 273,
-   "avg_sec": 300,
-   "pct": 12.9,
+   "views": 276,
+   "avg_sec": 295,
+   "pct": 12.7,
    "subs": 0,
    "likes": 2,
    "comments": 2
@@ -324,9 +324,9 @@
    "title": "₹12 கோடி பத்திரம் வைத்திருந்த வாட்ச்மேன் அப்பா! அதிர்ச்சி உண்மை! | Tamil Family Story",
    "published": "2026-12-09",
    "length_sec": 1299,
-   "views": 48,
-   "avg_sec": 268,
-   "pct": 20.7,
+   "views": 50,
+   "avg_sec": 257,
+   "pct": 19.8,
    "subs": 0,
    "likes": 2,
    "comments": 2
@@ -360,7 +360,7 @@
    "title": "அப்பா மறைத்து வைத்த உயிலை கண்டுபிடித்த மகள் – சொத்துக்காக சொந்த சித்தப்பா போட்ட சதி என்ன?",
    "published": "2026-12-07",
    "length_sec": 5113,
-   "views": 144,
+   "views": 145,
    "avg_sec": 741,
    "pct": 14.5,
    "subs": 1,
@@ -528,7 +528,7 @@
    "title": "அம்மாவின் வீடு: 63 வயசு அம்மாவை ஏமாற்றிய மகன்.. அந்த… – முழு கதை ஒரே… | Tamil Family Story",
    "published": "2026-12-02",
    "length_sec": 65,
-   "views": 50,
+   "views": 52,
    "avg_sec": 28,
    "pct": 43.6,
    "subs": 0,
@@ -923,33 +923,33 @@
  "traffic": [
   {
    "source": "SHORTS",
-   "views": 7940,
-   "avg_sec": 20
+   "views": 7668,
+   "avg_sec": 21
   },
   {
    "source": "RELATED_VIDEO",
-   "views": 1741,
-   "avg_sec": 240
+   "views": 1631,
+   "avg_sec": 250
   },
   {
    "source": "SUBSCRIBER",
-   "views": 1652,
-   "avg_sec": 202
+   "views": 1292,
+   "avg_sec": 209
   },
   {
    "source": "YT_SEARCH",
-   "views": 864,
+   "views": 872,
    "avg_sec": 15
   },
   {
    "source": "YT_CHANNEL",
-   "views": 280,
-   "avg_sec": 51
+   "views": 264,
+   "avg_sec": 54
   },
   {
    "source": "YT_OTHER_PAGE",
-   "views": 87,
-   "avg_sec": 360
+   "views": 83,
+   "avg_sec": 365
   },
   {
    "source": "NOTIFICATION",
@@ -958,8 +958,8 @@
   },
   {
    "source": "EXT_URL",
-   "views": 39,
-   "avg_sec": 78
+   "views": 35,
+   "avg_sec": 79
   },
   {
    "source": "SHORTS_CONTENT_LINKS",
@@ -983,8 +983,8 @@
   },
   {
    "source": "END_SCREEN",
-   "views": 3,
-   "avg_sec": 49
+   "views": 2,
+   "avg_sec": 44
   },
   {
    "source": "HASHTAGS",
@@ -1055,7 +1055,7 @@
   }
  ],
  "retention": {
-  "date": "2026-12-20",
+  "date": "2026-12-21",
   "at_10": 0.6988666666666666,
   "at_25": 0.31829999999999997,
   "at_50": 0.21863333333333335,
