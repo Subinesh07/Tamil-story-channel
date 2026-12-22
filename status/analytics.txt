@@ -1,8 +1,8 @@
-Updated 2026-12-21
+Updated 2026-12-22
 
-⏱️ Watch hours (all time): 191.6 / 4000  (4.8%)
-⏱️ Watch hours (last 28 days, what YouTube counts): 172.0
-👀 Views: 13471 | average view time 1:25
+⏱️ Watch hours (all time): 192.3 / 4000  (4.8%)
+⏱️ Watch hours (last 28 days, what YouTube counts): 169.6
+👀 Views: 13511 | average view time 1:25
 👥 Subscribers gained 44, lost 3
 
 📺 Per video: views | watch h | avg view | % watched
@@ -15,22 +15,22 @@ Updated 2026-12-21
   அம்மாவை வீட்டை விட்டு வெளியேற்றிய மகன்: 4வது  | 548 | 2.6h | 0:22 | 36%
   20 வயதில் ராஜாவான அலெக்சாண்டர்: 48,000 வீரர்க | 507 | 3.4h | 0:45 | 84%
   மகனும் மருமகளும் போட்ட பிளான்.. காமாட்சி பாட் | 418 | 2.3h | 0:35 | 63%
-  62 வயசுல நடுத்தெருவில் நின்ற ரேவதி... ரூம் நம | 411 | 1.1h | 0:14 | 24%
+  62 வயசுல நடுத்தெருவில் நின்ற ரேவதி... ரூம் நம | 415 | 1.1h | 0:14 | 24%
   சொத்துக்காக போலி ஆவணம்? இனியா கண்டுபிடித்த அத | 409 | 1.0h | 0:14 | 28%
   கணவன் இறந்த பின் வீட்டை விட்டு துரத்தப்பட்ட 6 | 392 | 44.9h | 7:18 | 15%
   62 வயசுல நடுத்தெருவில் நின்ற ரேவதி... ரூம் நம | 322 | 5.9h | 2:26 | 10%
   டூம்ஸ்டே 😱 மலையிலிருந்து தப்பித்த மீரா! 6 நாள | 305 | 0.5h | 0:11 | 22%
-  20 வருட ரகசியக் கடன் பத்திரம்… துரோகியின் முக | 293 | 0.4h | 0:11 | 18%
+  20 வருட ரகசியக் கடன் பத்திரம்… துரோகியின் முக | 296 | 0.4h | 0:11 | 18%
 
 📉 Viewers still watching at 10% / 25% / 50% / 75% of the video:
   காட்டுக்குள் மாட்டிய 4 பேரின் தவிப்பு! 400 வர: 101% / 43% / 26% / 20%
   ஜெயிலுக்கு போன மகள்… 1 கடிதம் மாற்றிய தலைவிதி: 75% / 23% / 12% / 9%
   அப்பா எழுதிய அந்த ஒரு வார்த்தை: 33% / 30% / 27% / 21%
 
-🚦 Where views come from (last 28 days): SHORTS 7668, RELATED_VIDEO 1631, SUBSCRIBER 1292, YT_SEARCH 872, YT_CHANNEL 264, YT_OTHER_PAGE 83
+🚦 Where views come from (last 28 days): SHORTS 7666, RELATED_VIDEO 1568, SUBSCRIBER 1114, YT_SEARCH 886, YT_CHANNEL 251, YT_OTHER_PAGE 82
 
 🧪 Experiment since 2026-11-26 (longer horror, Tamil+English titles, face thumbnails)
    long videos | avg views | avg view time | % watched | subs gained per video
    before   9 |     186 | 2:00 |   14% | 0.3
-   after   26 |      94 | 2:35 |   15% | 0.3
+   after   26 |      95 | 2:35 |   15% | 0.3
    Verdict: ➖ mixed/no clear change: better view time; worse views, subs
