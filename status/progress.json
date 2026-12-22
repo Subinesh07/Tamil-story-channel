@@ -1290,9 +1290,42 @@
     "note": "written; style [8, 9, 10], 2 logic problems fixed, foreign letters checked",
     "at": "2026-12-22T00:01:59+00:00"
    }
+  },
+  "72": {
+   "voice": {
+    "state": "done",
+    "note": "Leda voice ready, listening check and click check passed",
+    "at": "2026-12-22T17:03:57+00:00"
+   },
+   "pictures": {
+    "state": "done",
+    "note": "53 pictures, all real and different",
+    "at": "2026-12-22T17:09:11+00:00"
+   },
+   "video": {
+    "state": "done",
+    "note": "26.2 min, quality check passed",
+    "at": "2026-12-22T17:18:05+00:00"
+   },
+   "short": {
+    "state": "done",
+    "note": "Short 8KXetGN6IlE scheduled 30 min after the video",
+    "at": "2026-12-22T18:06:15+00:00"
+   },
+   "upload": {
+    "state": "done",
+    "note": "https://youtu.be/FpbZxozqKL0 scheduled 2026-12-25T16:00",
+    "at": "2026-12-22T18:06:26+00:00"
+   }
   }
  },
  "events": [
+  {
+   "at": "2026-12-22T18:06:26+00:00",
+   "row": "72",
+   "level": "info",
+   "msg": "Video scheduled on YouTube (FpbZxozqKL0)"
+  },
   {
    "at": "2026-12-22T00:01:59+00:00",
    "row": "78",
@@ -1766,18 +1799,12 @@
    "row": "40",
    "level": "info",
    "msg": "Video scheduled on YouTube (FEFUCXsJYu8)"
-  },
-  {
-   "at": "2026-12-06T22:50:41+00:00",
-   "row": "",
-   "level": "info",
-   "msg": "Row 40: 1 extra Shorts scheduled (next afternoons, 1 PM)"
   }
  ],
  "limits": {
   "cloudflare": {
    "blocked_at": "2026-12-20T12:50:25+00:00",
-   "worked_at": "2026-12-21T18:14:16+00:00",
+   "worked_at": "2026-12-22T17:04:34+00:00",
    "note": "Cloudflare daily free allowance used up (HTTP 429: {\"errors\":[{\"message\":\"AiError: AiError: you have used up your daily free allocation of 10,000 neur",
    "last_reset_seen": "2026-12-21T18:14:16+00:00"
   },
@@ -1786,7 +1813,7 @@
    "note": "Pollinations free allowance used up"
   },
   "leda": {
-   "worked_at": "2026-12-21T18:13:15+00:00"
+   "worked_at": "2026-12-22T17:03:30+00:00"
   },
   "cloudflare_2": {
    "worked_at": "2026-12-20T12:50:28+00:00",
@@ -2144,6 +2171,17 @@
     "Suyanala Marumagal"
    ],
    "at": "2026-12-21T19:32:19+00:00"
+  },
+  "72": {
+   "post": "🌙 மளிகைக் கடையில் வேலைக்காரி போல் நடத்தப்பட்ட மூத்த மருமகள் – வக்கீல் பிரித்த கடிதத்தால் தலைகீழான…\n\nவீட்டு மருமகளா இல்ல வேலக்காரியா? தமயந்தியின் தலையெழுத்தை மாற்றிய அந்த ஒரு கடிதம்!\nசொந்த கொழுந்தனே வேலைக்காரி போல நடத்தினாலும் தமயந்தி பொறுமையா இருந்தாங்க. ஆனா அந்த வக்கீல் கொண்டு வந்த லெட்டர் எல்லாத்தையும் மாத்திருச்சு!\n\n▶️ https://youtu.be/FpbZxozqKL0\n⏰ சாயங்காலம் 4 மணிக்கு – நிலா கதைகள்\n#நிலாகதைகள் #TamilStory",
+   "poll": "🗳️ உங்க வீட்ல உங்கள மதிக்காம நடத்தினா நீங்க என்ன பண்ணுவீங்க?",
+   "options": [
+    "பொறுமையா இருப்பேன்",
+    "தட்டிக் கேட்பேன்",
+    "தனியா போயிடுவேன்",
+    "உண்மையை நிரூபிப்பேன்"
+   ],
+   "at": "2026-12-22T18:06:20+00:00"
   }
  }
 }
