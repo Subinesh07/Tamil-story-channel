@@ -1317,9 +1317,22 @@
     "note": "https://youtu.be/FpbZxozqKL0 scheduled 2026-12-25T16:00",
     "at": "2026-12-22T18:06:26+00:00"
    }
+  },
+  "79": {
+   "script": {
+    "state": "done",
+    "note": "written; style [8, 9, 10], 3 logic problems fixed, foreign letters checked",
+    "at": "2026-12-22T22:44:31+00:00"
+   }
   }
  },
  "events": [
+  {
+   "at": "2026-12-22T22:44:31+00:00",
+   "row": "79",
+   "level": "info",
+   "msg": "Story written: கடையின் 10வது ஆண்டு விழாவில் அப்பாவை கூலியாக நடத்திய மகன் – வங்கியிலிருந்து வந்த"
+  },
   {
    "at": "2026-12-22T18:06:26+00:00",
    "row": "72",
@@ -1793,12 +1806,6 @@
    "row": "49",
    "level": "info",
    "msg": "Story written: சொந்த வீட்டில் துரத்தப்பட்ட தாய்… வங்கி பாஸ்புக் திறந்ததும் அதிர்ச்சி!"
-  },
-  {
-   "at": "2026-12-06T22:51:30+00:00",
-   "row": "40",
-   "level": "info",
-   "msg": "Video scheduled on YouTube (FEFUCXsJYu8)"
   }
  ],
  "limits": {
