@@ -1283,9 +1283,22 @@
     "note": "written; style [9, 9, 10], 6 logic problems fixed, foreign letters checked",
     "at": "2026-12-20T16:34:00+00:00"
    }
+  },
+  "78": {
+   "script": {
+    "state": "done",
+    "note": "written; style [8, 9, 10], 2 logic problems fixed, foreign letters checked",
+    "at": "2026-12-22T00:01:59+00:00"
+   }
   }
  },
  "events": [
+  {
+   "at": "2026-12-22T00:01:59+00:00",
+   "row": "78",
+   "level": "info",
+   "msg": "Story written: வீட்டின் ஹாலில் படுக்க வைக்கப்பட்ட 66 வயது அப்பா – பத்திரத்தில் இருந்த ரகசியத்தா"
+  },
   {
    "at": "2026-12-21T19:32:27+00:00",
    "row": "71",
@@ -1759,12 +1772,6 @@
    "row": "",
    "level": "info",
    "msg": "Row 40: 1 extra Shorts scheduled (next afternoons, 1 PM)"
-  },
-  {
-   "at": "2026-12-06T18:50:59+00:00",
-   "row": "",
-   "level": "info",
-   "msg": "Full-story compilation of If The Shadow Becomes Real uploaded: dkhpdEC1UHM (public 07 Dec 12:00 PM)"
   }
  ],
  "limits": {

@@ -118,5 +118,9 @@
  "77": {
   "type": 2,
   "narration": "friend"
+ },
+ "78": {
+  "type": 0,
+  "narration": "friend"
  }
 }
