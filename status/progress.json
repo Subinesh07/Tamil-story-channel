@@ -1349,9 +1349,22 @@
     "note": "written; style [8, 9, 10], 3 logic problems fixed, foreign letters checked",
     "at": "2026-12-22T22:44:31+00:00"
    }
+  },
+  "80": {
+   "script": {
+    "state": "done",
+    "note": "written; style [9, 8, 9], 4 logic problems fixed, foreign letters checked",
+    "at": "2026-12-23T22:31:40+00:00"
+   }
   }
  },
  "events": [
+  {
+   "at": "2026-12-23T22:31:40+00:00",
+   "row": "80",
+   "level": "info",
+   "msg": "Story written: 30 வருட வாட்ச்மேனை திருடன் என்று துரத்திய முதலாளி மகன் சப்-ரிஜிஸ்ட்ரார் ஆபீசில் "
+  },
   {
    "at": "2026-12-23T12:59:09+00:00",
    "row": "73",
@@ -1825,12 +1838,6 @@
    "row": "48",
    "level": "warn",
    "msg": "Row 48 held by quality control: title promises something the story does not show: The script cuts off mid-sentence at line 106 before the theft accusation is fully made, the iron box is opened, or the promised truth is revealed. | storytell"
-  },
-  {
-   "at": "2026-12-06T23:48:30+00:00",
-   "row": "50",
-   "level": "info",
-   "msg": "Story written: மகன் கடையை விற்ற அம்மா… 65 வயதில் 3 பவுன் நகை போனது… என்ன நடந்தது?"
   }
  ],
  "limits": {
