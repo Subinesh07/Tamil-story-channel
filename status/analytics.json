@@ -1,13 +1,6 @@
 {
- "updated": "2026-12-22",
+ "updated": "2026-12-23",
  "daily": [
-  {
-   "date": "2026-11-22",
-   "views": 846,
-   "watch_min": 450,
-   "avg_sec": 73,
-   "subs": 1
-  },
   {
    "date": "2026-11-23",
    "views": 283,
@@ -196,6 +189,13 @@
    "watch_min": 38,
    "avg_sec": 108,
    "subs": 0
+  },
+  {
+   "date": "2026-12-20",
+   "views": 30,
+   "watch_min": 26,
+   "avg_sec": 73,
+   "subs": 0
   }
  ],
  "videos": [
@@ -204,9 +204,9 @@
    "title": "தம்பியின் ஜவுளிக்கடையில் அவமானப்பட்ட அக்கா – அப்பாவின் டைரி திறந்ததும் நடுங்கிப்போன சொந்தங்கள்",
    "published": "2026-12-17",
    "length_sec": 728,
-   "views": 138,
-   "avg_sec": 132,
-   "pct": 18.2,
+   "views": 140,
+   "avg_sec": 136,
+   "pct": 18.8,
    "subs": 0,
    "likes": 1,
    "comments": 2
@@ -216,9 +216,9 @@
    "title": "மகன் வீட்டை விற்றதும் நடுத்தெருவில் நின்ற அம்மா - போனில் இருந்த கடைசி 2 நிமிடம் தடுத்த அதிர்ச்சி",
    "published": "2026-12-16",
    "length_sec": 1225,
-   "views": 104,
-   "avg_sec": 129,
-   "pct": 10.5,
+   "views": 111,
+   "avg_sec": 125,
+   "pct": 10.2,
    "subs": 0,
    "likes": 2,
    "comments": 4
@@ -240,9 +240,9 @@
    "title": "ஊட்டி ரூம் 13-ல் கணவன் மாயம்: 2 நாள் கழித்து வந்த போன் கால்! | Tamil Family Story",
    "published": "2026-12-13",
    "length_sec": 1546,
-   "views": 155,
-   "avg_sec": 137,
-   "pct": 8.9,
+   "views": 157,
+   "avg_sec": 135,
+   "pct": 8.8,
    "subs": 2,
    "likes": 4,
    "comments": 2
@@ -324,7 +324,7 @@
    "title": "₹12 கோடி பத்திரம் வைத்திருந்த வாட்ச்மேன் அப்பா! அதிர்ச்சி உண்மை! | Tamil Family Story",
    "published": "2026-12-09",
    "length_sec": 1299,
-   "views": 50,
+   "views": 51,
    "avg_sec": 257,
    "pct": 19.8,
    "subs": 0,
@@ -360,7 +360,7 @@
    "title": "அப்பா மறைத்து வைத்த உயிலை கண்டுபிடித்த மகள் – சொத்துக்காக சொந்த சித்தப்பா போட்ட சதி என்ன?",
    "published": "2026-12-07",
    "length_sec": 5113,
-   "views": 145,
+   "views": 147,
    "avg_sec": 741,
    "pct": 14.5,
    "subs": 1,
@@ -528,9 +528,9 @@
    "title": "அம்மாவின் வீடு: 63 வயசு அம்மாவை ஏமாற்றிய மகன்.. அந்த… – முழு கதை ஒரே… | Tamil Family Story",
    "published": "2026-12-02",
    "length_sec": 65,
-   "views": 54,
-   "avg_sec": 28,
-   "pct": 43.6,
+   "views": 55,
+   "avg_sec": 26,
+   "pct": 40.8,
    "subs": 0,
    "likes": 2,
    "comments": 2
@@ -912,9 +912,9 @@
    "title": "அம்மாவுக்குத் தெரியாத அந்த ரகசியம்",
    "published": "2026-11-19",
    "length_sec": 1254,
-   "views": 252,
-   "avg_sec": 200,
-   "pct": 16.0,
+   "views": 256,
+   "avg_sec": 199,
+   "pct": 15.9,
    "subs": 1,
    "likes": 3,
    "comments": 0
@@ -923,18 +923,18 @@
  "traffic": [
   {
    "source": "SHORTS",
-   "views": 7666,
+   "views": 7647,
    "avg_sec": 21
   },
   {
    "source": "RELATED_VIDEO",
-   "views": 1568,
-   "avg_sec": 259
+   "views": 1569,
+   "avg_sec": 260
   },
   {
    "source": "SUBSCRIBER",
-   "views": 1114,
-   "avg_sec": 210
+   "views": 1064,
+   "avg_sec": 203
   },
   {
    "source": "YT_SEARCH",
@@ -943,23 +943,23 @@
   },
   {
    "source": "YT_CHANNEL",
-   "views": 251,
-   "avg_sec": 52
+   "views": 239,
+   "avg_sec": 53
   },
   {
    "source": "YT_OTHER_PAGE",
-   "views": 82,
-   "avg_sec": 369
+   "views": 78,
+   "avg_sec": 380
   },
   {
    "source": "NOTIFICATION",
-   "views": 49,
-   "avg_sec": 36
+   "views": 50,
+   "avg_sec": 35
   },
   {
    "source": "EXT_URL",
-   "views": 33,
-   "avg_sec": 78
+   "views": 30,
+   "avg_sec": 84
   },
   {
    "source": "SHORTS_CONTENT_LINKS",
@@ -978,8 +978,8 @@
   },
   {
    "source": "PLAYLIST",
-   "views": 6,
-   "avg_sec": 16
+   "views": 5,
+   "avg_sec": 18
   },
   {
    "source": "END_SCREEN",
@@ -1055,7 +1055,7 @@
   }
  ],
  "retention": {
-  "date": "2026-12-22",
+  "date": "2026-12-23",
   "at_10": 0.6988666666666666,
   "at_25": 0.31829999999999997,
   "at_50": 0.21863333333333335,

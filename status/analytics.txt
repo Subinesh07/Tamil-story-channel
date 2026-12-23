@@ -1,8 +1,8 @@
-Updated 2026-12-22
+Updated 2026-12-23
 
-⏱️ Watch hours (all time): 192.3 / 4000  (4.8%)
-⏱️ Watch hours (last 28 days, what YouTube counts): 169.6
-👀 Views: 13511 | average view time 1:25
+⏱️ Watch hours (all time): 192.7 / 4000  (4.8%)
+⏱️ Watch hours (last 28 days, what YouTube counts): 168.9
+👀 Views: 13541 | average view time 1:25
 👥 Subscribers gained 44, lost 3
 
 📺 Per video: views | watch h | avg view | % watched
@@ -27,10 +27,10 @@ Updated 2026-12-22
   ஜெயிலுக்கு போன மகள்… 1 கடிதம் மாற்றிய தலைவிதி: 75% / 23% / 12% / 9%
   அப்பா எழுதிய அந்த ஒரு வார்த்தை: 33% / 30% / 27% / 21%
 
-🚦 Where views come from (last 28 days): SHORTS 7666, RELATED_VIDEO 1568, SUBSCRIBER 1114, YT_SEARCH 886, YT_CHANNEL 251, YT_OTHER_PAGE 82
+🚦 Where views come from (last 28 days): SHORTS 7647, RELATED_VIDEO 1569, SUBSCRIBER 1064, YT_SEARCH 886, YT_CHANNEL 239, YT_OTHER_PAGE 78
 
 🧪 Experiment since 2026-11-26 (longer horror, Tamil+English titles, face thumbnails)
    long videos | avg views | avg view time | % watched | subs gained per video
-   before   9 |     186 | 2:00 |   14% | 0.3
+   before   9 |     187 | 2:00 |   14% | 0.3
    after   26 |      95 | 2:35 |   15% | 0.3
    Verdict: ➖ mixed/no clear change: better view time; worse views, subs
