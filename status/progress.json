@@ -1261,6 +1261,31 @@
     "state": "done",
     "note": "written; style [9, 10, 10], 3 logic problems fixed, foreign letters checked",
     "at": "2026-12-18T03:02:12+00:00"
+   },
+   "voice": {
+    "state": "done",
+    "note": "Leda voice ready, listening check and click check passed",
+    "at": "2026-12-23T11:52:18+00:00"
+   },
+   "pictures": {
+    "state": "done",
+    "note": "42 pictures, all real and different",
+    "at": "2026-12-23T11:58:39+00:00"
+   },
+   "video": {
+    "state": "done",
+    "note": "18.5 min, quality check passed",
+    "at": "2026-12-23T12:07:43+00:00"
+   },
+   "short": {
+    "state": "done",
+    "note": "Short 2WftT5I3f64 scheduled 30 min after the video",
+    "at": "2026-12-23T12:56:50+00:00"
+   },
+   "upload": {
+    "state": "done",
+    "note": "https://youtu.be/0JyokWm06oU scheduled 2026-12-26T16:00",
+    "at": "2026-12-23T12:59:09+00:00"
    }
   },
   "75": {
@@ -1327,6 +1352,12 @@
   }
  },
  "events": [
+  {
+   "at": "2026-12-23T12:59:09+00:00",
+   "row": "73",
+   "level": "info",
+   "msg": "Video scheduled on YouTube (0JyokWm06oU)"
+  },
   {
    "at": "2026-12-22T22:44:31+00:00",
    "row": "79",
@@ -1800,17 +1831,11 @@
    "row": "50",
    "level": "info",
    "msg": "Story written: மகன் கடையை விற்ற அம்மா… 65 வயதில் 3 பவுன் நகை போனது… என்ன நடந்தது?"
-  },
-  {
-   "at": "2026-12-06T23:45:30+00:00",
-   "row": "49",
-   "level": "info",
-   "msg": "Story written: சொந்த வீட்டில் துரத்தப்பட்ட தாய்… வங்கி பாஸ்புக் திறந்ததும் அதிர்ச்சி!"
   }
  ],
  "limits": {
   "cloudflare": {
-   "blocked_at": "2026-12-20T12:50:25+00:00",
+   "blocked_at": "2026-12-23T11:54:44+00:00",
    "worked_at": "2026-12-22T17:04:34+00:00",
    "note": "Cloudflare daily free allowance used up (HTTP 429: {\"errors\":[{\"message\":\"AiError: AiError: you have used up your daily free allocation of 10,000 neur",
    "last_reset_seen": "2026-12-21T18:14:16+00:00"
@@ -1820,10 +1845,10 @@
    "note": "Pollinations free allowance used up"
   },
   "leda": {
-   "worked_at": "2026-12-22T17:03:30+00:00"
+   "worked_at": "2026-12-23T11:51:45+00:00"
   },
   "cloudflare_2": {
-   "worked_at": "2026-12-20T12:50:28+00:00",
+   "worked_at": "2026-12-23T11:54:48+00:00",
    "blocked_at": "2026-12-19T13:32:46+00:00",
    "note": "Cloudflare daily free allowance used up (HTTP 429: {\"errors\":[{\"message\":\"AiError: AiError: you have used up your daily free allocation of 10,000 neur",
    "last_reset_seen": "2026-12-20T12:50:28+00:00"
@@ -2189,6 +2214,17 @@
     "உண்மையை நிரூபிப்பேன்"
    ],
    "at": "2026-12-22T18:06:20+00:00"
+  },
+  "73": {
+   "post": "🌙 மகனின் பிரம்மாண்ட ஜவுளிக்கடை திறப்பு விழாவில் சமையல்காரி என்று அவமானப்பட்ட அம்மா – அந்த பழைய டைரி…\n\nSon insult panna amma... Antha pazhaya diary-la enna irundhuchu?\nSondha kadaisila ammavaiye samayalkari-nu sollitaanga! 💔\nKanavarin pazhaya diary avanga vaazhkkaiyai eppadi maathuchu?\n\n▶️ https://youtu.be/0JyokWm06oU\n⏰ சாயங்காலம் 4 மணிக்கு – நிலா கதைகள்\n#நிலாகதைகள் #TamilStory",
+   "poll": "🗳️ Antha diary-la irundha ragasiyam enna-va irukkum?",
+   "options": [
+    "Kadaiyin unmai urimai",
+    "Kanavarin maraimugam",
+    "Magan seidha dhrogam",
+    "Periya sothu ragasiyam"
+   ],
+   "at": "2026-12-23T12:59:03+00:00"
   }
  }
 }
