@@ -11,11 +11,11 @@
     "கணவன்",
     "பெண்",
     "முன்னாள்",
-    "மனைவி",
     "கொலைகார",
     "பேய்களை",
     "கண்டுபிடிக்கும்",
-    "விளக்கம்"
+    "விளக்கம்",
+    "குழந்தையைக்"
   ],
   "engagement_push": false,
   "history": [
@@ -117,6 +117,12 @@
       "date": "2026-12-22",
       "changes": [
         "Story writer will lean towards these popular themes (ideas only): கணவன், பெண், முன்னாள், மனைவி, கொலைகார, பேய்களை, கண்டுபிடிக்கும், விளக்கம்"
+      ]
+    },
+    {
+      "date": "2026-12-25",
+      "changes": [
+        "Story writer will lean towards these popular themes (ideas only): கணவன், பெண், முன்னாள், கொலைகார, பேய்களை, கண்டுபிடிக்கும், விளக்கம், குழந்தையைக்"
       ]
     }
   ]
