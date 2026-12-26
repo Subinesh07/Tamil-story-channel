@@ -1415,9 +1415,22 @@
     "note": "written; style [9, 9, 10], 3 logic problems fixed, foreign letters checked",
     "at": "2026-12-24T22:32:10+00:00"
    }
+  },
+  "82": {
+   "script": {
+    "state": "done",
+    "note": "written; style [9, 8, 10], 4 logic problems fixed, foreign letters checked",
+    "at": "2026-12-26T03:57:42+00:00"
+   }
   }
  },
  "events": [
+  {
+   "at": "2026-12-26T03:57:42+00:00",
+   "row": "82",
+   "level": "info",
+   "msg": "Story written: டெலிவரி மேன் என்று கேவலப்படுத்திய கோடீஸ்வர குடும்பம் – வக்கீல் கொண்டு வந்த அந்த "
+  },
   {
    "at": "2026-12-25T18:01:49+00:00",
    "row": "75",
@@ -1891,12 +1904,6 @@
    "row": "",
    "level": "info",
    "msg": "Row 48: 1 extra Shorts scheduled (next afternoons, 1 PM)"
-  },
-  {
-   "at": "2026-12-07T14:00:44+00:00",
-   "row": "48",
-   "level": "warn",
-   "msg": "Row 48 published despite editor notes: title promises something the story does not show: The script ends on a cliffhanger without actually revealing the 12 crore property document or the 'shocking truth' promised in the title. | plot repeat"
   }
  ],
  "limits": {
