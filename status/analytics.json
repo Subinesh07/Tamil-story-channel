@@ -1,20 +1,6 @@
 {
- "updated": "2026-12-24",
+ "updated": "2026-12-26",
  "daily": [
-  {
-   "date": "2026-11-24",
-   "views": 117,
-   "watch_min": 67,
-   "avg_sec": 74,
-   "subs": 0
-  },
-  {
-   "date": "2026-11-25",
-   "views": 1113,
-   "watch_min": 294,
-   "avg_sec": 22,
-   "subs": 2
-  },
   {
    "date": "2026-11-26",
    "views": 396,
@@ -196,17 +182,55 @@
    "watch_min": 133,
    "avg_sec": 123,
    "subs": 0
+  },
+  {
+   "date": "2026-12-22",
+   "views": 213,
+   "watch_min": 603,
+   "avg_sec": 194,
+   "subs": 1
+  },
+  {
+   "date": "2026-12-23",
+   "views": 148,
+   "watch_min": 416,
+   "avg_sec": 253,
+   "subs": 0
   }
  ],
  "videos": [
+  {
+   "id": "b_dUeX0kRBE",
+   "title": "வீட்டை எழுதி வாங்கிய தம்பி முன் தலைநிமிர்ந்து நின்ற மூத்த அக்கா – சப்-ரிஜிஸ்ட்ரார் ஆபிஸில்…",
+   "published": "2026-12-23",
+   "length_sec": 1414,
+   "views": 58,
+   "avg_sec": 274,
+   "pct": 19.4,
+   "subs": 0,
+   "likes": 2,
+   "comments": 3
+  },
+  {
+   "id": "RX7lw6euu3E",
+   "title": "கடையில் வேலைக்காரி என்று ஒதுக்கப்பட்ட 62 வயது தாய் – வங்கி பாஸ்புக் திறந்ததும் அதிர்ந்த குடும்பம்",
+   "published": "2026-12-22",
+   "length_sec": 895,
+   "views": 217,
+   "avg_sec": 186,
+   "pct": 20.8,
+   "subs": 0,
+   "likes": 2,
+   "comments": 2
+  },
   {
    "id": "NCSFk0Ygu0M",
    "title": "ஆட்டோ டிரைவரை திருடன் என்று அசிங்கப்படுத்திய பணக்கார குடும்பம் – கடைசியில் உண்மையை கேட்டு கதறி…",
    "published": "2026-12-21",
    "length_sec": 1218,
-   "views": 48,
-   "avg_sec": 58,
-   "pct": 4.8,
+   "views": 57,
+   "avg_sec": 53,
+   "pct": 4.4,
    "subs": 0,
    "likes": 1,
    "comments": 3
@@ -216,9 +240,9 @@
    "title": "தம்பியின் ஜவுளிக்கடையில் அவமானப்பட்ட அக்கா – அப்பாவின் டைரி திறந்ததும் நடுங்கிப்போன சொந்தங்கள்",
    "published": "2026-12-17",
    "length_sec": 728,
-   "views": 141,
-   "avg_sec": 136,
-   "pct": 18.8,
+   "views": 143,
+   "avg_sec": 135,
+   "pct": 18.6,
    "subs": 0,
    "likes": 1,
    "comments": 2
@@ -228,9 +252,9 @@
    "title": "மகன் வீட்டை விற்றதும் நடுத்தெருவில் நின்ற அம்மா - போனில் இருந்த கடைசி 2 நிமிடம் தடுத்த அதிர்ச்சி",
    "published": "2026-12-16",
    "length_sec": 1225,
-   "views": 113,
-   "avg_sec": 124,
-   "pct": 10.2,
+   "views": 115,
+   "avg_sec": 122,
+   "pct": 10.0,
    "subs": 0,
    "likes": 2,
    "comments": 4
@@ -240,7 +264,7 @@
    "title": "ஊட்டி ரூம் 13-ல் கணவன் மாயம்: 2 நாள் கழித்து வந்த போன் கால்! – இதுக்கப்புறம்… | Tamil Family Story",
    "published": "2026-12-14",
    "length_sec": 66,
-   "views": 53,
+   "views": 56,
    "avg_sec": 12,
    "pct": 19.3,
    "subs": 0,
@@ -252,8 +276,8 @@
    "title": "ஊட்டி ரூம் 13-ல் கணவன் மாயம்: 2 நாள் கழித்து வந்த போன் கால்! | Tamil Family Story",
    "published": "2026-12-13",
    "length_sec": 1546,
-   "views": 157,
-   "avg_sec": 135,
+   "views": 159,
+   "avg_sec": 136,
    "pct": 8.8,
    "subs": 2,
    "likes": 4,
@@ -276,7 +300,7 @@
    "title": "கிராமத்து விளக்கு காணோம்... திருடன் இவனா? கடைசியில் நடந்த… | மழைச்சாரல் தாத்தா கதைகள் – நிறைவு (பகுத",
    "published": "2026-12-11",
    "length_sec": 2328,
-   "views": 276,
+   "views": 277,
    "avg_sec": 295,
    "pct": 12.7,
    "subs": 0,
@@ -288,8 +312,8 @@
    "title": "62 வயசுல நடுத்தெருவில் நின்ற ரேவதி... ரூம் நம்பர் 13-ல் ஒளிந்திருந்த பாஸ்புக்… | Tamil Family Story",
    "published": "2026-12-10",
    "length_sec": 1499,
-   "views": 322,
-   "avg_sec": 146,
+   "views": 323,
+   "avg_sec": 145,
    "pct": 9.7,
    "subs": 0,
    "likes": 1,
@@ -336,9 +360,9 @@
    "title": "₹12 கோடி பத்திரம் வைத்திருந்த வாட்ச்மேன் அப்பா! அதிர்ச்சி உண்மை! | Tamil Family Story",
    "published": "2026-12-09",
    "length_sec": 1299,
-   "views": 53,
-   "avg_sec": 300,
-   "pct": 23.1,
+   "views": 56,
+   "avg_sec": 288,
+   "pct": 22.2,
    "subs": 0,
    "likes": 2,
    "comments": 2
@@ -360,7 +384,7 @@
    "title": "நிழல் நிஜமானால்: அப்பா மறைச்சு வச்ச அந்த உயில்…… – எல்லா பகுதிகளும் ஒரே… | Tamil Family Story",
    "published": "2026-12-08",
    "length_sec": 63,
-   "views": 57,
+   "views": 58,
    "avg_sec": 12,
    "pct": 19.1,
    "subs": 0,
@@ -372,10 +396,10 @@
    "title": "அப்பா மறைத்து வைத்த உயிலை கண்டுபிடித்த மகள் – சொத்துக்காக சொந்த சித்தப்பா போட்ட சதி என்ன?",
    "published": "2026-12-07",
    "length_sec": 5113,
-   "views": 148,
-   "avg_sec": 741,
-   "pct": 14.5,
-   "subs": 1,
+   "views": 151,
+   "avg_sec": 755,
+   "pct": 14.8,
+   "subs": 2,
    "likes": 4,
    "comments": 3
   },
@@ -416,18 +440,6 @@
    "comments": 1
   },
   {
-   "id": "rBgTCbwZG0U",
-   "title": "ஜெயிலுக்கு போன மகள்… 1 கடிதம் மாற்றிய தலைவிதி!… | நிழல் நிஜமானால் - பகுதி 8 | Tamil Family Story",
-   "published": "2026-12-06",
-   "length_sec": 615,
-   "views": 47,
-   "avg_sec": 112,
-   "pct": 18.2,
-   "subs": 0,
-   "likes": 1,
-   "comments": 3
-  },
-  {
    "id": "sphc_2K5NWY",
    "title": "மாமரம் யாருக்கு? தாதா பாட்டி சொன்ன ரகசியம்… அந்த மர்மமான… – கடைசில என்ன… | Tamil Family Story",
    "published": "2026-12-05",
@@ -444,7 +456,7 @@
    "title": "வீட்டை இடிக்க வந்த பெரியப்பா... கைது செய்யப்பட்ட இனியா! கடைசியில்… #shorts | Tamil Family Story",
    "published": "2026-12-05",
    "length_sec": 61,
-   "views": 49,
+   "views": 50,
    "avg_sec": 18,
    "pct": 30.5,
    "subs": 0,
@@ -480,7 +492,7 @@
    "title": "20 வருட ரகசியக் கடன் பத்திரம்… துரோகியின் முகத்திரை கிழிந்த தருணம்! #shorts | Tamil Family Story",
    "published": "2026-12-03",
    "length_sec": 62,
-   "views": 567,
+   "views": 569,
    "avg_sec": 9,
    "pct": 15.4,
    "subs": 0,
@@ -504,7 +516,7 @@
    "title": "அம்மாவின் வீடு: 63 வயசு அம்மாவை ஏமாற்றிய மகன்..… – எல்லா பகுதிகளும் ஒரே… | Tamil Family Story",
    "published": "2026-12-03",
    "length_sec": 63,
-   "views": 59,
+   "views": 60,
    "avg_sec": 25,
    "pct": 40.7,
    "subs": 0,
@@ -528,24 +540,12 @@
    "title": "அம்மாவின் வீடு: 63 வயசு அம்மாவை ஏமாற்றிய மகன்.. அந்த… – முழு கதை ஒரே… | Tamil Family Story",
    "published": "2026-12-02",
    "length_sec": 65,
-   "views": 56,
+   "views": 58,
    "avg_sec": 26,
    "pct": 40.8,
    "subs": 0,
    "likes": 2,
    "comments": 2
-  },
-  {
-   "id": "ErITkK8gkGk",
-   "title": "போன பகுதியில என்ன ஆச்சு? இனியாவை மிரட்டிய கதிர்வேல்… அடுத்த அதிர்ச்சி… #shorts | Tamil Family Story",
-   "published": "2026-12-02",
-   "length_sec": 64,
-   "views": 44,
-   "avg_sec": 7,
-   "pct": 11.6,
-   "subs": 0,
-   "likes": 3,
-   "comments": 1
   },
   {
    "id": "5BHbC6T-V6c",
@@ -564,7 +564,7 @@
    "title": "அம்மா வீட்டை பறித்த மருமகள்.. கடைசியில் நடந்த அதிசயம் என்ன? -… –… | Tamil Family Story",
    "published": "2026-12-01",
    "length_sec": 65,
-   "views": 109,
+   "views": 112,
    "avg_sec": 31,
    "pct": 48.6,
    "subs": 0,
@@ -600,7 +600,7 @@
    "title": "அம்மாவை வீட்டை விட்டு வெளியேற்றிய மகன்: 4வது நாளில் வக்கீல்… – கடைசில என்ன… | Tamil Family Story",
    "published": "2026-11-30",
    "length_sec": 63,
-   "views": 548,
+   "views": 550,
    "avg_sec": 22,
    "pct": 36.2,
    "subs": 4,
@@ -648,7 +648,7 @@
    "title": "சொத்துக்காக போலி ஆவணம்? இனியா கண்டுபிடித்த அதிர்ச்சி உண்மை… என்ன… – கடைசில… | Tamil Family Story",
    "published": "2026-11-29",
    "length_sec": 54,
-   "views": 409,
+   "views": 410,
    "avg_sec": 14,
    "pct": 27.6,
    "subs": 0,
@@ -696,7 +696,7 @@
    "title": "20 வயதில் ராஜாவான அலெக்சாண்டர்: 48,000 வீரர்களுடன்… – கடைசில என்ன ஆச்சு? 🔥… | Tamil Real Story",
    "published": "2026-11-27",
    "length_sec": 54,
-   "views": 507,
+   "views": 508,
    "avg_sec": 45,
    "pct": 83.9,
    "subs": 2,
@@ -804,7 +804,7 @@
    "title": "அப்பாவோட சொத்துக்காக சொந்த சித்தப்பா செஞ்ச சதி… 26 வயசு பொண்ணுக்கு… #shorts",
    "published": "2026-11-25",
    "length_sec": 55,
-   "views": 47,
+   "views": 48,
    "avg_sec": 11,
    "pct": 20.5,
    "subs": 0,
@@ -912,9 +912,9 @@
    "title": "அம்மாவுக்குத் தெரியாத அந்த ரகசியம்",
    "published": "2026-11-19",
    "length_sec": 1254,
-   "views": 257,
-   "avg_sec": 199,
-   "pct": 15.9,
+   "views": 273,
+   "avg_sec": 221,
+   "pct": 17.6,
    "subs": 1,
    "likes": 3,
    "comments": 0
@@ -923,68 +923,68 @@
  "traffic": [
   {
    "source": "SHORTS",
-   "views": 6628,
-   "avg_sec": 21
+   "views": 5467,
+   "avg_sec": 18
   },
   {
    "source": "RELATED_VIDEO",
-   "views": 1622,
-   "avg_sec": 255
+   "views": 1789,
+   "avg_sec": 256
   },
   {
    "source": "SUBSCRIBER",
-   "views": 1025,
-   "avg_sec": 207
+   "views": 972,
+   "avg_sec": 214
   },
   {
    "source": "YT_SEARCH",
-   "views": 889,
+   "views": 840,
    "avg_sec": 15
   },
   {
    "source": "YT_CHANNEL",
-   "views": 207,
-   "avg_sec": 59
+   "views": 161,
+   "avg_sec": 45
   },
   {
    "source": "YT_OTHER_PAGE",
-   "views": 78,
-   "avg_sec": 380
+   "views": 82,
+   "avg_sec": 389
   },
   {
    "source": "NOTIFICATION",
-   "views": 50,
-   "avg_sec": 42
+   "views": 41,
+   "avg_sec": 46
   },
   {
    "source": "EXT_URL",
-   "views": 30,
-   "avg_sec": 84
-  },
-  {
-   "source": "SHORTS_CONTENT_LINKS",
-   "views": 8,
-   "avg_sec": 219
-  },
-  {
-   "source": "SOUND_PAGE",
-   "views": 7,
-   "avg_sec": 12
-  },
-  {
-   "source": "NO_LINK_OTHER",
-   "views": 6,
-   "avg_sec": 40
+   "views": 16,
+   "avg_sec": 98
   },
   {
    "source": "PLAYLIST",
-   "views": 5,
-   "avg_sec": 18
+   "views": 7,
+   "avg_sec": 19
+  },
+  {
+   "source": "SHORTS_CONTENT_LINKS",
+   "views": 7,
+   "avg_sec": 250
+  },
+  {
+   "source": "SOUND_PAGE",
+   "views": 6,
+   "avg_sec": 15
+  },
+  {
+   "source": "NO_LINK_OTHER",
+   "views": 4,
+   "avg_sec": 56
   },
   {
    "source": "END_SCREEN",
-   "views": 2,
-   "avg_sec": 44
+   "views": 1,
+   "avg_sec": 30
   },
   {
    "source": "HASHTAGS",
@@ -1001,17 +1001,17 @@
   {
    "age": "age18-24",
    "gender": "male",
-   "pct": 2.1
+   "pct": 2.0
   },
   {
    "age": "age25-34",
    "gender": "female",
-   "pct": 6.4
+   "pct": 6.5
   },
   {
    "age": "age25-34",
    "gender": "male",
-   "pct": 7.4
+   "pct": 7.5
   },
   {
    "age": "age35-44",
@@ -1021,32 +1021,32 @@
   {
    "age": "age35-44",
    "gender": "male",
-   "pct": 7.8
+   "pct": 7.7
   },
   {
    "age": "age45-54",
    "gender": "female",
-   "pct": 8.1
+   "pct": 8.0
   },
   {
    "age": "age45-54",
    "gender": "male",
-   "pct": 8.3
+   "pct": 8.2
   },
   {
    "age": "age55-64",
    "gender": "female",
-   "pct": 11.3
+   "pct": 11.2
   },
   {
    "age": "age55-64",
    "gender": "male",
-   "pct": 12.3
+   "pct": 12.2
   },
   {
    "age": "age65-",
    "gender": "female",
-   "pct": 12.4
+   "pct": 12.7
   },
   {
    "age": "age65-",
@@ -1055,7 +1055,7 @@
   }
  ],
  "retention": {
-  "date": "2026-12-24",
+  "date": "2026-12-26",
   "at_10": 0.6988666666666666,
   "at_25": 0.31829999999999997,
   "at_50": 0.21863333333333335,
