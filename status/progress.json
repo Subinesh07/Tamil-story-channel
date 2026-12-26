@@ -1325,6 +1325,31 @@
     "state": "done",
     "note": "written; style [9, 8, 10], 4 logic problems fixed, foreign letters checked",
     "at": "2026-12-19T20:52:33+00:00"
+   },
+   "voice": {
+    "state": "done",
+    "note": "Leda voice ready, listening check and click check passed",
+    "at": "2026-12-26T16:41:50+00:00"
+   },
+   "pictures": {
+    "state": "done",
+    "note": "54 pictures, all real and different",
+    "at": "2026-12-26T16:53:55+00:00"
+   },
+   "video": {
+    "state": "done",
+    "note": "26.4 min, quality check passed",
+    "at": "2026-12-26T17:05:37+00:00"
+   },
+   "short": {
+    "state": "done",
+    "note": "Short yVy2EyT0mJg scheduled 30 min after the video",
+    "at": "2026-12-26T18:32:31+00:00"
+   },
+   "upload": {
+    "state": "done",
+    "note": "https://youtu.be/OpY4X8y4Qfs scheduled 2026-12-29T16:00",
+    "at": "2026-12-26T18:32:54+00:00"
    }
   },
   "77": {
@@ -1425,6 +1450,12 @@
   }
  },
  "events": [
+  {
+   "at": "2026-12-26T18:32:54+00:00",
+   "row": "76",
+   "level": "info",
+   "msg": "Video scheduled on YouTube (OpY4X8y4Qfs)"
+  },
   {
    "at": "2026-12-26T03:57:42+00:00",
    "row": "82",
@@ -1898,17 +1929,11 @@
    "row": "48",
    "level": "info",
    "msg": "Video scheduled on YouTube (gnpaUwUiRUA)"
-  },
-  {
-   "at": "2026-12-07T17:52:39+00:00",
-   "row": "",
-   "level": "info",
-   "msg": "Row 48: 1 extra Shorts scheduled (next afternoons, 1 PM)"
   }
  ],
  "limits": {
   "cloudflare": {
-   "blocked_at": "2026-12-23T11:54:44+00:00",
+   "blocked_at": "2026-12-26T16:49:21+00:00",
    "worked_at": "2026-12-25T16:39:07+00:00",
    "note": "Cloudflare daily free allowance used up (HTTP 429: {\"errors\":[{\"message\":\"AiError: AiError: you have used up your daily free allocation of 10,000 neur",
    "last_reset_seen": "2026-12-24T09:17:07+00:00"
@@ -1918,10 +1943,10 @@
    "note": "Pollinations free allowance used up"
   },
   "leda": {
-   "worked_at": "2026-12-25T16:37:18+00:00"
+   "worked_at": "2026-12-26T16:41:11+00:00"
   },
   "cloudflare_2": {
-   "worked_at": "2026-12-23T11:54:48+00:00",
+   "worked_at": "2026-12-26T16:49:25+00:00",
    "blocked_at": "2026-12-19T13:32:46+00:00",
    "note": "Cloudflare daily free allowance used up (HTTP 429: {\"errors\":[{\"message\":\"AiError: AiError: you have used up your daily free allocation of 10,000 neur",
    "last_reset_seen": "2026-12-20T12:50:28+00:00"
@@ -2320,6 +2345,17 @@
     "யாரும் எதிர்பார்க்காத உண்மை"
    ],
    "at": "2026-12-25T18:01:42+00:00"
+  },
+  "76": {
+   "post": "🌙 தொழிலதிபர்கள் முன்னிலையில் தந்தையை அவமானப்படுத்திய மகன் - ஒரு நிமிடத்தில் மாறிய தலைவிதி\n\nசொந்த அப்பாவையே அவமானப்படுத்திய மகன்... அப்புறம் என்ன ஆச்சு தெரியுமா?\n48 லட்சம் ரூபாய் நஷ்டம் வர இருந்த அந்த கடைசி நிமிடம்!\nஅப்பா சொன்ன அந்த ரகசியம் எல்லாரையும் கண்ணீர் விட வச்சிருச்சு...\n\n▶️ https://youtu.be/OpY4X8y4Qfs\n⏰ சாயங்காலம் 4 மணிக்கு – நிலா கதைகள்\n#நிலாகதைகள் #TamilStory",
+   "poll": "🗳️ இந்த கதையில உங்களுக்கு யாரோட கதாபாத்திரம் ரொம்ப பிடிச்சிருந்தது?",
+   "options": [
+    "உழைப்பாளி அப்பா",
+    "தவறை உணர்ந்த மகன்",
+    "இரண்டு பேருமே",
+    "கதையின் எதிர்பாராத திருப்பம்"
+   ],
+   "at": "2026-12-26T18:32:47+00:00"
   }
  }
 }
