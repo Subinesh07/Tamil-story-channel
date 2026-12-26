@@ -1447,9 +1447,22 @@
     "note": "written; style [9, 8, 10], 4 logic problems fixed, foreign letters checked",
     "at": "2026-12-26T03:57:42+00:00"
    }
+  },
+  "83": {
+   "script": {
+    "state": "done",
+    "note": "written; style [10, 7, 10], 5 logic problems fixed, foreign letters checked",
+    "at": "2026-12-26T21:29:43+00:00"
+   }
   }
  },
  "events": [
+  {
+   "at": "2026-12-26T21:29:43+00:00",
+   "row": "83",
+   "level": "info",
+   "msg": "Story written: 40 வருட காதலைப் பிரித்து இரு வீடுகளுக்கு அனுப்ப நினைத்த மகன்கள் – அப்பா விரித்த "
+  },
   {
    "at": "2026-12-26T18:32:54+00:00",
    "row": "76",
@@ -1923,12 +1936,6 @@
    "row": "",
    "level": "info",
    "msg": "Row 28: new thumbnail tried (5 views vs average 110)"
-  },
-  {
-   "at": "2026-12-07T17:54:07+00:00",
-   "row": "48",
-   "level": "info",
-   "msg": "Video scheduled on YouTube (gnpaUwUiRUA)"
   }
  ],
  "limits": {
