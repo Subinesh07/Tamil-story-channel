@@ -1479,9 +1479,22 @@
     "note": "written; style [10, 7, 10], 5 logic problems fixed, foreign letters checked",
     "at": "2026-12-26T21:29:43+00:00"
    }
+  },
+  "84": {
+   "script": {
+    "state": "done",
+    "note": "written; style [9, 9, 10], 4 logic problems fixed, foreign letters checked",
+    "at": "2026-12-27T21:49:12+00:00"
+   }
   }
  },
  "events": [
+  {
+   "at": "2026-12-27T21:49:12+00:00",
+   "row": "84",
+   "level": "info",
+   "msg": "Story written: உணவக திறப்பு விழாவில் வேலைக்காரி என்று விரட்டப்பட்ட மூத்த அண்ணி – நிலப்பத்திரத்த"
+  },
   {
    "at": "2026-12-27T17:44:11+00:00",
    "row": "77",
@@ -1955,12 +1968,6 @@
    "row": "49",
    "level": "info",
    "msg": "Story written: 62 வயசுல நடுத்தெருவில் நின்ற ரேவதி... ரூம் நம்பர் 13-ல் ஒளிந்திருந்த பாஸ்புக் ரக"
-  },
-  {
-   "at": "2026-12-08T03:43:41+00:00",
-   "row": "49",
-   "level": "warn",
-   "msg": "Row 49 held by quality control: plot repeats 'Amma's House'"
   }
  ],
  "limits": {
