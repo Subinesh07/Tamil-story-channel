@@ -1357,6 +1357,31 @@
     "state": "done",
     "note": "written; style [9, 9, 10], 6 logic problems fixed, foreign letters checked",
     "at": "2026-12-20T16:34:00+00:00"
+   },
+   "voice": {
+    "state": "done",
+    "note": "Leda voice ready, listening check and click check passed",
+    "at": "2026-12-27T16:17:06+00:00"
+   },
+   "pictures": {
+    "state": "done",
+    "note": "52 pictures, all real and different",
+    "at": "2026-12-27T16:23:41+00:00"
+   },
+   "video": {
+    "state": "done",
+    "note": "26.4 min, quality check passed",
+    "at": "2026-12-27T16:35:20+00:00"
+   },
+   "short": {
+    "state": "done",
+    "note": "Short DEZuiRwjw-I scheduled 30 min after the video",
+    "at": "2026-12-27T17:39:14+00:00"
+   },
+   "upload": {
+    "state": "done",
+    "note": "https://youtu.be/1sJBOJDVWJ0 scheduled 2026-12-30T16:00",
+    "at": "2026-12-27T17:44:11+00:00"
    }
   },
   "78": {
@@ -1457,6 +1482,12 @@
   }
  },
  "events": [
+  {
+   "at": "2026-12-27T17:44:11+00:00",
+   "row": "77",
+   "level": "info",
+   "msg": "Video scheduled on YouTube (1sJBOJDVWJ0)"
+  },
   {
    "at": "2026-12-26T21:29:43+00:00",
    "row": "83",
@@ -1930,27 +1961,21 @@
    "row": "49",
    "level": "warn",
    "msg": "Row 49 held by quality control: plot repeats 'Amma's House'"
-  },
-  {
-   "at": "2026-12-07T21:02:37+00:00",
-   "row": "",
-   "level": "info",
-   "msg": "Row 28: new thumbnail tried (5 views vs average 110)"
   }
  ],
  "limits": {
   "cloudflare": {
    "blocked_at": "2026-12-26T16:49:21+00:00",
-   "worked_at": "2026-12-25T16:39:07+00:00",
+   "worked_at": "2026-12-27T16:19:29+00:00",
    "note": "Cloudflare daily free allowance used up (HTTP 429: {\"errors\":[{\"message\":\"AiError: AiError: you have used up your daily free allocation of 10,000 neur",
-   "last_reset_seen": "2026-12-24T09:17:07+00:00"
+   "last_reset_seen": "2026-12-27T16:19:29+00:00"
   },
   "pollinations": {
    "blocked_at": "2026-12-19T13:32:47+00:00",
    "note": "Pollinations free allowance used up"
   },
   "leda": {
-   "worked_at": "2026-12-26T16:41:11+00:00"
+   "worked_at": "2026-12-27T16:16:21+00:00"
   },
   "cloudflare_2": {
    "worked_at": "2026-12-26T16:49:25+00:00",
@@ -2363,6 +2388,17 @@
     "கதையின் எதிர்பாராத திருப்பம்"
    ],
    "at": "2026-12-26T18:32:47+00:00"
+  },
+  "77": {
+   "post": "🌙 குழந்தை இல்லை என்று மருமகளை துரத்திய மாமியார் - 10 வருடம் அவள் மறைத்த ரகசியம் தெரிந்ததும் கதறிய…\n\n10 வருஷமா சௌந்தர்யா மறைச்ச அந்த ஒரு ரகசியம்... என்னவா இருக்கும்?\nகுழந்தை இல்லன்னு துரத்துன மாமியார், அந்த பாலிசிய பாத்ததும் கதறி அழுதது ஏன்?\nசௌந்தர்யா அமைதியா இருந்ததன் பின்னணி தெரிஞ்சா நீங்களும் கண்டிப்பா ஷாக் ஆவீங்க!\n\n▶️ https://youtu.be/1sJBOJDVWJ0\n⏰ சாயங்காலம் 4 மணிக்கு – நிலா கதைகள்\n#நிலாகதைகள் #TamilStory",
+   "poll": "🗳️ நீங்க சௌந்தர்யா இடத்துல இருந்தா, இந்த உண்மையை இத்தனை வருஷம் மறைச்சிருப்பீங்களா?",
+   "options": [
+    "கண்டிப்பா மறைச்சிருக்க மாட்டேன்",
+    "குடும்பத்துக்காக அமைதியா இருப்பேன்",
+    "ஆரம்பத்துலயே உண்மையை சொல்லிருப்பேன்",
+    "கணவர் கிட்ட மட்டும் சொல்வேன்"
+   ],
+   "at": "2026-12-27T17:44:04+00:00"
   }
  }
 }
