@@ -1,13 +1,13 @@
-Updated 2026-12-26
+Updated 2026-12-27
 
-⏱️ Watch hours (all time): 211.9 / 4000  (5.3%)
-⏱️ Watch hours (last 28 days, what YouTube counts): 171.2
-👀 Views: 13978 | average view time 1:30
+⏱️ Watch hours (all time): 214.1 / 4000  (5.4%)
+⏱️ Watch hours (last 28 days, what YouTube counts): 171.5
+👀 Views: 14180 | average view time 1:30
 👥 Subscribers gained 45, lost 3
 
 📺 Per video: views | watch h | avg view | % watched
   காட்டுக்குள் மாட்டிய 4 பேரின் தவிப்பு! 400 வர | 1013 | 4.2h | 0:20 | 38%
-  ஜெயிலுக்கு போன மகள்… 1 கடிதம் மாற்றிய தலைவிதி | 832 | 2.4h | 0:15 | 23%
+  ஜெயிலுக்கு போன மகள்… 1 கடிதம் மாற்றிய தலைவிதி | 833 | 2.4h | 0:15 | 23%
   அப்பா எழுதிய அந்த ஒரு வார்த்தை | 744 | 10.9h | 4:02 | 27%
   அம்மாவை வீட்டை விட்டு வெளியேற்றிய மகன்: 4வது  | 592 | 3.0h | 0:24 | 41%
   மாமரம் யாருக்கு? தாதா பாட்டி சொன்ன ரகசியம்… அ | 574 | 1.3h | 0:14 | 22%
@@ -27,10 +27,10 @@ Updated 2026-12-26
   ஜெயிலுக்கு போன மகள்… 1 கடிதம் மாற்றிய தலைவிதி: 75% / 23% / 12% / 9%
   அப்பா எழுதிய அந்த ஒரு வார்த்தை: 33% / 30% / 27% / 21%
 
-🚦 Where views come from (last 28 days): SHORTS 5467, RELATED_VIDEO 1789, SUBSCRIBER 972, YT_SEARCH 840, YT_CHANNEL 161, YT_OTHER_PAGE 82
+🚦 Where views come from (last 28 days): SHORTS 5254, RELATED_VIDEO 1800, SUBSCRIBER 1115, YT_SEARCH 818, YT_CHANNEL 160, YT_OTHER_PAGE 82
 
 🧪 Experiment since 2026-11-26 (longer horror, Tamil+English titles, face thumbnails)
    long videos | avg views | avg view time | % watched | subs gained per video
-   before   9 |     189 | 2:02 |   15% | 0.3
-   after   30 |      95 | 2:35 |   15% | 0.3
+   before   9 |     189 | 2:02 |   14% | 0.3
+   after   30 |     101 | 2:38 |   15% | 0.3
    Verdict: ➖ mixed/no clear change: better view time; worse views, subs

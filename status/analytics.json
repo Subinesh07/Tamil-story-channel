@@ -1,13 +1,6 @@
 {
- "updated": "2026-12-26",
+ "updated": "2026-12-27",
  "daily": [
-  {
-   "date": "2026-11-26",
-   "views": 396,
-   "watch_min": 191,
-   "avg_sec": 43,
-   "subs": 3
-  },
   {
    "date": "2026-11-27",
    "views": 1129,
@@ -196,17 +189,36 @@
    "watch_min": 416,
    "avg_sec": 253,
    "subs": 0
+  },
+  {
+   "date": "2026-12-24",
+   "views": 202,
+   "watch_min": 127,
+   "avg_sec": 134,
+   "subs": 0
   }
  ],
  "videos": [
+  {
+   "id": "jHxED8BGit8",
+   "title": "நாலு பெட்ரூம் வீட்டில் மாடிப்படிக்கு அடியில் தள்ளப்பட்ட அப்பா - பழைய போனில் இருந்த அந்த உண்மை என்ன",
+   "published": "2026-12-24",
+   "length_sec": 792,
+   "views": 115,
+   "avg_sec": 116,
+   "pct": 14.7,
+   "subs": 0,
+   "likes": 1,
+   "comments": 2
+  },
   {
    "id": "b_dUeX0kRBE",
    "title": "வீட்டை எழுதி வாங்கிய தம்பி முன் தலைநிமிர்ந்து நின்ற மூத்த அக்கா – சப்-ரிஜிஸ்ட்ரார் ஆபிஸில்…",
    "published": "2026-12-23",
    "length_sec": 1414,
-   "views": 58,
-   "avg_sec": 274,
-   "pct": 19.4,
+   "views": 70,
+   "avg_sec": 255,
+   "pct": 18.1,
    "subs": 0,
    "likes": 2,
    "comments": 3
@@ -216,9 +228,9 @@
    "title": "கடையில் வேலைக்காரி என்று ஒதுக்கப்பட்ட 62 வயது தாய் – வங்கி பாஸ்புக் திறந்ததும் அதிர்ந்த குடும்பம்",
    "published": "2026-12-22",
    "length_sec": 895,
-   "views": 217,
-   "avg_sec": 186,
-   "pct": 20.8,
+   "views": 268,
+   "avg_sec": 189,
+   "pct": 21.1,
    "subs": 0,
    "likes": 2,
    "comments": 2
@@ -228,7 +240,7 @@
    "title": "ஆட்டோ டிரைவரை திருடன் என்று அசிங்கப்படுத்திய பணக்கார குடும்பம் – கடைசியில் உண்மையை கேட்டு கதறி…",
    "published": "2026-12-21",
    "length_sec": 1218,
-   "views": 57,
+   "views": 58,
    "avg_sec": 53,
    "pct": 4.4,
    "subs": 0,
@@ -264,9 +276,9 @@
    "title": "ஊட்டி ரூம் 13-ல் கணவன் மாயம்: 2 நாள் கழித்து வந்த போன் கால்! – இதுக்கப்புறம்… | Tamil Family Story",
    "published": "2026-12-14",
    "length_sec": 66,
-   "views": 56,
+   "views": 57,
    "avg_sec": 12,
-   "pct": 19.3,
+   "pct": 18.8,
    "subs": 0,
    "likes": 2,
    "comments": 0
@@ -360,7 +372,7 @@
    "title": "₹12 கோடி பத்திரம் வைத்திருந்த வாட்ச்மேன் அப்பா! அதிர்ச்சி உண்மை! | Tamil Family Story",
    "published": "2026-12-09",
    "length_sec": 1299,
-   "views": 56,
+   "views": 57,
    "avg_sec": 288,
    "pct": 22.2,
    "subs": 0,
@@ -384,9 +396,9 @@
    "title": "நிழல் நிஜமானால்: அப்பா மறைச்சு வச்ச அந்த உயில்…… – எல்லா பகுதிகளும் ஒரே… | Tamil Family Story",
    "published": "2026-12-08",
    "length_sec": 63,
-   "views": 58,
-   "avg_sec": 12,
-   "pct": 19.1,
+   "views": 59,
+   "avg_sec": 16,
+   "pct": 25.8,
    "subs": 0,
    "likes": 0,
    "comments": 0
@@ -408,7 +420,7 @@
    "title": "ஜெயிலுக்கு போன மகள்… 1 கடிதம் மாற்றிய தலைவிதி! கடைசியில்… – இதுக்கப்புறம்… | Tamil Family Story",
    "published": "2026-12-07",
    "length_sec": 65,
-   "views": 71,
+   "views": 72,
    "avg_sec": 14,
    "pct": 21.8,
    "subs": 0,
@@ -420,7 +432,7 @@
    "title": "ஜெயிலுக்கு போன மகள்… 1 கடிதம் மாற்றிய தலைவிதி! கடைசியில் அதிர்ச்சி! #shorts | Tamil Family Story",
    "published": "2026-12-06",
    "length_sec": 65,
-   "views": 832,
+   "views": 833,
    "avg_sec": 15,
    "pct": 23.4,
    "subs": 3,
@@ -504,7 +516,7 @@
    "title": "20 வருட ரகசியக் கடன் பத்திரம்… துரோகியின்… | நிழல் நிஜமானால் - பகுதி 6 | Tamil Family Story",
    "published": "2026-12-03",
    "length_sec": 597,
-   "views": 81,
+   "views": 82,
    "avg_sec": 125,
    "pct": 21.1,
    "subs": 0,
@@ -540,9 +552,9 @@
    "title": "அம்மாவின் வீடு: 63 வயசு அம்மாவை ஏமாற்றிய மகன்.. அந்த… – முழு கதை ஒரே… | Tamil Family Story",
    "published": "2026-12-02",
    "length_sec": 65,
-   "views": 58,
-   "avg_sec": 26,
-   "pct": 40.8,
+   "views": 62,
+   "avg_sec": 24,
+   "pct": 37.5,
    "subs": 0,
    "likes": 2,
    "comments": 2
@@ -564,7 +576,7 @@
    "title": "அம்மா வீட்டை பறித்த மருமகள்.. கடைசியில் நடந்த அதிசயம் என்ன? -… –… | Tamil Family Story",
    "published": "2026-12-01",
    "length_sec": 65,
-   "views": 112,
+   "views": 114,
    "avg_sec": 31,
    "pct": 48.6,
    "subs": 0,
@@ -800,18 +812,6 @@
    "comments": 0
   },
   {
-   "id": "1MKTWtmS-5E",
-   "title": "அப்பாவோட சொத்துக்காக சொந்த சித்தப்பா செஞ்ச சதி… 26 வயசு பொண்ணுக்கு… #shorts",
-   "published": "2026-11-25",
-   "length_sec": 55,
-   "views": 48,
-   "avg_sec": 11,
-   "pct": 20.5,
-   "subs": 0,
-   "likes": 1,
-   "comments": 1
-  },
-  {
    "id": "RVwLaNsQOXk",
    "title": "டூம்ஸ்டே 😱 மலையிலிருந்து தப்பித்த மீரா! 6 நாளில் அழியும்… #shorts",
    "published": "2026-11-22",
@@ -912,9 +912,9 @@
    "title": "அம்மாவுக்குத் தெரியாத அந்த ரகசியம்",
    "published": "2026-11-19",
    "length_sec": 1254,
-   "views": 273,
-   "avg_sec": 221,
-   "pct": 17.6,
+   "views": 278,
+   "avg_sec": 218,
+   "pct": 17.4,
    "subs": 1,
    "likes": 3,
    "comments": 0
@@ -923,28 +923,28 @@
  "traffic": [
   {
    "source": "SHORTS",
-   "views": 5467,
+   "views": 5254,
    "avg_sec": 18
   },
   {
    "source": "RELATED_VIDEO",
-   "views": 1789,
-   "avg_sec": 256
+   "views": 1800,
+   "avg_sec": 254
   },
   {
    "source": "SUBSCRIBER",
-   "views": 972,
-   "avg_sec": 214
+   "views": 1115,
+   "avg_sec": 206
   },
   {
    "source": "YT_SEARCH",
-   "views": 840,
+   "views": 818,
    "avg_sec": 15
   },
   {
    "source": "YT_CHANNEL",
-   "views": 161,
-   "avg_sec": 45
+   "views": 160,
+   "avg_sec": 46
   },
   {
    "source": "YT_OTHER_PAGE",
@@ -978,8 +978,8 @@
   },
   {
    "source": "NO_LINK_OTHER",
-   "views": 4,
-   "avg_sec": 56
+   "views": 3,
+   "avg_sec": 71
   },
   {
    "source": "END_SCREEN",
@@ -1055,7 +1055,7 @@
   }
  ],
  "retention": {
-  "date": "2026-12-26",
+  "date": "2026-12-27",
   "at_10": 0.6988666666666666,
   "at_25": 0.31829999999999997,
   "at_50": 0.21863333333333335,
