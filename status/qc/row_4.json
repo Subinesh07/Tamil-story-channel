@@ -3,12 +3,13 @@
  "series": "",
  "part": "",
  "overlap": 0.039,
- "score": 6,
+ "score": 4,
  "block": [
-  "scenes out of order or repeated: வக்கீல் ராமன் தன் பையை எடுத்துக்கொண்டு வெளியேற முயன்றார் (137) and வக்கீல் ராமன் தனது பையை எடுத்துக்கொண்டு கிளம்பத் தயாரானார் (148) and வக்கீல் ராமன் தனது பிரீப் கேஸை மூடிக்கொண்டார் (169)"
+  "title promises something the story does not show: The title promises 'that one word Appa wrote', but the story focuses on a complete will and diary entries; no single specific word is ever highlighted or revealed.",
+  "scenes out of order or repeated: 137. வக்கீல் ராமன் தன் பையை எடுத்துக்கொண்டு... and 148. வக்கீல் ராமன் தனது பையை எடுத்துக்கொண்டு...",
+  "storytelling score 4/10: The script contains severe structural repetition (the lawyer departs three times with identical dialogue, and the childhood accident flashback is narrated twice) along with conflicting character relationships (Senthil and Geetha are siblings in some lines but husband and wife in others)."
  ],
  "notes": [
-  "description lacks the fiction line (added at upload)",
-  "weakest point (6/10): The script suffers from excessive repetition, where the lawyer attempts to leave the room and says the same parting words three separate times (lines 137, 148, and 169), and it contains several non-Tamil characters like 'ಚಿ' and 'ቅ' within words."
+  "description lacks the fiction line (added at upload)"
  ]
 }
