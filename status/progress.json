@@ -1389,6 +1389,31 @@
     "state": "done",
     "note": "written; style [8, 9, 10], 2 logic problems fixed, foreign letters checked",
     "at": "2026-12-22T00:01:59+00:00"
+   },
+   "voice": {
+    "state": "done",
+    "note": "Leda voice ready, listening check and click check passed",
+    "at": "2026-12-28T14:00:14+00:00"
+   },
+   "pictures": {
+    "state": "done",
+    "note": "44 pictures, all real and different",
+    "at": "2026-12-28T14:06:11+00:00"
+   },
+   "video": {
+    "state": "done",
+    "note": "23.7 min, quality check passed",
+    "at": "2026-12-28T14:19:19+00:00"
+   },
+   "short": {
+    "state": "done",
+    "note": "Short Yxh20Gb3GL8 scheduled 30 min after the video",
+    "at": "2026-12-28T15:29:16+00:00"
+   },
+   "upload": {
+    "state": "done",
+    "note": "https://youtu.be/UTwb2I4VMlA scheduled 2026-12-31T16:00",
+    "at": "2026-12-28T15:34:51+00:00"
    }
   },
   "72": {
@@ -1489,6 +1514,12 @@
   }
  },
  "events": [
+  {
+   "at": "2026-12-28T15:34:51+00:00",
+   "row": "78",
+   "level": "info",
+   "msg": "Video scheduled on YouTube (UTwb2I4VMlA)"
+  },
   {
    "at": "2026-12-27T21:49:12+00:00",
    "row": "84",
@@ -1962,17 +1993,11 @@
    "row": "53",
    "level": "info",
    "msg": "Story written: அம்மாவுக்கு கொடுக்காத டீ! 62 வயதில் வாசல் படியில் நின்ற தாய்… அதிர்ச்சி திருப்பம"
-  },
-  {
-   "at": "2026-12-08T06:02:28+00:00",
-   "row": "49",
-   "level": "info",
-   "msg": "Story written: 62 வயசுல நடுத்தெருவில் நின்ற ரேவதி... ரூம் நம்பர் 13-ல் ஒளிந்திருந்த பாஸ்புக் ரக"
   }
  ],
  "limits": {
   "cloudflare": {
-   "blocked_at": "2026-12-26T16:49:21+00:00",
+   "blocked_at": "2026-12-28T14:01:16+00:00",
    "worked_at": "2026-12-27T16:19:29+00:00",
    "note": "Cloudflare daily free allowance used up (HTTP 429: {\"errors\":[{\"message\":\"AiError: AiError: you have used up your daily free allocation of 10,000 neur",
    "last_reset_seen": "2026-12-27T16:19:29+00:00"
@@ -1982,10 +2007,10 @@
    "note": "Pollinations free allowance used up"
   },
   "leda": {
-   "worked_at": "2026-12-27T16:16:21+00:00"
+   "worked_at": "2026-12-28T13:59:25+00:00"
   },
   "cloudflare_2": {
-   "worked_at": "2026-12-26T16:49:25+00:00",
+   "worked_at": "2026-12-28T14:01:28+00:00",
    "blocked_at": "2026-12-19T13:32:46+00:00",
    "note": "Cloudflare daily free allowance used up (HTTP 429: {\"errors\":[{\"message\":\"AiError: AiError: you have used up your daily free allocation of 10,000 neur",
    "last_reset_seen": "2026-12-20T12:50:28+00:00"
@@ -2406,6 +2431,17 @@
     "கணவர் கிட்ட மட்டும் சொல்வேன்"
    ],
    "at": "2026-12-27T17:44:04+00:00"
+  },
+  "78": {
+   "post": "🌙 வீட்டின் ஹாலில் படுக்க வைக்கப்பட்ட 66 வயது அப்பா – பத்திரத்தில் இருந்த ரகசியத்தால் நடுங்கிய மகன்\n\nசொந்த வீட்லயே ஒதுக்கப்பட்ட அப்பா... அந்த பத்திரத்தில் அப்படி என்ன ரகசியம்?\nகஷ்டப்பட்டு கட்டிய வீட்லயே ஹால் தரையில் படுக்க வைக்கப்பட்ட அப்பா திருவேங்கடம்.\n50 லட்சத்துக்காக மிரட்டிய மகனுக்கு, 30 வருஷத்து ரகசியம் கொடுத்த அதிர்ச்சி என்ன?\n\n▶️ https://youtu.be/UTwb2I4VMlA\n⏰ சாயங்காலம் 4 மணிக்கு – நிலா கதைகள்\n#நிலாகதைகள் #TamilStory",
+   "poll": "🗳️ அந்த 30 வருட பழைய பத்திரத்தில் இருந்த ரகசியம் என்னவாக இருக்கும்?",
+   "options": [
+    "நண்பனுக்கு எழுதிய சொத்து",
+    "அப்பாவின் ரகசிய கடன்",
+    "வீடு அறக்கட்டளைக்கு சொந்தம்",
+    "மகனைப் பற்றிய உண்மை"
+   ],
+   "at": "2026-12-28T15:34:44+00:00"
   }
  }
 }

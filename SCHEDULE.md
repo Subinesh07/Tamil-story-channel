@@ -73,7 +73,7 @@ One story a day (time varies by weekday) + Doomsday Sat/Sun 11 AM, IST. Updated 
 | 2026-12-28 | 75 | The Sister Treated as a Press Maid and the 30-Year-Old Photo | done | [6J2sK8TdwxI](https://youtu.be/6J2sK8TdwxI) |
 | 2026-12-29 | 76 | The Sidelined Workshop Father and the Precision Secret | done | [OpY4X8y4Qfs](https://youtu.be/OpY4X8y4Qfs) |
 | 2026-12-30 | 77 | The Barren Daughter-in-law's 10-Year Secret and the LIC Policy Twist | done | [1sJBOJDVWJ0](https://youtu.be/1sJBOJDVWJ0) |
-| 2026-12-31 | 78 | The Sidelined Father in the Hallway and the Sacred Promise to a Dying Friend | pending |  |
+| 2026-12-31 | 78 | The Sidelined Father in the Hallway and the Sacred Promise to a Dying Friend | done | [UTwb2I4VMlA](https://youtu.be/UTwb2I4VMlA) |
 | 2027-01-01 | 79 | The Hardware Store Secret: A Father's Dignity Restored | pending |  |
 | 2027-01-02 | 80 | The Watchman Wrongly Accused and the Sub-Registrar Will Twist | pending |  |
 | 2027-01-03 | 81 | The Honest Auto Driver's Dignity and the Old Phone Recording | pending |  |
@@ -86,4 +86,4 @@ One story a day (time varies by weekday) + Doomsday Sat/Sun 11 AM, IST. Updated 
 | 2027-01-23 | 45 | Appa's Forgotten Journal Part 2: The Ghost from the Past | Appa's Forgotten Journal Part 2 | parked |  |
 | 2027-01-24 | 46 | Appa's Forgotten Journal: The Final Verse | Appa's Forgotten Journal Part 3 | parked |  |
 
-Pending stories: **7** ⚠️ below 10, the Generate stories workflow will top this up.
+Pending stories: **6** ⚠️ below 10, the Generate stories workflow will top this up.
