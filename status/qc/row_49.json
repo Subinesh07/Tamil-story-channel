@@ -5,9 +5,8 @@
  "overlap": 0.033,
  "score": 3,
  "block": [
-  "scenes out of order or repeated: 261. பூட்டு வெற்றிகரமாகத் திறந்துகொண்டது! vs 328. ஆனா அந்தத் கதவு இரும்புச் சங்கிலியால பெருசா பூட்டப்பட்டிருந்துச்சு",
-  "plot repeats 'Amma's House'",
-  "storytelling score 3/10: The script suffers from a massive continuity break where the entire climax is repeated with contradictory information, including the manager flipping from a villain to a hero and the sudden appearance of a lease document."
+  "scenes out of order or repeated: 265. அந்தப் பழைய மரக்கதவு 'கிரீச்' என்ற சத்தத்துடன் லேசாகத் திறந்தது... vs 328. ஆனா அந்தத் கதவு இரும்புச் சங்கிலியால பெருசா பூட்டப்பட்டிருந்துச்சு...",
+  "storytelling score 3/10: The narrative completely breaks continuity around line 328, restarting the Room 13 entry scene from scratch while contradicting Manager David's character setup and introducing an unestablished 60-year lease document."
  ],
  "notes": [
   "description lacks the fiction line (added at upload)"

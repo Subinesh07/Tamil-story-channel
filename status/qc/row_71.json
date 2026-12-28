@@ -1,0 +1,14 @@
+{
+ "row": "71",
+ "series": "தமிழ் குடும்ப கதைகள்",
+ "part": "33",
+ "overlap": 0.037,
+ "score": 6,
+ "block": [
+  "scenes out of order or repeated: 12. அப்போ அந்த பழைய போன் ஸ்கிரீன்ல... vs 66. விஸ்வநாதன் டெஸ்க் டிராயரைத் திறந்தப்போ..."
+ ],
+ "notes": [
+  "description lacks the fiction line (added at upload)",
+  "weakest point (6/10): The old keypad phone is turned on and used to play audio in line 13, but later in lines 66–82 it is rediscovered as a dead phone in a drawer that needs an adapter to charge and turn on."
+ ]
+}
