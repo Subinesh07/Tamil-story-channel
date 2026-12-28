@@ -1,22 +1,23 @@
 # 📈 Nila Kathaigal – progress tracker
-_Updated 2026-12-27 (every day automatically)_
+_Updated 2026-12-28 (every day automatically)_
 
 ## 💰 Monetisation goal (YouTube Partner Programme)
 - Subscribers: **44 / 1000**  `▓░░░░░░░░░░░░░░░░░░░ 4.4%`
-- Watch hours: **214.1 / 4000**  `▓░░░░░░░░░░░░░░░░░░░ 5.4%`  (YouTube counts long videos only; this includes Shorts)
+- Watch hours: **226.0 / 4000**  `▓░░░░░░░░░░░░░░░░░░░ 5.7%`  (YouTube counts long videos only; this includes Shorts)
 
 ## 🔁 Change
 | | last 7 days | last 28 days |
 |---|---|---|
-| YouTube subscribers | +3 | +30 |
-| YouTube total views | +1539 | +11178 |
-| YouTube watch hours | +29.6 | +190.3 |
+| YouTube subscribers | +3 | +27 |
+| YouTube total views | +1825 | +10752 |
+| YouTube watch hours | +36.2 | +197.3 |
 | Facebook followers | +0 | +0 |
 | Facebook reel plays | +0 | +0 |
 
 ## 📅 Day by day (latest first)
 | Date | YT subs | YT views that day | YT watch hrs (total) | FB followers | FB reel plays (total) |
 |---|---|---|---|---|---|
+| 2026-12-28 | 44 | 504 | 226.0 | 0 | 0 |
 | 2026-12-27 | 44 | 202 | 214.1 | 0 | 0 |
 | 2026-12-26 | 43 | 148 | 211.9 | 0 | 0 |
 | 2026-12-24 | 42 | 76 | 194.9 | 0 | 0 |
@@ -46,17 +47,16 @@ _Updated 2026-12-27 (every day automatically)_
 | 2026-11-29 | 17 | 397 | 31.9 | 0 | 0 |
 | 2026-11-28 | 17 | 1113 | 28.7 | 0 | 0 |
 | 2026-11-27 | 14 | 117 | 23.8 | 0 | 0 |
-| 2026-11-26 | 10 | 283 | 22.6 | 0 | 0 |
 
 ## 🧪 Did the 26 Nov changes work?
 ```
-Updated 2026-12-27
+Updated 2026-12-28
 
 🧪 Experiment since 2026-11-26 (longer horror, Tamil+English titles, face thumbnails)
    long videos | avg views | avg view time | % watched | subs gained per video
-   before   9 |     189 | 2:02 |   14% | 0.3
-   after   30 |     101 | 2:38 |   15% | 0.3
-   Verdict: ➖ mixed/no clear change: better view time; worse views, subs
+   before   9 |     190 | 2:02 |   15% | 0.3
+   after   31 |     113 | 2:46 |   16% | 0.3
+   Verdict: ➖ mixed/no clear change: better view time; worse views
 ```
 
 _‘YT views that day’ is YouTube’s latest finished day (Analytics runs 1–2 days behind)._
