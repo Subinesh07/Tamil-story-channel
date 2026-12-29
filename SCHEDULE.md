@@ -81,10 +81,11 @@ One story a day (time varies by weekday) + Doomsday Sat/Sun 11 AM, IST. Updated 
 | 2027-01-05 | 83 | Dividing 40 Years of Love: The Secret in Father's Blue Diary | pending |  |
 | 2027-01-06 | 84 | The Sidelined Sister-in-Law and the Highway Land Document | pending |  |
 | 2027-01-07 | 85 | The Cook Humiliated as a Thief and the 30-Year Photo | pending |  |
+| 2027-01-08 | 86 | Sent to an Old Age Home for Two Months: The Father's Hidden Artistry | pending |  |
 | 2027-01-20 | 41 | The Mystery in the Vegetable Patch: Healing an Old Feud | Malaichaaral Grandfather Stories Part 4 | parked |  |
 | 2027-01-21 | 42 | Malaichaaral Grandpa Stories: The Weaver's Secret | Malaichaaral Grandfather Stories Part 5 | parked |  |
 | 2027-01-22 | 43 | The Kiln's Secret: The Final Lesson | Malaichaaral Grandfather Stories Part 6 | parked |  |
 | 2027-01-23 | 45 | Appa's Forgotten Journal Part 2: The Ghost from the Past | Appa's Forgotten Journal Part 2 | parked |  |
 | 2027-01-24 | 46 | Appa's Forgotten Journal: The Final Verse | Appa's Forgotten Journal Part 3 | parked |  |
 
-Pending stories: **6** ⚠️ below 10, the Generate stories workflow will top this up.
+Pending stories: **7** ⚠️ below 10, the Generate stories workflow will top this up.

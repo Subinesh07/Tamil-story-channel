@@ -1536,9 +1536,22 @@
     "note": "written; style [9, 9, 10], 4 logic problems fixed, foreign letters checked",
     "at": "2026-12-27T21:49:12+00:00"
    }
+  },
+  "86": {
+   "script": {
+    "state": "done",
+    "note": "written; style [9, 9, 10], 0 logic problems fixed, foreign letters checked",
+    "at": "2026-12-29T23:08:51+00:00"
+   }
   }
  },
  "events": [
+  {
+   "at": "2026-12-29T23:08:51+00:00",
+   "row": "86",
+   "level": "info",
+   "msg": "Story written: இரண்டு மாதம் முதியோர் இல்லத்தில் இருங்கள் என்ற மகன் – அப்பா யார் என்று தெரிந்தது"
+  },
   {
    "at": "2026-12-29T16:14:09+00:00",
    "row": "79",
@@ -2012,12 +2025,6 @@
    "row": "49",
    "level": "info",
    "msg": "Video scheduled on YouTube (epbXPHGouCY)"
-  },
-  {
-   "at": "2026-12-08T19:56:13+00:00",
-   "row": "",
-   "level": "info",
-   "msg": "Row 49: 1 extra Shorts scheduled (next afternoons, 1 PM)"
   }
  ],
  "limits": {
