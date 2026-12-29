@@ -1448,6 +1448,31 @@
     "state": "done",
     "note": "written; style [8, 9, 10], 3 logic problems fixed, foreign letters checked",
     "at": "2026-12-22T22:44:31+00:00"
+   },
+   "voice": {
+    "state": "done",
+    "note": "Leda voice ready, listening check and click check passed",
+    "at": "2026-12-29T14:58:05+00:00"
+   },
+   "pictures": {
+    "state": "done",
+    "note": "56 pictures, all real and different",
+    "at": "2026-12-29T15:11:58+00:00"
+   },
+   "video": {
+    "state": "done",
+    "note": "25.9 min, quality check passed",
+    "at": "2026-12-29T15:20:41+00:00"
+   },
+   "short": {
+    "state": "done",
+    "note": "Short ixdqtd8Fif0 scheduled 30 min after the video",
+    "at": "2026-12-29T16:13:54+00:00"
+   },
+   "upload": {
+    "state": "done",
+    "note": "https://youtu.be/kyiLXnxf9mM scheduled 2027-01-01T16:00",
+    "at": "2026-12-29T16:14:09+00:00"
    }
   },
   "80": {
@@ -1511,21 +1536,14 @@
     "note": "written; style [9, 9, 10], 4 logic problems fixed, foreign letters checked",
     "at": "2026-12-27T21:49:12+00:00"
    }
-  },
-  "85": {
-   "script": {
-    "state": "done",
-    "note": "written; style [9, 8, 10], 2 logic problems fixed, foreign letters checked",
-    "at": "2026-12-29T14:13:55+00:00"
-   }
   }
  },
  "events": [
   {
-   "at": "2026-12-29T14:13:55+00:00",
-   "row": "85",
+   "at": "2026-12-29T16:14:09+00:00",
+   "row": "79",
    "level": "info",
-   "msg": "Story written: அறுபதாம் கல்யாணத்தில் திருடி என்று அவமானப்பட்ட சமையல்கார அம்மா – 30 வருட புகைப்ப"
+   "msg": "Video scheduled on YouTube (kyiLXnxf9mM)"
   },
   {
    "at": "2026-12-28T15:34:51+00:00",
@@ -2005,16 +2023,16 @@
  "limits": {
   "cloudflare": {
    "blocked_at": "2026-12-28T14:01:16+00:00",
-   "worked_at": "2026-12-27T16:19:29+00:00",
+   "worked_at": "2026-12-29T15:07:11+00:00",
    "note": "Cloudflare daily free allowance used up (HTTP 429: {\"errors\":[{\"message\":\"AiError: AiError: you have used up your daily free allocation of 10,000 neur",
-   "last_reset_seen": "2026-12-27T16:19:29+00:00"
+   "last_reset_seen": "2026-12-29T15:07:11+00:00"
   },
   "pollinations": {
    "blocked_at": "2026-12-19T13:32:47+00:00",
    "note": "Pollinations free allowance used up"
   },
   "leda": {
-   "worked_at": "2026-12-28T13:59:25+00:00"
+   "worked_at": "2026-12-29T14:57:39+00:00"
   },
   "cloudflare_2": {
    "worked_at": "2026-12-28T14:01:28+00:00",
@@ -2449,6 +2467,17 @@
     "மகனைப் பற்றிய உண்மை"
    ],
    "at": "2026-12-28T15:34:44+00:00"
+  },
+  "79": {
+   "post": "🌙 கடையின் 10வது ஆண்டு விழாவில் அப்பாவை கூலியாக நடத்திய மகன் – வங்கியிலிருந்து வந்த பாஸ்புக் பார்த்து…\n\nபெத்த அப்பாவையே கடை வேலைக்காரன் மாதிரி நடத்தினா எப்படிங்க?\nகஷ்டப்பட்டு கடை வச்சுக் கொடுத்த அப்பாவை கேவலப்படுத்திய மகன். அந்த பாஸ்புக்ல அப்படி என்ன ரகசியம் இருந்துச்சு?\n\n▶️ https://youtu.be/kyiLXnxf9mM\n⏰ சாயங்காலம் 4 மணிக்கு – நிலா கதைகள்\n#நிலாகதைகள் #TamilStory",
+   "poll": "🗳️ இந்த கதையோட கிளைமாக்ஸ் ட்விஸ்ட் உங்களுக்கு எப்படி இருந்துச்சு?",
+   "options": [
+    "அப்பா பாவம் தான்",
+    "மகன் செஞ்சது தப்பு",
+    "ட்விஸ்ட் எதிர்பார்க்கல",
+    "மனசு கனத்துடுச்சு"
+   ],
+   "at": "2026-12-29T16:14:01+00:00"
   }
  }
 }
