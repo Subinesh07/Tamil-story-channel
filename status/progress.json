@@ -1511,9 +1511,22 @@
     "note": "written; style [9, 9, 10], 4 logic problems fixed, foreign letters checked",
     "at": "2026-12-27T21:49:12+00:00"
    }
+  },
+  "85": {
+   "script": {
+    "state": "done",
+    "note": "written; style [9, 8, 10], 2 logic problems fixed, foreign letters checked",
+    "at": "2026-12-29T14:13:55+00:00"
+   }
   }
  },
  "events": [
+  {
+   "at": "2026-12-29T14:13:55+00:00",
+   "row": "85",
+   "level": "info",
+   "msg": "Story written: அறுபதாம் கல்யாணத்தில் திருடி என்று அவமானப்பட்ட சமையல்கார அம்மா – 30 வருட புகைப்ப"
+  },
   {
    "at": "2026-12-28T15:34:51+00:00",
    "row": "78",
@@ -1987,12 +2000,6 @@
    "row": "",
    "level": "info",
    "msg": "Row 49: 1 extra Shorts scheduled (next afternoons, 1 PM)"
-  },
-  {
-   "at": "2026-12-08T06:17:02+00:00",
-   "row": "53",
-   "level": "info",
-   "msg": "Story written: அம்மாவுக்கு கொடுக்காத டீ! 62 வயதில் வாசல் படியில் நின்ற தாய்… அதிர்ச்சி திருப்பம"
   }
  ],
  "limits": {
