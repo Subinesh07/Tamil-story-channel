@@ -1480,6 +1480,31 @@
     "state": "done",
     "note": "written; style [9, 8, 9], 4 logic problems fixed, foreign letters checked",
     "at": "2026-12-23T22:31:40+00:00"
+   },
+   "voice": {
+    "state": "done",
+    "note": "Leda voice ready, listening check and click check passed",
+    "at": "2026-12-30T17:33:27+00:00"
+   },
+   "pictures": {
+    "state": "done",
+    "note": "60 pictures, all real and different",
+    "at": "2026-12-30T17:38:58+00:00"
+   },
+   "video": {
+    "state": "done",
+    "note": "24.7 min, quality check passed",
+    "at": "2026-12-30T17:49:13+00:00"
+   },
+   "short": {
+    "state": "done",
+    "note": "Short nMQbchbM4Ug scheduled 30 min after the video",
+    "at": "2026-12-30T18:58:26+00:00"
+   },
+   "upload": {
+    "state": "done",
+    "note": "https://youtu.be/J1FQZ2LkTwY scheduled 2027-01-02T16:00",
+    "at": "2026-12-30T18:59:00+00:00"
    }
   },
   "74": {
@@ -1546,6 +1571,12 @@
   }
  },
  "events": [
+  {
+   "at": "2026-12-30T18:59:00+00:00",
+   "row": "80",
+   "level": "info",
+   "msg": "Video scheduled on YouTube (J1FQZ2LkTwY)"
+  },
   {
    "at": "2026-12-29T23:08:51+00:00",
    "row": "86",
@@ -2019,18 +2050,12 @@
    "row": "",
    "level": "info",
    "msg": "Row 44: 1 extra Shorts scheduled (next afternoons, 1 PM)"
-  },
-  {
-   "at": "2026-12-08T19:56:40+00:00",
-   "row": "49",
-   "level": "info",
-   "msg": "Video scheduled on YouTube (epbXPHGouCY)"
   }
  ],
  "limits": {
   "cloudflare": {
    "blocked_at": "2026-12-28T14:01:16+00:00",
-   "worked_at": "2026-12-29T15:07:11+00:00",
+   "worked_at": "2026-12-30T17:34:19+00:00",
    "note": "Cloudflare daily free allowance used up (HTTP 429: {\"errors\":[{\"message\":\"AiError: AiError: you have used up your daily free allocation of 10,000 neur",
    "last_reset_seen": "2026-12-29T15:07:11+00:00"
   },
@@ -2039,7 +2064,7 @@
    "note": "Pollinations free allowance used up"
   },
   "leda": {
-   "worked_at": "2026-12-29T14:57:39+00:00"
+   "worked_at": "2026-12-30T17:32:48+00:00"
   },
   "cloudflare_2": {
    "worked_at": "2026-12-28T14:01:28+00:00",
@@ -2485,6 +2510,17 @@
     "மனசு கனத்துடுச்சு"
    ],
    "at": "2026-12-29T16:14:01+00:00"
+  },
+  "80": {
+   "post": "🌙 30 வருட வாட்ச்மேனை திருடன் என்று துரத்திய முதலாளி மகன் சப்-ரிஜிஸ்ட்ரார் ஆபீசில் கண்ட உண்மை\n\nசப்-ரிஜிஸ்ட்ரார் ஆபீஸ்ல அகிலனுக்கு காத்திருந்த அந்த பெரிய அதிர்ச்சி என்ன?\n30 வருஷமா உழைச்ச பசுபதியை திருடன்னு சொல்லி மில்லிருந்து துரத்துறான் அகிலன்!\nஆனா மில்லை விற்க ஆபீஸ் போனப்போ அவனுக்கு ஒரு பெரிய ட்விஸ்ட் காத்திருந்துச்சு.\n\n▶️ https://youtu.be/J1FQZ2LkTwY\n⏰ சாயங்காலம் 4 மணிக்கு – நிலா கதைகள்\n#நிலாகதைகள் #TamilStory",
+   "poll": "🗳️ சப்-ரிஜிஸ்ட்ரார் ஆபீஸ்ல அகிலன் என்ன உண்மைய கண்டுபிடிப்பான்?",
+   "options": [
+    "மில் பசுபதி பேரில் இருக்கும்",
+    "பத்திரம் செல்லாதுன்னு ஆகும்",
+    "மில் அரசாங்க நிலம்னு தெரியவரும்",
+    "முதலாளி வில் எழுதி வச்சிருப்பார்"
+   ],
+   "at": "2026-12-30T18:58:52+00:00"
   }
  }
 }
