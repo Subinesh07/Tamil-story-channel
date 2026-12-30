@@ -1568,9 +1568,22 @@
     "note": "written; style [9, 9, 10], 0 logic problems fixed, foreign letters checked",
     "at": "2026-12-29T23:08:51+00:00"
    }
+  },
+  "87": {
+   "script": {
+    "state": "done",
+    "note": "written; style [9, 9, 10], 6 logic problems fixed, foreign letters checked",
+    "at": "2026-12-30T23:17:28+00:00"
+   }
   }
  },
  "events": [
+  {
+   "at": "2026-12-30T23:17:28+00:00",
+   "row": "87",
+   "level": "info",
+   "msg": "Story written: மகன் நடத்திய கிளினிக் விழாவில் மூலைக்கு தள்ளப்பட்ட தாய் – எல்ஐசி பத்திரம் வெளிப்"
+  },
   {
    "at": "2026-12-30T18:59:00+00:00",
    "row": "80",
@@ -2044,12 +2057,6 @@
    "row": "44",
    "level": "info",
    "msg": "Video scheduled on YouTube (hzrbXCeGVmo)"
-  },
-  {
-   "at": "2026-12-09T07:09:53+00:00",
-   "row": "",
-   "level": "info",
-   "msg": "Row 44: 1 extra Shorts scheduled (next afternoons, 1 PM)"
   }
  ],
  "limits": {
