@@ -1,44 +1,50 @@
 {
- "updated": "2026-12-29",
- "videos": 10,
+ "updated": "2026-12-30",
+ "videos": 12,
  "by_type": {
   "5": {
    "videos": 2,
-   "pct": 15.2,
-   "avg_sec": 194,
-   "views": 123
+   "pct": 15.0,
+   "avg_sec": 192,
+   "views": 125
   },
   "0": {
-   "videos": 6,
-   "pct": 16.7,
-   "avg_sec": 205,
-   "views": 1156
+   "videos": 7,
+   "pct": 18.1,
+   "avg_sec": 219,
+   "views": 1248
   },
   "10": {
    "videos": 1,
    "pct": 10.7,
-   "avg_sec": 131,
-   "views": 117
+   "avg_sec": 130,
+   "views": 118
   },
   "8": {
    "videos": 1,
-   "pct": 17.7,
-   "avg_sec": 139,
-   "views": 667
+   "pct": 16.0,
+   "avg_sec": 126,
+   "views": 800
+  },
+  "11": {
+   "videos": 1,
+   "pct": 17.1,
+   "avg_sec": 257,
+   "views": 177
   }
  },
  "by_narration": {
   "friend": {
-   "videos": 4,
-   "pct": 14.7,
-   "avg_sec": 164,
-   "views": 907
+   "videos": 5,
+   "pct": 14.8,
+   "avg_sec": 179,
+   "views": 1220
   },
   "first": {
-   "videos": 6,
-   "pct": 16.7,
-   "avg_sec": 205,
-   "views": 1156
+   "videos": 7,
+   "pct": 18.1,
+   "avg_sec": 219,
+   "views": 1248
   }
  },
  "best_types": [
