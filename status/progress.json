@@ -1600,9 +1600,22 @@
     "note": "written; style [9, 9, 10], 6 logic problems fixed, foreign letters checked",
     "at": "2026-12-30T23:17:28+00:00"
    }
+  },
+  "88": {
+   "script": {
+    "state": "done",
+    "note": "written; style [8, 6, 8], 5 logic problems fixed, foreign letters checked",
+    "at": "2026-12-31T13:55:13+00:00"
+   }
   }
  },
  "events": [
+  {
+   "at": "2026-12-31T13:55:13+00:00",
+   "row": "88",
+   "level": "info",
+   "msg": "Story written: சொந்த கடையில் சமையல்காரி என்று துரத்தப்பட்ட சித்தி – கடைசியில் வெளிவந்த ரகசியத்த"
+  },
   {
    "at": "2026-12-31T10:49:07+00:00",
    "row": "81",
@@ -2076,12 +2089,6 @@
    "row": "50",
    "level": "warn",
    "msg": "Row 50 held by quality control: title promises something the story does not show: The mother never sells her son's shop, nor does she become a billionaire mother-in-law. | scenes out of order or repeated: 56. பிரகாஷ் உடனே அம்மா காலில் விழுந"
-  },
-  {
-   "at": "2026-12-09T22:47:20+00:00",
-   "row": "",
-   "level": "info",
-   "msg": "Row 35: new thumbnail tried (4 views vs average 104)"
   }
  ],
  "limits": {
