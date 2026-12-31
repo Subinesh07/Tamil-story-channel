@@ -1539,6 +1539,31 @@
     "state": "done",
     "note": "written; style [9, 9, 10], 3 logic problems fixed, foreign letters checked",
     "at": "2026-12-24T22:32:10+00:00"
+   },
+   "voice": {
+    "state": "done",
+    "note": "Leda voice ready, listening check and click check passed",
+    "at": "2026-12-31T09:01:22+00:00"
+   },
+   "pictures": {
+    "state": "done",
+    "note": "54 pictures, all real and different",
+    "at": "2026-12-31T09:06:40+00:00"
+   },
+   "video": {
+    "state": "done",
+    "note": "25.3 min, quality check passed",
+    "at": "2026-12-31T09:18:12+00:00"
+   },
+   "short": {
+    "state": "done",
+    "note": "Short hwwgPS9392c scheduled 30 min after the video",
+    "at": "2026-12-31T10:48:54+00:00"
+   },
+   "upload": {
+    "state": "done",
+    "note": "https://youtu.be/Wff6kO2CmTw scheduled 2027-01-03T11:00",
+    "at": "2026-12-31T10:49:07+00:00"
    }
   },
   "82": {
@@ -1578,6 +1603,12 @@
   }
  },
  "events": [
+  {
+   "at": "2026-12-31T10:49:07+00:00",
+   "row": "81",
+   "level": "info",
+   "msg": "Video scheduled on YouTube (Wff6kO2CmTw)"
+  },
   {
    "at": "2026-12-30T23:17:28+00:00",
    "row": "87",
@@ -2051,17 +2082,11 @@
    "row": "",
    "level": "info",
    "msg": "Row 35: new thumbnail tried (4 views vs average 104)"
-  },
-  {
-   "at": "2026-12-09T07:10:41+00:00",
-   "row": "44",
-   "level": "info",
-   "msg": "Video scheduled on YouTube (hzrbXCeGVmo)"
   }
  ],
  "limits": {
   "cloudflare": {
-   "blocked_at": "2026-12-28T14:01:16+00:00",
+   "blocked_at": "2026-12-31T09:02:27+00:00",
    "worked_at": "2026-12-30T17:34:19+00:00",
    "note": "Cloudflare daily free allowance used up (HTTP 429: {\"errors\":[{\"message\":\"AiError: AiError: you have used up your daily free allocation of 10,000 neur",
    "last_reset_seen": "2026-12-29T15:07:11+00:00"
@@ -2071,10 +2096,10 @@
    "note": "Pollinations free allowance used up"
   },
   "leda": {
-   "worked_at": "2026-12-30T17:32:48+00:00"
+   "worked_at": "2026-12-31T09:00:43+00:00"
   },
   "cloudflare_2": {
-   "worked_at": "2026-12-28T14:01:28+00:00",
+   "worked_at": "2026-12-31T09:02:32+00:00",
    "blocked_at": "2026-12-19T13:32:46+00:00",
    "note": "Cloudflare daily free allowance used up (HTTP 429: {\"errors\":[{\"message\":\"AiError: AiError: you have used up your daily free allocation of 10,000 neur",
    "last_reset_seen": "2026-12-20T12:50:28+00:00"
@@ -2528,6 +2553,17 @@
     "முதலாளி வில் எழுதி வச்சிருப்பார்"
    ],
    "at": "2026-12-30T18:58:52+00:00"
+  },
+  "81": {
+   "post": "🌙 மருத்துவமனையில் திருடன் என விரட்டப்பட்ட ஆட்டோ டிரைவர் – பழைய போன் ஆடியோவால் வெளிவந்த உண்மை\n\n8.5 லட்சம் பணத்தை திருப்பிக் கொடுத்தும் திருடன் பட்டம் - இது நியாயமா?\nஉதவி செய்யப் போய் திருட்டுப் பழியை சுமந்த ஆட்டோ டிரைவர். அவரை காப்பாற்றிய அந்த மர்மமான போன் ஆடியோ என்ன?\n\n▶️ https://youtu.be/Wff6kO2CmTw\n⏰ காலை 11 மணிக்கு – நிலா கதைகள்\n#நிலாகதைகள் #TamilStory",
+   "poll": "🗳️ இந்த கதையில உங்களுக்கு யாரோட கேரக்டர் ரொம்ப பிடிச்சது?",
+   "options": [
+    "நேர்மையான ஆட்டோ டிரைவர்",
+    "உண்மையைச் சொன்ன ஆடியோ",
+    "தவறை உணர்ந்த குடும்பம்",
+    "பாதிக்கப்பட்ட நோயாளி"
+   ],
+   "at": "2026-12-31T10:48:59+00:00"
   }
  }
 }
