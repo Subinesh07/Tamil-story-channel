@@ -1611,6 +1611,12 @@
  },
  "events": [
   {
+   "at": "2026-12-31T15:48:26+00:00",
+   "row": "",
+   "level": "info",
+   "msg": "Row 76: new thumbnail tried (29 views vs average 164)"
+  },
+  {
    "at": "2026-12-31T13:55:13+00:00",
    "row": "88",
    "level": "info",
@@ -2083,12 +2089,6 @@
    "row": "50",
    "level": "info",
    "msg": "Story written: 62 வயது அம்மாவை வீட்டை விட்டு விரட்ட நினைத்த மகன்… வங்கிக் கணக்கு புத்தகத்தில் ஒ"
-  },
-  {
-   "at": "2026-12-10T05:52:56+00:00",
-   "row": "50",
-   "level": "warn",
-   "msg": "Row 50 held by quality control: title promises something the story does not show: The mother never sells her son's shop, nor does she become a billionaire mother-in-law. | scenes out of order or repeated: 56. பிரகாஷ் உடனே அம்மா காலில் விழுந"
   }
  ],
  "limits": {
