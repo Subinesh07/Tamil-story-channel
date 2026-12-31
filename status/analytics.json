@@ -1,13 +1,6 @@
 {
- "updated": "2026-12-30",
+ "updated": "2026-12-31",
  "daily": [
-  {
-   "date": "2026-11-30",
-   "views": 953,
-   "watch_min": 360,
-   "avg_sec": 32,
-   "subs": 5
-  },
   {
    "date": "2026-12-01",
    "views": 339,
@@ -196,19 +189,38 @@
    "watch_min": 534,
    "avg_sec": 201,
    "subs": 0
+  },
+  {
+   "date": "2026-12-28",
+   "views": 532,
+   "watch_min": 585,
+   "avg_sec": 258,
+   "subs": 0
   }
  ],
  "videos": [
+  {
+   "id": "6J2sK8TdwxI",
+   "title": "தம்பியின் பிரஸ்ஸில் கூலியாக ஒதுக்கப்பட்ட அக்கா – முப்பது வருட பழைய புகைப்படம் உடைத்த ரகசியம்",
+   "published": "2026-12-28",
+   "length_sec": 1587,
+   "views": 87,
+   "avg_sec": 193,
+   "pct": 12.2,
+   "subs": 0,
+   "likes": 1,
+   "comments": 2
+  },
   {
    "id": "U0fG82etJ1o",
    "title": "இரண்டு மாசம் ஆசிரமத்தில் இருங்க என்ற மகன் – பத்திரத்தில் இருந்த பெயரைப் பார்த்து கதறிய அதிர்ச்சி",
    "published": "2026-12-27",
    "length_sec": 1506,
-   "views": 177,
-   "avg_sec": 257,
-   "pct": 17.1,
+   "views": 580,
+   "avg_sec": 266,
+   "pct": 17.7,
    "subs": 0,
-   "likes": 1,
+   "likes": 2,
    "comments": 2
   },
   {
@@ -216,9 +228,9 @@
    "title": "மகனின் பிரம்மாண்ட ஜவுளிக்கடை திறப்பு விழாவில் சமையல்காரி என்று அவமானப்பட்ட அம்மா – அந்த பழைய டைரி…",
    "published": "2026-12-26",
    "length_sec": 1112,
-   "views": 77,
-   "avg_sec": 280,
-   "pct": 25.3,
+   "views": 84,
+   "avg_sec": 281,
+   "pct": 25.4,
    "subs": 0,
    "likes": 2,
    "comments": 2
@@ -228,9 +240,9 @@
    "title": "மளிகைக் கடையில் வேலைக்காரி போல் நடத்தப்பட்ட மூத்த மருமகள் – வக்கீல் பிரித்த கடிதத்தால் தலைகீழான…",
    "published": "2026-12-25",
    "length_sec": 1571,
-   "views": 134,
-   "avg_sec": 376,
-   "pct": 23.9,
+   "views": 137,
+   "avg_sec": 381,
+   "pct": 24.3,
    "subs": 1,
    "likes": 2,
    "comments": 3
@@ -240,9 +252,9 @@
    "title": "நாலு பெட்ரூம் வீட்டில் மாடிப்படிக்கு அடியில் தள்ளப்பட்ட அப்பா - பழைய போனில் இருந்த அந்த உண்மை என்ன",
    "published": "2026-12-24",
    "length_sec": 792,
-   "views": 800,
-   "avg_sec": 126,
-   "pct": 16.0,
+   "views": 801,
+   "avg_sec": 130,
+   "pct": 16.5,
    "subs": 0,
    "likes": 2,
    "comments": 2
@@ -252,9 +264,9 @@
    "title": "வீட்டை எழுதி வாங்கிய தம்பி முன் தலைநிமிர்ந்து நின்ற மூத்த அக்கா – சப்-ரிஜிஸ்ட்ரார் ஆபிஸில்…",
    "published": "2026-12-23",
    "length_sec": 1414,
-   "views": 78,
-   "avg_sec": 283,
-   "pct": 20.1,
+   "views": 84,
+   "avg_sec": 256,
+   "pct": 18.1,
    "subs": 0,
    "likes": 2,
    "comments": 3
@@ -264,9 +276,9 @@
    "title": "கடையில் வேலைக்காரி என்று ஒதுக்கப்பட்ட 62 வயது தாய் – வங்கி பாஸ்புக் திறந்ததும் அதிர்ந்த குடும்பம்",
    "published": "2026-12-22",
    "length_sec": 895,
-   "views": 332,
-   "avg_sec": 183,
-   "pct": 20.5,
+   "views": 333,
+   "avg_sec": 186,
+   "pct": 20.9,
    "subs": 0,
    "likes": 2,
    "comments": 2
@@ -312,7 +324,7 @@
    "title": "ஊட்டி ரூம் 13-ல் கணவன் மாயம்: 2 நாள் கழித்து வந்த போன் கால்! – இதுக்கப்புறம்… | Tamil Family Story",
    "published": "2026-12-14",
    "length_sec": 66,
-   "views": 61,
+   "views": 62,
    "avg_sec": 12,
    "pct": 18.8,
    "subs": 0,
@@ -456,7 +468,7 @@
    "title": "ஜெயிலுக்கு போன மகள்… 1 கடிதம் மாற்றிய தலைவிதி! கடைசியில்… – இதுக்கப்புறம்… | Tamil Family Story",
    "published": "2026-12-07",
    "length_sec": 65,
-   "views": 77,
+   "views": 78,
    "avg_sec": 14,
    "pct": 21.8,
    "subs": 0,
@@ -540,7 +552,7 @@
    "title": "20 வருட ரகசியக் கடன் பத்திரம்… துரோகியின்… | நிழல் நிஜமானால் - பகுதி 6 | Tamil Family Story",
    "published": "2026-12-03",
    "length_sec": 597,
-   "views": 85,
+   "views": 87,
    "avg_sec": 122,
    "pct": 20.6,
    "subs": 0,
@@ -552,7 +564,7 @@
    "title": "அம்மாவின் வீடு: 63 வயசு அம்மாவை ஏமாற்றிய மகன்..… – எல்லா பகுதிகளும் ஒரே… | Tamil Family Story",
    "published": "2026-12-03",
    "length_sec": 63,
-   "views": 64,
+   "views": 65,
    "avg_sec": 24,
    "pct": 38.6,
    "subs": 0,
@@ -564,7 +576,7 @@
    "title": "சித்தப்பாவின் சதி... நடுத்தெருவில் நின்ற இனியா! 26 வயதில்… – கடைசில என்ன… | Tamil Family Story",
    "published": "2026-12-02",
    "length_sec": 64,
-   "views": 218,
+   "views": 220,
    "avg_sec": 9,
    "pct": 14.8,
    "subs": 1,
@@ -576,9 +588,9 @@
    "title": "அம்மாவின் வீடு: 63 வயசு அம்மாவை ஏமாற்றிய மகன்.. அந்த… – முழு கதை ஒரே… | Tamil Family Story",
    "published": "2026-12-02",
    "length_sec": 65,
-   "views": 69,
-   "avg_sec": 21,
-   "pct": 33.2,
+   "views": 71,
+   "avg_sec": 20,
+   "pct": 31.1,
    "subs": 0,
    "likes": 2,
    "comments": 2
@@ -618,18 +630,6 @@
    "subs": 0,
    "likes": 1,
    "comments": 2
-  },
-  {
-   "id": "FEeELGsheu8",
-   "title": "சித்தப்பாவின் சதி... நடுத்தெருவில் நின்ற இனியா! 26 வயதில் இப்படியொரு… #shorts | Tamil Family Story",
-   "published": "2026-12-01",
-   "length_sec": 64,
-   "views": 55,
-   "avg_sec": 20,
-   "pct": 31.9,
-   "subs": 0,
-   "likes": 3,
-   "comments": 4
   },
   {
    "id": "txVqzV8-bF0",
@@ -912,9 +912,9 @@
    "title": "அம்மாவுக்குத் தெரியாத அந்த ரகசியம்",
    "published": "2026-11-19",
    "length_sec": 1254,
-   "views": 305,
-   "avg_sec": 227,
-   "pct": 18.1,
+   "views": 310,
+   "avg_sec": 228,
+   "pct": 18.2,
    "subs": 1,
    "likes": 3,
    "comments": 0
@@ -923,48 +923,43 @@
  "traffic": [
   {
    "source": "SHORTS",
-   "views": 3585,
+   "views": 3363,
    "avg_sec": 16
   },
   {
    "source": "SUBSCRIBER",
-   "views": 1967,
-   "avg_sec": 216
+   "views": 2426,
+   "avg_sec": 221
   },
   {
    "source": "RELATED_VIDEO",
-   "views": 1782,
-   "avg_sec": 255
+   "views": 1625,
+   "avg_sec": 244
   },
   {
    "source": "YT_SEARCH",
-   "views": 684,
-   "avg_sec": 15
+   "views": 618,
+   "avg_sec": 13
   },
   {
    "source": "YT_CHANNEL",
-   "views": 142,
+   "views": 141,
    "avg_sec": 54
   },
   {
    "source": "YT_OTHER_PAGE",
-   "views": 87,
-   "avg_sec": 356
+   "views": 72,
+   "avg_sec": 232
   },
   {
    "source": "NOTIFICATION",
-   "views": 32,
-   "avg_sec": 47
+   "views": 29,
+   "avg_sec": 40
   },
   {
    "source": "EXT_URL",
-   "views": 7,
-   "avg_sec": 146
-  },
-  {
-   "source": "NO_LINK_OTHER",
-   "views": 5,
-   "avg_sec": 253
+   "views": 4,
+   "avg_sec": 153
   },
   {
    "source": "PLAYLIST",
@@ -972,19 +967,19 @@
    "avg_sec": 14
   },
   {
+   "source": "NO_LINK_OTHER",
+   "views": 3,
+   "avg_sec": 371
+  },
+  {
    "source": "SHORTS_CONTENT_LINKS",
-   "views": 4,
-   "avg_sec": 297
+   "views": 3,
+   "avg_sec": 179
   },
   {
    "source": "END_SCREEN",
    "views": 1,
    "avg_sec": 30
-  },
-  {
-   "source": "HASHTAGS",
-   "views": 1,
-   "avg_sec": 21
   }
  ],
  "audience": [
@@ -1001,59 +996,59 @@
   {
    "age": "age25-34",
    "gender": "female",
-   "pct": 6.2
+   "pct": 6.0
   },
   {
    "age": "age25-34",
    "gender": "male",
+   "pct": 7.0
+  },
+  {
+   "age": "age35-44",
+   "gender": "female",
+   "pct": 5.7
+  },
+  {
+   "age": "age35-44",
+   "gender": "male",
    "pct": 7.1
   },
   {
-   "age": "age35-44",
+   "age": "age45-54",
    "gender": "female",
-   "pct": 5.8
-  },
-  {
-   "age": "age35-44",
-   "gender": "male",
-   "pct": 7.3
+   "pct": 7.4
   },
   {
    "age": "age45-54",
-   "gender": "female",
+   "gender": "male",
    "pct": 7.6
   },
   {
-   "age": "age45-54",
-   "gender": "male",
-   "pct": 7.8
-  },
-  {
    "age": "age55-64",
    "gender": "female",
-   "pct": 12.3
+   "pct": 12.0
   },
   {
    "age": "age55-64",
    "gender": "male",
-   "pct": 11.8
+   "pct": 11.5
   },
   {
    "age": "age65-",
    "gender": "female",
-   "pct": 14.5
+   "pct": 15.3
   },
   {
    "age": "age65-",
    "gender": "male",
-   "pct": 17.2
+   "pct": 17.8
   }
  ],
  "retention": {
-  "date": "2026-12-30",
-  "at_10": 0.6635333333333334,
-  "at_25": 0.2698,
-  "at_50": 0.17003333333333334,
-  "at_75": 0.14159999999999998
+  "date": "2026-12-31",
+  "at_10": 0.6652,
+  "at_25": 0.27163333333333334,
+  "at_50": 0.17190000000000003,
+  "at_75": 0.14343333333333333
  }
 }
