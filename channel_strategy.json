@@ -8,14 +8,14 @@
     "friendship or romance": 3
   },
   "trending_themes": [
+    "விடிய",
+    "மகிழ்ச்சி",
     "பெண்",
-    "முன்னாள்",
-    "கொலைகார",
-    "பேய்களை",
-    "கண்டுபிடிக்கும்",
-    "விளக்கம்",
+    "முழுவதும்",
     "கணவன்",
-    "மருத்துவமனைக்கு"
+    "முன்னாள்",
+    "குழந்தையைக்",
+    "மனைவி"
   ],
   "engagement_push": false,
   "history": [
@@ -129,6 +129,12 @@
       "date": "2026-12-28",
       "changes": [
         "Story writer will lean towards these popular themes (ideas only): பெண், முன்னாள், கொலைகார, பேய்களை, கண்டுபிடிக்கும், விளக்கம், கணவன், மருத்துவமனைக்கு"
+      ]
+    },
+    {
+      "date": "2026-12-31",
+      "changes": [
+        "Story writer will lean towards these popular themes (ideas only): விடிய, மகிழ்ச்சி, பெண், முழுவதும், கணவன், முன்னாள், குழந்தையைக், மனைவி"
       ]
     }
   ]
