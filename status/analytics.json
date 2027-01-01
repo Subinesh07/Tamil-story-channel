@@ -1,13 +1,6 @@
 {
- "updated": "2026-12-31",
+ "updated": "2027-01-01",
  "daily": [
-  {
-   "date": "2026-12-01",
-   "views": 339,
-   "watch_min": 1036,
-   "avg_sec": 252,
-   "subs": 2
-  },
   {
    "date": "2026-12-02",
    "views": 544,
@@ -196,6 +189,13 @@
    "watch_min": 585,
    "avg_sec": 258,
    "subs": 0
+  },
+  {
+   "date": "2026-12-29",
+   "views": 441,
+   "watch_min": 431,
+   "avg_sec": 220,
+   "subs": 0
   }
  ],
  "videos": [
@@ -204,11 +204,11 @@
    "title": "தம்பியின் பிரஸ்ஸில் கூலியாக ஒதுக்கப்பட்ட அக்கா – முப்பது வருட பழைய புகைப்படம் உடைத்த ரகசியம்",
    "published": "2026-12-28",
    "length_sec": 1587,
-   "views": 87,
-   "avg_sec": 193,
-   "pct": 12.2,
+   "views": 130,
+   "avg_sec": 217,
+   "pct": 13.7,
    "subs": 0,
-   "likes": 1,
+   "likes": 3,
    "comments": 2
   },
   {
@@ -216,11 +216,11 @@
    "title": "இரண்டு மாசம் ஆசிரமத்தில் இருங்க என்ற மகன் – பத்திரத்தில் இருந்த பெயரைப் பார்த்து கதறிய அதிர்ச்சி",
    "published": "2026-12-27",
    "length_sec": 1506,
-   "views": 580,
-   "avg_sec": 266,
-   "pct": 17.7,
+   "views": 927,
+   "avg_sec": 247,
+   "pct": 16.4,
    "subs": 0,
-   "likes": 2,
+   "likes": 3,
    "comments": 2
   },
   {
@@ -228,9 +228,9 @@
    "title": "மகனின் பிரம்மாண்ட ஜவுளிக்கடை திறப்பு விழாவில் சமையல்காரி என்று அவமானப்பட்ட அம்மா – அந்த பழைய டைரி…",
    "published": "2026-12-26",
    "length_sec": 1112,
-   "views": 84,
-   "avg_sec": 281,
-   "pct": 25.4,
+   "views": 88,
+   "avg_sec": 274,
+   "pct": 24.7,
    "subs": 0,
    "likes": 2,
    "comments": 2
@@ -252,9 +252,9 @@
    "title": "நாலு பெட்ரூம் வீட்டில் மாடிப்படிக்கு அடியில் தள்ளப்பட்ட அப்பா - பழைய போனில் இருந்த அந்த உண்மை என்ன",
    "published": "2026-12-24",
    "length_sec": 792,
-   "views": 801,
-   "avg_sec": 130,
-   "pct": 16.5,
+   "views": 803,
+   "avg_sec": 134,
+   "pct": 17.0,
    "subs": 0,
    "likes": 2,
    "comments": 2
@@ -264,9 +264,9 @@
    "title": "வீட்டை எழுதி வாங்கிய தம்பி முன் தலைநிமிர்ந்து நின்ற மூத்த அக்கா – சப்-ரிஜிஸ்ட்ரார் ஆபிஸில்…",
    "published": "2026-12-23",
    "length_sec": 1414,
-   "views": 84,
-   "avg_sec": 256,
-   "pct": 18.1,
+   "views": 86,
+   "avg_sec": 248,
+   "pct": 17.6,
    "subs": 0,
    "likes": 2,
    "comments": 3
@@ -396,7 +396,7 @@
    "title": "₹12 கோடி பத்திரம் வைத்திருந்த வாட்ச்மேன் அப்பா! அதிர்ச்சி உண்மை! –… | Tamil Family Story",
    "published": "2026-12-10",
    "length_sec": 63,
-   "views": 65,
+   "views": 66,
    "avg_sec": 32,
    "pct": 51.0,
    "subs": 0,
@@ -420,7 +420,7 @@
    "title": "₹12 கோடி பத்திரம் வைத்திருந்த வாட்ச்மேன் அப்பா! அதிர்ச்சி உண்மை! | Tamil Family Story",
    "published": "2026-12-09",
    "length_sec": 1299,
-   "views": 61,
+   "views": 62,
    "avg_sec": 315,
    "pct": 24.3,
    "subs": 0,
@@ -468,9 +468,9 @@
    "title": "ஜெயிலுக்கு போன மகள்… 1 கடிதம் மாற்றிய தலைவிதி! கடைசியில்… – இதுக்கப்புறம்… | Tamil Family Story",
    "published": "2026-12-07",
    "length_sec": 65,
-   "views": 78,
+   "views": 79,
    "avg_sec": 14,
-   "pct": 21.8,
+   "pct": 21.6,
    "subs": 0,
    "likes": 2,
    "comments": 1
@@ -504,7 +504,7 @@
    "title": "மாமரம் யாருக்கு? தாதா பாட்டி சொன்ன ரகசியம்… அந்த மர்மமான… – கடைசில என்ன… | Tamil Family Story",
    "published": "2026-12-05",
    "length_sec": 64,
-   "views": 574,
+   "views": 575,
    "avg_sec": 14,
    "pct": 22.3,
    "subs": 0,
@@ -588,9 +588,9 @@
    "title": "அம்மாவின் வீடு: 63 வயசு அம்மாவை ஏமாற்றிய மகன்.. அந்த… – முழு கதை ஒரே… | Tamil Family Story",
    "published": "2026-12-02",
    "length_sec": 65,
-   "views": 71,
-   "avg_sec": 20,
-   "pct": 31.1,
+   "views": 75,
+   "avg_sec": 18,
+   "pct": 28.4,
    "subs": 0,
    "likes": 2,
    "comments": 2
@@ -612,7 +612,7 @@
    "title": "அம்மா வீட்டை பறித்த மருமகள்.. கடைசியில் நடந்த அதிசயம் என்ன? -… –… | Tamil Family Story",
    "published": "2026-12-01",
    "length_sec": 65,
-   "views": 115,
+   "views": 117,
    "avg_sec": 31,
    "pct": 47.8,
    "subs": 0,
@@ -684,7 +684,7 @@
    "title": "சொத்துக்காக போலி ஆவணம்? இனியா கண்டுபிடித்த அதிர்ச்சி உண்மை… என்ன… – கடைசில… | Tamil Family Story",
    "published": "2026-11-29",
    "length_sec": 54,
-   "views": 410,
+   "views": 411,
    "avg_sec": 14,
    "pct": 27.6,
    "subs": 0,
@@ -922,39 +922,39 @@
  ],
  "traffic": [
   {
-   "source": "SHORTS",
-   "views": 3363,
-   "avg_sec": 16
+   "source": "SUBSCRIBER",
+   "views": 2794,
+   "avg_sec": 225
   },
   {
-   "source": "SUBSCRIBER",
-   "views": 2426,
-   "avg_sec": 221
+   "source": "SHORTS",
+   "views": 2733,
+   "avg_sec": 17
   },
   {
    "source": "RELATED_VIDEO",
-   "views": 1625,
-   "avg_sec": 244
+   "views": 1560,
+   "avg_sec": 242
   },
   {
    "source": "YT_SEARCH",
-   "views": 618,
+   "views": 574,
    "avg_sec": 13
   },
   {
    "source": "YT_CHANNEL",
-   "views": 141,
-   "avg_sec": 54
+   "views": 132,
+   "avg_sec": 56
   },
   {
    "source": "YT_OTHER_PAGE",
-   "views": 72,
-   "avg_sec": 232
+   "views": 71,
+   "avg_sec": 235
   },
   {
    "source": "NOTIFICATION",
-   "views": 29,
-   "avg_sec": 40
+   "views": 27,
+   "avg_sec": 37
   },
   {
    "source": "EXT_URL",
@@ -967,14 +967,14 @@
    "avg_sec": 14
   },
   {
-   "source": "NO_LINK_OTHER",
-   "views": 3,
-   "avg_sec": 371
-  },
-  {
    "source": "SHORTS_CONTENT_LINKS",
    "views": 3,
    "avg_sec": 179
+  },
+  {
+   "source": "NO_LINK_OTHER",
+   "views": 2,
+   "avg_sec": 527
   },
   {
    "source": "END_SCREEN",
@@ -996,59 +996,59 @@
   {
    "age": "age25-34",
    "gender": "female",
-   "pct": 6.0
+   "pct": 5.9
   },
   {
    "age": "age25-34",
    "gender": "male",
+   "pct": 6.8
+  },
+  {
+   "age": "age35-44",
+   "gender": "female",
+   "pct": 5.6
+  },
+  {
+   "age": "age35-44",
+   "gender": "male",
    "pct": 7.0
   },
   {
-   "age": "age35-44",
-   "gender": "female",
-   "pct": 5.7
-  },
-  {
-   "age": "age35-44",
-   "gender": "male",
-   "pct": 7.1
-  },
-  {
    "age": "age45-54",
    "gender": "female",
-   "pct": 7.4
+   "pct": 7.3
   },
   {
    "age": "age45-54",
    "gender": "male",
-   "pct": 7.6
+   "pct": 7.5
   },
   {
    "age": "age55-64",
    "gender": "female",
-   "pct": 12.0
+   "pct": 11.8
   },
   {
    "age": "age55-64",
    "gender": "male",
-   "pct": 11.5
+   "pct": 11.3
   },
   {
    "age": "age65-",
    "gender": "female",
-   "pct": 15.3
+   "pct": 15.8
   },
   {
    "age": "age65-",
    "gender": "male",
-   "pct": 17.8
+   "pct": 18.4
   }
  ],
  "retention": {
-  "date": "2026-12-31",
-  "at_10": 0.6652,
-  "at_25": 0.27163333333333334,
-  "at_50": 0.17190000000000003,
-  "at_75": 0.14343333333333333
+  "date": "2027-01-01",
+  "at_10": 0.6688333333333333,
+  "at_25": 0.2824333333333333,
+  "at_50": 0.19796666666666665,
+  "at_75": 0.11716666666666668
  }
 }
