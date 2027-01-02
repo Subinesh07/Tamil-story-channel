@@ -1,13 +1,13 @@
-Updated 2027-01-01
+Updated 2027-01-02
 
-⏱️ Watch hours (all time): 260.6 / 4000  (6.5%)
-⏱️ Watch hours (last 28 days, what YouTube counts): 157.8
-👀 Views: 16434 | average view time 1:41
+⏱️ Watch hours (all time): 269.4 / 4000  (6.7%)
+⏱️ Watch hours (last 28 days, what YouTube counts): 163.2
+👀 Views: 16758 | average view time 1:44
 👥 Subscribers gained 47, lost 3
 
 📺 Per video: views | watch h | avg view | % watched
+  இரண்டு மாசம் ஆசிரமத்தில் இருங்க என்ற மகன் – ப | 1117 | 19.1h | 4:07 | 16%
   காட்டுக்குள் மாட்டிய 4 பேரின் தவிப்பு! 400 வர | 1013 | 4.2h | 0:20 | 38%
-  இரண்டு மாசம் ஆசிரமத்தில் இருங்க என்ற மகன் – ப | 927 | 15.9h | 4:07 | 16%
   ஜெயிலுக்கு போன மகள்… 1 கடிதம் மாற்றிய தலைவிதி | 833 | 2.4h | 0:15 | 23%
   நாலு பெட்ரூம் வீட்டில் மாடிப்படிக்கு அடியில்  | 803 | 6.4h | 2:14 | 17%
   அப்பா எழுதிய அந்த ஒரு வார்த்தை | 744 | 10.9h | 4:02 | 27%
@@ -17,20 +17,20 @@ Updated 2027-01-01
   அம்மாவை வீட்டை விட்டு வெளியேற்றிய மகன்: 4வது  | 550 | 2.6h | 0:22 | 36%
   20 வயதில் ராஜாவான அலெக்சாண்டர்: 48,000 வீரர்க | 508 | 3.4h | 0:45 | 84%
   மகனும் மருமகளும் போட்ட பிளான்.. காமாட்சி பாட் | 418 | 2.3h | 0:35 | 63%
-  62 வயசுல நடுத்தெருவில் நின்ற ரேவதி... ரூம் நம | 416 | 1.1h | 0:14 | 24%
+  62 வயசுல நடுத்தெருவில் நின்ற ரேவதி... ரூம் நம | 417 | 1.1h | 0:14 | 24%
   சொத்துக்காக போலி ஆவணம்? இனியா கண்டுபிடித்த அத | 411 | 1.0h | 0:14 | 28%
   கணவன் இறந்த பின் வீட்டை விட்டு துரத்தப்பட்ட 6 | 392 | 44.9h | 7:18 | 15%
-  கடையில் வேலைக்காரி என்று ஒதுக்கப்பட்ட 62 வயது | 333 | 12.2h | 3:06 | 21%
+  கடையில் வேலைக்காரி என்று ஒதுக்கப்பட்ட 62 வயது | 334 | 12.2h | 3:05 | 21%
 
 📉 Viewers still watching at 10% / 25% / 50% / 75% of the video:
+  இரண்டு மாசம் ஆசிரமத்தில் இருங்க என்ற மகன் – ப: 24% / 20% / 21% / 7%
   காட்டுக்குள் மாட்டிய 4 பேரின் தவிப்பு! 400 வர: 101% / 43% / 26% / 20%
-  இரண்டு மாசம் ஆசிரமத்தில் இருங்க என்ற மகன் – ப: 24% / 19% / 21% / 6%
   ஜெயிலுக்கு போன மகள்… 1 கடிதம் மாற்றிய தலைவிதி: 75% / 23% / 12% / 9%
 
-🚦 Where views come from (last 28 days): SUBSCRIBER 2794, SHORTS 2733, RELATED_VIDEO 1560, YT_SEARCH 574, YT_CHANNEL 132, YT_OTHER_PAGE 71
+🚦 Where views come from (last 28 days): SUBSCRIBER 3039, SHORTS 2481, RELATED_VIDEO 1541, YT_SEARCH 550, YT_CHANNEL 127, YT_OTHER_PAGE 71
 
 🧪 Experiment since 2026-11-26 (longer horror, Tamil+English titles, face thumbnails)
    long videos | avg views | avg view time | % watched | subs gained per video
-   before   9 |     193 | 2:03 |   15% | 0.3
-   after   35 |     147 | 3:00 |   16% | 0.3
+   before   9 |     193 | 2:02 |   14% | 0.3
+   after   36 |     151 | 3:09 |   17% | 0.2
    Verdict: ➖ mixed/no clear change: better view time; worse views, subs

@@ -1,22 +1,23 @@
 # 📈 Nila Kathaigal – progress tracker
-_Updated 2027-01-01 (every day automatically)_
+_Updated 2027-01-02 (every day automatically)_
 
 ## 💰 Monetisation goal (YouTube Partner Programme)
 - Subscribers: **44 / 1000**  `▓░░░░░░░░░░░░░░░░░░░ 4.4%`
-- Watch hours: **260.6 / 4000**  `▓░░░░░░░░░░░░░░░░░░░ 6.5%`  (YouTube counts long videos only; this includes Shorts)
+- Watch hours: **269.4 / 4000**  `▓░░░░░░░░░░░░░░░░░░░ 6.7%`  (YouTube counts long videos only; this includes Shorts)
 
 ## 🔁 Change
 | | last 7 days | last 28 days |
 |---|---|---|
-| YouTube subscribers | +2 | +16 |
-| YouTube total views | +2857 | +9436 |
-| YouTube watch hours | +65.7 | +207.9 |
+| YouTube subscribers | +1 | +16 |
+| YouTube total views | +2811 | +9602 |
+| YouTube watch hours | +57.5 | +199.4 |
 | Facebook followers | +0 | +0 |
 | Facebook reel plays | +0 | +0 |
 
 ## 📅 Day by day (latest first)
 | Date | YT subs | YT views that day | YT watch hrs (total) | FB followers | FB reel plays (total) |
 |---|---|---|---|---|---|
+| 2027-01-02 | 44 | 325 | 269.4 | 0 | 0 |
 | 2027-01-01 | 44 | 441 | 260.6 | 0 | 0 |
 | 2026-12-31 | 44 | 532 | 253.4 | 0 | 0 |
 | 2026-12-30 | 44 | 389 | 243.7 | 0 | 0 |
@@ -46,16 +47,15 @@ _Updated 2027-01-01 (every day automatically)_
 | 2026-12-05 | 29 | 544 | 93.4 | 0 | 0 |
 | 2026-12-04 | 28 | 339 | 70.0 | 0 | 0 |
 | 2026-12-03 | 28 | 952 | 52.7 | 0 | 0 |
-| 2026-12-01 | 26 | 286 | 42.5 | 0 | 0 |
 
 ## 🧪 Did the 26 Nov changes work?
 ```
-Updated 2027-01-01
+Updated 2027-01-02
 
 🧪 Experiment since 2026-11-26 (longer horror, Tamil+English titles, face thumbnails)
    long videos | avg views | avg view time | % watched | subs gained per video
-   before   9 |     193 | 2:03 |   15% | 0.3
-   after   35 |     147 | 3:00 |   16% | 0.3
+   before   9 |     193 | 2:02 |   14% | 0.3
+   after   36 |     151 | 3:09 |   17% | 0.2
    Verdict: ➖ mixed/no clear change: better view time; worse views, subs
 ```
 
